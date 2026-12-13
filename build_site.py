@@ -19,6 +19,7 @@ from pathlib import Path
 from scripts.economics_catalog import generate_economics_data
 from scripts.we_solve_links import attach_we_solve_links
 from scripts.catalogue_data import write_catalogue_data
+from scripts.proof_updates import attach_updates, load_updates
 
 # Directories
 BASE_DIR = Path(__file__).parent
@@ -1492,6 +1493,8 @@ def main():
     mo_problems = build_mo_data()
     open_catalog = load_open_problems_catalog()
     open_problems = build_open_problems_data(mo_problems, open_catalog)
+
+    attach_updates(erdos_problems, open_problems, load_updates(LISTS_DIR / 'proof_updates.json'))
 
     economics = generate_economics_data()
     economics_attempts = sum(len(problem['attacks']) for problem in economics.values())

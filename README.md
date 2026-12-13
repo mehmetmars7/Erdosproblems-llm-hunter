@@ -11,6 +11,13 @@ This project documents and tracks LLM attempts to solve challenging open mathema
 
 The Erdos index and the [GPT_6_Astra_Ultra collection](attacks/open_problems/erdos/GPT_6_Astra_Ultra/) cover all **1,221 problem numbers** in the saved collaborative database, including resolved problems. New and revised writeups state their proved results, remaining gaps, external theorem dependencies, and numerical completion estimates. The collection still includes attributed imports awaiting individual review; complete file coverage does not imply that every proof claim has been verified. Reused work retains its original model attribution, and reviewed replacements preserve that provenance. Only `.tex` writeups are published from this collection; working notes, manifests, source snapshots, and verification reports are kept outside the repository.
 
+### External research updates
+
+[Proof updates](lists/proof_updates.json) records the scope, attribution and links for externally reported results. Each entry targets permanent problem numbers within one collection. Dates identify a release, registration or catalogue update. Lean proof files are linked at a fixed Git revision where available. A Lean statement alone does not qualify as a proof.
+
+The ranked list labels a full solution or counterexample as reported and keeps its original source status. Partial and conditional results leave the overall question open. The Erdős list continues to derive resolution counts from the informal status in Tao’s database. Each problem links to the supporting reports separately. Reports never create attempts, change community reviews or assign authorship to the curator.
+
+
 ### Problem Sources
 
 - **Erdos Problems**: Open problems posed by Paul Erdos, one of the most prolific mathematicians in history

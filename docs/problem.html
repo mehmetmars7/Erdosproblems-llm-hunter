@@ -13,7 +13,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Problem - Erdos Problems LLM Hunter (beta)</title>
-    <link rel="stylesheet" href="styles.css?v=2c980d2a5d027c3d">
+    <link rel="stylesheet" href="styles.css?v=49f2c68f19258174">
     <script>
         window.MathJax = {
             loader: { load: ['[tex]/mathtools', 'ui/safe'] },
@@ -168,10 +168,10 @@
         </p>
     </footer>
 
-    <script src="data/erdos_data.js?v=eae4900f9b19aa43"></script>
+    <script src="data/erdos_data.js?v=67bcbb952a31e609"></script>
     <script src="data/mo_data.js?v=8a507e29f4b9457c"></script>
-    <script src="data/open_problems_data.js?v=96501e5fa4cfa706"></script>
-    <script src="app.js?v=12e97ab45e51ffbc"></script>
+    <script src="data/open_problems_data.js?v=4b03a0a0898673fc"></script>
+    <script src="app.js?v=e0ddd118589433e1"></script>
     <script src="attempt-previews.js"></script>
     <script src="tex-references.js?v=3"></script>
     <script src="tex-bare-math.js"></script>
@@ -363,10 +363,10 @@
                     <p><strong>Field:</strong> ${escapeHtml(problem.domain_label)}</p>
                     ${(problem.tags || []).includes('openai') ? '<p><strong>Tags:</strong> <a href="open_problems.html?tag=openai">OpenAI</a></p>' : ''}
                     <p><strong>Problem Status:</strong> ${escapeHtml(window.ProblemHunting.getOpenProblemStatusLabel(problem))}</p>
-                    ${openAIClaim ? `<p><strong>Source catalogue status:</strong> ${escapeHtml(window.ProblemHunting.getOpenProblemSourceStatusLabel(problem))}</p>` : ''}
+                    ${openAIClaim || problem.status_source === 'external_report' ? `<p><strong>Source catalogue status:</strong> ${escapeHtml(window.ProblemHunting.getOpenProblemSourceStatusLabel(problem))}</p>` : ''}
                     ${problem.status_reviewed_at ? `<p><strong>Source status reviewed in catalog:</strong> ${escapeHtml(problem.status_reviewed_at)}</p>` : ''}
                     ${problem.status_qualification ? `<p class="status-note">${escapeHtml(problem.status_qualification)}</p>` : ''}
-                    <p><strong>LLM Claim:</strong> ${claim === 'no attempt' ? 'No attempts yet' : escapeHtml(window.ProblemHunting.getOpenProblemClaimLabel(problem))}${openAIClaim ? ` (OpenAI claim${openAIRelease ? `, ${escapeHtml(openAIRelease)}` : ''})` : firstSolvedDate ? ` (${escapeHtml(firstSolvedDate)})` : ''}</p>
+                    <p><strong>LLM Claim:</strong> ${claim === 'no attempt' ? 'No attempts yet' : escapeHtml(window.ProblemHunting.getOpenProblemClaimLabel(problem))}${problem.llm_status_source === 'external_report' ? ' (external report)' : openAIClaim ? ` (OpenAI claim${openAIRelease ? `, ${escapeHtml(openAIRelease)}` : ''})` : firstSolvedDate ? ` (${escapeHtml(firstSolvedDate)})` : ''}</p>
                     ${completionLabel ? `<p><strong>LLM completion estimate:</strong> ${completionLabel}</p>` : ''}
                     <p><strong>Community Review:</strong> ${reviewDisplay}</p>
                 `;
@@ -383,7 +383,11 @@
             }
 
             metaDiv.innerHTML = `<p><a href="${contributeUrl}" target="_blank" rel="noopener">Contribute</a></p>` +
-                window.ProblemHunting.renderWeSolveIdentity(problem) + metaDiv.innerHTML;
+                window.ProblemHunting.renderWeSolveIdentity(problem) + metaDiv.innerHTML +
+                window.ProblemHunting.renderProofUpdates(problem);
+            if (window.location.hash === '#proof-updates') {
+                document.getElementById('proof-updates')?.scrollIntoView();
+            }
 
             // Ranked definitions and their source qualifications travel with the catalog.
             const linksDiv = document.getElementById('problem-links');

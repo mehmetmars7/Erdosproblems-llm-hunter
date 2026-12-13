@@ -2,7 +2,7 @@ var siteStats = {
   "erdos": {
     "total_problems": 1221,
     "with_attacks": 1221,
-    "solved_problems": 579,
+    "solved_problems": 591,
     "models": [
       "GPT 6 Astra Ultra",
       "claude opus 4.5",

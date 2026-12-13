@@ -313,6 +313,15 @@ const hodgeNotice = hodgeWithNotice.attacks.find(a => a.model === 'OpenAI' && a.
 assert.equal(hodgeNotice.openai.resolution, 'withdrawn');
 assert.ok(hodgeWithNotice.attacks.some(a => a.model === 'OpenAI' && a.version === 1));
 page = await render('?type=open_problems&id=6', { '6': hodgeWithNotice });
+assert.match(page.element('problem-meta').innerHTML, /rational Hodge classes for CM abelian varieties/);
+const rhReport = JSON.parse(fs.readFileSync(path.join(root, 'docs/data/top_problems/2.json'), 'utf8'));
+const rhPage = await render('?type=open_problems&id=2', { '2': rhReport });
+const rhMeta = rhPage.element('problem-meta').innerHTML;
+assert.match(rhMeta, /solved \(reported\)/);
+assert.match(rhMeta, /Alpöge and Claude/);
+assert.match(rhMeta, /OpenAI on Dedekind/);
+assert.match(rhMeta, /src\/Main\.lean/);
+assert.match(rhMeta, /Source catalogue status:<\/strong> open/);
 const hodgeCards = page.element('attempts-container').innerHTML;
 assert.equal(hodgeWithNotice.status, 'open');
 assert.match(page.element('problem-meta').innerHTML, /Problem Status:<\/strong> open<\/p>/);

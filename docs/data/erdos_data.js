@@ -328,22 +328,52 @@ var erdosProblems = {
       }
     ],
     "completion": 78.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-10-16",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/3.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean#L38"
     },
     "llm_completion": 78.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "OpenAI on progressions in sets with divergent reciprocal sum",
+        "outcome": "proved",
+        "summary": "The linked Lean result gives arbitrarily long arithmetic progressions whenever the sum of reciprocals of the positive elements diverges. Tao\u2019s database links the formal proof while leaving the informal question open pending a human reading.",
+        "date": "2026-10-16",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/paper.pdf"
+          },
+          {
+            "label": "Lean \u00b7 Conclusions.lean",
+            "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/Progressions/Results/Conclusions.lean#L38"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/3.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L41"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105484",
       "record_code": "WS-105484",
@@ -1763,23 +1793,57 @@ var erdosProblems = {
         }
       }
     ],
-    "completion": 84.0,
-    "status": "open",
+    "completion": 100,
+    "status": "solved (Lean)",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
+    "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
-    "is_solved": false,
+    "status_updated": "2026-11-29",
+    "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/14.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000033"
     },
     "llm_completion": 84.0,
-    "completion_source": "llm",
+    "completion_source": "database",
+    "proof_updates": [
+      {
+        "title": "Liam Kruer and Jensen Kohlmeyer resolve both Sidon-set questions",
+        "outcome": "solved",
+        "summary": "For every set of natural numbers, at least \u221aN/6000 integers up to N lack a unique unordered representation as a sum of two elements once N is sufficiently large. This proves the lower bound in part (i) and rules out little-o of \u221aN in part (ii). Maxence Faldor formalized both conclusions.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "maxencefaldor/formal-conjectures",
+            "url": "https://github.com/maxencefaldor/formal-conjectures"
+          },
+          {
+            "label": "Lean \u00b7 Solution.lean",
+            "url": "https://github.com/maxencefaldor/formal-conjectures/blob/f8ca11b0e4f774350028f2d10b8e61ae8fe05473/Solution.lean"
+          },
+          {
+            "label": "Palomar record",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-27-000033-v1.json"
+          },
+          {
+            "label": "Catalogue review",
+            "url": "https://github.com/teorth/erdosproblems/pull/506"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/14.lean"
+          },
+          {
+            "label": "Tao database \u00b7 solved",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L247"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105495",
       "record_code": "WS-105495",
@@ -2407,8 +2471,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/19.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -5757,8 +5821,8 @@ var erdosProblems = {
     "status_updated": "2026-08-24",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/49.lean"
     },
     "solution_formalization": {
       "state": "Lean",
@@ -6547,19 +6611,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/58.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/linrock/math-proofs/blob/1f6f15be04f783cf5fabcf7f8477b4d8c03c685c/erdos-58/Proofs/Layer1358.lean#L35"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -6605,8 +6669,8 @@ var erdosProblems = {
     "status_updated": "2026-08-24",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/59.lean"
     },
     "solution_formalization": {
       "state": "Lean",
@@ -6742,6 +6806,44 @@ var erdosProblems = {
     },
     "llm_completion": 68.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Howe, Huffman, Kohlmeyer and Kruer refute a uniform cycle bound",
+        "outcome": "disproved",
+        "summary": "Graphs with more edges than the four-cycle extremal number need not contain c\u221an ordinary four-cycles for any fixed c > 0. The construction gives failures at arbitrarily large graph orders. The authors\u2019 audit compares the proof with the original strict threshold and cycle count.",
+        "date": "2026-11-14",
+        "links": [
+          {
+            "label": "Ghuffy1/erdos60-jsp-submission",
+            "url": "https://github.com/Ghuffy1/erdos60-jsp-submission"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/Ghuffy1/erdos60-jsp-submission/blob/c9a937d45e88ae3672c4ee932973a51c1990b032/paper/erdos-60-proof.pdf"
+          },
+          {
+            "label": "Lean proof",
+            "url": "https://github.com/Ghuffy1/erdos60-jsp-submission/blob/c9a937d45e88ae3672c4ee932973a51c1990b032/JSP79.lean"
+          },
+          {
+            "label": "Statement audit",
+            "url": "https://github.com/Ghuffy1/erdos60-jsp-submission/blob/c9a937d45e88ae3672c4ee932973a51c1990b032/StatementAudit.lean"
+          },
+          {
+            "label": "Verification report",
+            "url": "https://github.com/Ghuffy1/erdos60-jsp-submission/blob/c9a937d45e88ae3672c4ee932973a51c1990b032/verification/report.md"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/60.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L1085"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105541",
       "record_code": "WS-105541",
@@ -6989,8 +7091,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/62.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -8020,19 +8122,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/72.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos72.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -8071,19 +8173,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/73.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos73.lean"
     },
     "llm_completion": 15.0,
     "completion_source": "database",
@@ -8271,6 +8373,36 @@ var erdosProblems = {
     },
     "llm_completion": 15.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Independent sets in the Specker graph",
+        "outcome": "pending",
+        "summary": "The submission uses the three-coordinate Specker graph to obtain near-linear independent sets in its sufficiently large finite subgraphs. Its source credits Przemek Chojecki for the finite bound. The Left to Solve snapshot marks this submission pending. A match to the intended problem remains to be assessed.",
+        "date": "2026-12-03",
+        "links": [
+          {
+            "label": "Left to Solve",
+            "url": "https://lefttosolve.com/p/Erdos75.erdos_75"
+          },
+          {
+            "label": "open-math-agents",
+            "url": "https://github.com/lefttosolve2/open-math-agents"
+          },
+          {
+            "label": "Lean \u00b7 Erdos75.erdos_75",
+            "url": "https://github.com/lefttosolve2/open-math-agents/blob/704b40b7e05fff0d457a3d639ab4d82b573ff5a0/proofs/Erdos75.erdos_75.lean"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/75.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L1358"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105556",
       "record_code": "WS-105556",
@@ -8515,8 +8647,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/78.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -8742,23 +8874,61 @@ var erdosProblems = {
         }
       }
     ],
-    "completion": 25.0,
-    "status": "open",
+    "completion": 100,
+    "status": "proved",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
+    "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
-    "is_solved": false,
+    "status_updated": "2026-10-15",
+    "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/81.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
       "url": null
     },
     "llm_completion": 25.0,
-    "completion_source": "llm",
+    "completion_source": "database",
+    "proof_updates": [
+      {
+        "title": "Clique partitions of chordal graphs",
+        "outcome": "proved",
+        "summary": "The catalogue review gives a bound of \u230an(n+1)/6\u230b cliques for the edge partition of a chordal graph. The linked Lean proof targets the general n\u00b2/6 + O(n) formulation. This reaches beyond the earlier split-graph case. Juan Pablo Traverso Gianini\u2019s series develops the sharp bounds and stability.",
+        "date": "2026-10-15",
+        "links": [
+          {
+            "label": "Left to Solve",
+            "url": "https://lefttosolve.com/p/Erdos81.erdos_81"
+          },
+          {
+            "label": "open-math-agents",
+            "url": "https://github.com/lefttosolve2/open-math-agents"
+          },
+          {
+            "label": "Lean \u00b7 Erdos81.erdos_81",
+            "url": "https://github.com/lefttosolve2/open-math-agents/blob/704b40b7e05fff0d457a3d639ab4d82b573ff5a0/proofs/Erdos81.erdos_81.lean"
+          },
+          {
+            "label": "Papers and related work",
+            "url": "https://github.com/jtraverso/erdos-81-chordal-clique-partitions"
+          },
+          {
+            "label": "Catalogue review",
+            "url": "https://github.com/teorth/erdosproblems/pull/506"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/81.lean"
+          },
+          {
+            "label": "Tao database \u00b7 proved",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L1464"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105562",
       "record_code": "WS-105562",
@@ -9319,19 +9489,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/88.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos88.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -9539,7 +9709,7 @@ var erdosProblems = {
     },
     "solution_formalization": {
       "state": "Lean",
-      "url": null
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos90.erdos_90.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -10045,13 +10215,13 @@ var erdosProblems = {
         }
       }
     ],
-    "completion": 40.0,
-    "status": "open",
+    "completion": 100,
+    "status": "disproved",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
+    "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
-    "is_solved": false,
+    "status_updated": "2026-10-16",
+    "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/96.lean"
@@ -10061,7 +10231,53 @@ var erdosProblems = {
       "url": null
     },
     "llm_completion": 40.0,
-    "completion_source": "llm",
+    "completion_source": "database",
+    "proof_updates": [
+      {
+        "title": "Superlinear unit distances in convex polygons",
+        "outcome": "disproved",
+        "summary": "Liam Kruer, Jensen Kohlmeyer and Liam Price construct convex polygons with at least a constant times n log log n unit-distance pairs. The ratio to n grows without bound, refuting the proposed linear upper bound.",
+        "date": "2026-10-16",
+        "links": [
+          {
+            "label": "lkruer/erdos-96-97-proof",
+            "url": "https://github.com/lkruer/erdos-96-97-proof"
+          },
+          {
+            "label": "96-97.pdf",
+            "url": "https://github.com/lkruer/erdos-96-97-proof/blob/90fd28e53183f44ae8271b8e71590ed18eb1c28b/96-97.pdf"
+          },
+          {
+            "label": "Erdos9697Complete.lean",
+            "url": "https://github.com/lkruer/erdos-96-97-proof/blob/90fd28e53183f44ae8271b8e71590ed18eb1c28b/Erdos9697Complete.lean"
+          },
+          {
+            "label": "Left to Solve",
+            "url": "https://lefttosolve.com/p/Erdos96.erdos_96"
+          },
+          {
+            "label": "open-math-agents",
+            "url": "https://github.com/lefttosolve2/open-math-agents"
+          },
+          {
+            "label": "Lean \u00b7 Erdos96.erdos_96",
+            "url": "https://github.com/lefttosolve2/open-math-agents/blob/704b40b7e05fff0d457a3d639ab4d82b573ff5a0/proofs/Erdos96.erdos_96.lean"
+          },
+          {
+            "label": "Catalogue review",
+            "url": "https://github.com/teorth/erdosproblems/pull/506"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/96.lean"
+          },
+          {
+            "label": "Tao database \u00b7 disproved",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L1746"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105577",
       "record_code": "WS-105577",
@@ -10156,13 +10372,13 @@ var erdosProblems = {
         }
       }
     ],
-    "completion": 45.0,
-    "status": "falsifiable",
+    "completion": 100,
+    "status": "disproved",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
+    "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
-    "is_solved": false,
+    "status_updated": "2026-10-16",
+    "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/97.lean"
@@ -10172,7 +10388,53 @@ var erdosProblems = {
       "url": null
     },
     "llm_completion": 45.0,
-    "completion_source": "llm",
+    "completion_source": "database",
+    "proof_updates": [
+      {
+        "title": "Four equidistant neighbours at every vertex",
+        "outcome": "disproved",
+        "summary": "Kruer, Kohlmeyer and Price construct convex polygons in which each vertex has at least four neighbours at unit distance. This defeats the proposed obstruction at every vertex simultaneously, a stronger requirement than just counting all unit distances.",
+        "date": "2026-10-16",
+        "links": [
+          {
+            "label": "lkruer/erdos-96-97-proof",
+            "url": "https://github.com/lkruer/erdos-96-97-proof"
+          },
+          {
+            "label": "96-97.pdf",
+            "url": "https://github.com/lkruer/erdos-96-97-proof/blob/90fd28e53183f44ae8271b8e71590ed18eb1c28b/96-97.pdf"
+          },
+          {
+            "label": "Erdos9697Complete.lean",
+            "url": "https://github.com/lkruer/erdos-96-97-proof/blob/90fd28e53183f44ae8271b8e71590ed18eb1c28b/Erdos9697Complete.lean"
+          },
+          {
+            "label": "Left to Solve",
+            "url": "https://lefttosolve.com/p/Erdos97.erdos_97"
+          },
+          {
+            "label": "open-math-agents",
+            "url": "https://github.com/lefttosolve2/open-math-agents"
+          },
+          {
+            "label": "Lean \u00b7 Erdos97.erdos_97",
+            "url": "https://github.com/lefttosolve2/open-math-agents/blob/704b40b7e05fff0d457a3d639ab4d82b573ff5a0/proofs/Erdos97.erdos_97.lean"
+          },
+          {
+            "label": "Catalogue review",
+            "url": "https://github.com/teorth/erdosproblems/pull/506"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/97.lean"
+          },
+          {
+            "label": "Tao database \u00b7 disproved",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L1764"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105578",
       "record_code": "WS-105578",
@@ -10566,8 +10828,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/102.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -10634,8 +10896,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/103.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -11021,13 +11283,13 @@ var erdosProblems = {
         }
       }
     ],
-    "completion": 30.0,
-    "status": "open",
+    "completion": 100,
+    "status": "disproved",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
+    "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
-    "is_solved": false,
+    "status_updated": "2026-10-16",
+    "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/108.lean"
@@ -11037,7 +11299,41 @@ var erdosProblems = {
       "url": null
     },
     "llm_completion": 30.0,
-    "completion_source": "llm",
+    "completion_source": "database",
+    "proof_updates": [
+      {
+        "title": "A counterexample at girth five",
+        "outcome": "disproved",
+        "summary": "The Kohlmeyer\u2013Kruer and Nguyen\u2013Walczak constructions allow arbitrarily high chromatic number without a subgraph of girth at least five and chromatic number at least five. This disproves the universal claim for girth thresholds at least five. The case of girth four is separate.",
+        "date": "2026-10-16",
+        "links": [
+          {
+            "label": "Left to Solve",
+            "url": "https://lefttosolve.com/p/Erdos108.erdos_108"
+          },
+          {
+            "label": "open-math-agents",
+            "url": "https://github.com/lefttosolve2/open-math-agents"
+          },
+          {
+            "label": "Lean \u00b7 Erdos108.erdos_108",
+            "url": "https://github.com/lefttosolve2/open-math-agents/blob/704b40b7e05fff0d457a3d639ab4d82b573ff5a0/proofs/Erdos108.erdos_108.lean"
+          },
+          {
+            "label": "Catalogue review",
+            "url": "https://github.com/teorth/erdosproblems/pull/505"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/108.lean"
+          },
+          {
+            "label": "Tao database \u00b7 disproved",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L1962"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105589",
       "record_code": "WS-105589",
@@ -11124,19 +11420,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "disproved",
+    "status": "disproved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-04-05",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/110.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos110.lean"
     },
     "llm_completion": 35.0,
     "completion_source": "database",
@@ -11192,22 +11488,52 @@ var erdosProblems = {
       }
     ],
     "completion": 30.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-12-04",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/111.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-19-000007"
     },
     "llm_completion": 30.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Bipartizing finite subgraphs",
+        "outcome": "proved",
+        "summary": "Jacob Parish formalizes the result that a graph of chromatic cardinal \u2135\u2081 must have finite subgraphs whose distance from bipartiteness grows faster than linearly in the vertex count.",
+        "date": "2026-12-04",
+        "links": [
+          {
+            "label": "plasma-ai/erdos-111",
+            "url": "https://github.com/plasma-ai/erdos-111"
+          },
+          {
+            "label": "Lean \u00b7 Solution.lean",
+            "url": "https://github.com/plasma-ai/erdos-111/blob/de72caf0e388c729697b6813f4ea90bfe1617c7b/Solution.lean"
+          },
+          {
+            "label": "Palomar record",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-10-19-000007-v1.json"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/111.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L2024"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105592",
       "record_code": "WS-105592",
@@ -11386,8 +11712,8 @@ var erdosProblems = {
     "status_updated": "2025-12-28",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/114.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -11600,19 +11926,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "disproved",
+    "status": "disproved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-12-04",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/118.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000051"
     },
     "llm_completion": 30.0,
     "completion_source": "database",
@@ -12462,22 +12788,48 @@ var erdosProblems = {
       }
     ],
     "completion": 25.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/130.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-130/Research/Basic.lean"
     },
     "llm_completion": 25.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Infinite chromatic number in general position",
+        "outcome": "partial",
+        "summary": "The construction avoids three collinear points and four concyclic points while giving an integer-distance graph with no finite colouring. This addresses the chromatic-number part. The clique-number question needs separate evidence.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "williamjblair/lean-proofs",
+            "url": "https://github.com/williamjblair/lean-proofs"
+          },
+          {
+            "label": "Lean \u00b7 Basic.lean",
+            "url": "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-130/Research/Basic.lean"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/130.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L2386"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105611",
       "record_code": "WS-105611",
@@ -12535,23 +12887,61 @@ var erdosProblems = {
         }
       }
     ],
-    "completion": 40.0,
-    "status": "open",
+    "completion": 100,
+    "status": "disproved",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
+    "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
-    "is_solved": false,
+    "status_updated": "2026-10-16",
+    "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/131.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
       "url": null
     },
     "llm_completion": 40.0,
-    "completion_source": "llm",
+    "completion_source": "database",
+    "proof_updates": [
+      {
+        "title": "Pham and Zakharov on non-dividing sets",
+        "outcome": "disproved",
+        "summary": "The earlier upper bound gives a negative answer to the proposed growth question. The October catalogue correction records the order N^(1/5+o(1)) for F(N). The linked formalization covers the Pham\u2013Zakharov bound.",
+        "date": "2026-10-16",
+        "links": [
+          {
+            "label": "Pham\u2013Zakharov paper",
+            "url": "https://arxiv.org/abs/2410.14624"
+          },
+          {
+            "label": "Left to Solve \u00b7 pham_zakharov",
+            "url": "https://lefttosolve.com/p/Erdos131.erdos_131.variants.pham_zakharov"
+          },
+          {
+            "label": "open-math-agents",
+            "url": "https://github.com/lefttosolve2/open-math-agents"
+          },
+          {
+            "label": "Lean \u00b7 Erdos131.erdos_131.variants.pham_zakharov",
+            "url": "https://github.com/lefttosolve2/open-math-agents/blob/704b40b7e05fff0d457a3d639ab4d82b573ff5a0/proofs/Erdos131.erdos_131.variants.pham_zakharov.lean"
+          },
+          {
+            "label": "Catalogue review",
+            "url": "https://github.com/teorth/erdosproblems/pull/505"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/131.lean"
+          },
+          {
+            "label": "Tao database \u00b7 disproved",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L2410"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105612",
       "record_code": "WS-105612",
@@ -12661,19 +13051,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "disproved",
+    "status": "disproved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/133.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos133.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -12814,19 +13204,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/136.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos136.lean"
     },
     "llm_completion": 40.0,
     "completion_source": "database",
@@ -12888,11 +13278,11 @@ var erdosProblems = {
       }
     ],
     "completion": 20.0,
-    "status": "open",
+    "status": "verifiable",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
+    "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-10-26",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
@@ -12904,6 +13294,24 @@ var erdosProblems = {
     },
     "llm_completion": 20.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Database classification updated to \u201cverifiable\u201d",
+        "outcome": "classification",
+        "summary": "The Erd\u0151s Problems Database changed the informal classification from \u201copen\u201d to \u201cverifiable\u201d. This is a change to the catalogue. No new proof or disproof is attributed here.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "Original problem",
+            "url": "https://www.erdosproblems.com/137"
+          },
+          {
+            "label": "Tao database \u00b7 verifiable",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L2529"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105618",
       "record_code": "WS-105618",
@@ -12974,22 +13382,52 @@ var erdosProblems = {
       }
     ],
     "completion": 42.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-10-16",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/138.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/ProgressionColoring/Main.lean#L12"
     },
     "llm_completion": 42.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "OpenAI on van der Waerden numbers",
+        "outcome": "proved",
+        "summary": "The lower bound is uniform over the number of colours. It implies that the kth root of the length forcing a monochromatic progression of length k tends to infinity, even after taking the infimum over colour counts of at least two.",
+        "date": "2026-10-16",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Lean \u00b7 Main.lean",
+            "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/ProgressionColoring/Main.lean#L12"
+          },
+          {
+            "label": "Manuscript",
+            "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Quantitative-Superexponential-Bounds-for-van-der-Waerden-Numbers-September-23-2026/paper.pdf"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/138.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L2547"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105619",
       "record_code": "WS-105619",
@@ -13333,13 +13771,13 @@ var erdosProblems = {
         }
       }
     ],
-    "completion": 68.0,
-    "status": "open",
+    "completion": 100,
+    "status": "solved",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
+    "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
-    "is_solved": false,
+    "status_updated": "2026-10-16",
+    "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/143.lean"
@@ -13349,7 +13787,61 @@ var erdosProblems = {
       "url": null
     },
     "llm_completion": 68.0,
-    "completion_source": "llm",
+    "completion_source": "database",
+    "proof_updates": [
+      {
+        "title": "Zero lower density and a counterexample to summability",
+        "outcome": "solved",
+        "summary": "Koukoulopoulos, Lamzouri and Lichtman give zero lower density for a well-separated set, resolving part (i). Mattia Apicella supplies a rational counterexample to the stronger reciprocal-logarithm summability assertion in part (ii). Separate Lean files address the two statements even though the statement catalogue still lists part (ii) as open.",
+        "date": "2026-10-16",
+        "links": [
+          {
+            "label": "Density paper",
+            "url": "https://arxiv.org/abs/2502.09539"
+          },
+          {
+            "label": "mapice/erdos-143-candidate-disproof",
+            "url": "https://github.com/mapice/erdos-143-candidate-disproof"
+          },
+          {
+            "label": "Erdos143/Main.lean",
+            "url": "https://github.com/mapice/erdos-143-candidate-disproof/blob/a3af68479376baaff4fa02cab8f40909f48ce772/Erdos143/Main.lean"
+          },
+          {
+            "label": "Left to Solve \u00b7 i",
+            "url": "https://lefttosolve.com/p/Erdos143.erdos_143.parts.i"
+          },
+          {
+            "label": "open-math-agents",
+            "url": "https://github.com/lefttosolve2/open-math-agents"
+          },
+          {
+            "label": "Lean \u00b7 Erdos143.erdos_143.parts.i",
+            "url": "https://github.com/lefttosolve2/open-math-agents/blob/704b40b7e05fff0d457a3d639ab4d82b573ff5a0/proofs/Erdos143.erdos_143.parts.i.lean"
+          },
+          {
+            "label": "Left to Solve \u00b7 ii",
+            "url": "https://lefttosolve.com/p/Erdos143.erdos_143.parts.ii"
+          },
+          {
+            "label": "Lean \u00b7 Erdos143.erdos_143.parts.ii",
+            "url": "https://github.com/lefttosolve2/open-math-agents/blob/704b40b7e05fff0d457a3d639ab4d82b573ff5a0/proofs/Erdos143.erdos_143.parts.ii.lean"
+          },
+          {
+            "label": "Catalogue review",
+            "url": "https://github.com/teorth/erdosproblems/pull/506"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/143.lean"
+          },
+          {
+            "label": "Tao database \u00b7 solved",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L2640"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105624",
       "record_code": "WS-105624",
@@ -13701,8 +14193,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/148.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -13780,11 +14272,11 @@ var erdosProblems = {
       }
     ],
     "completion": 50.0,
-    "status": "open",
+    "status": "falsifiable",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-10-26",
     "is_solved": false,
     "statement_formalization": {
       "state": "no",
@@ -13796,6 +14288,24 @@ var erdosProblems = {
     },
     "llm_completion": 50.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Database classification updated to \u201cfalsifiable\u201d",
+        "outcome": "classification",
+        "summary": "The Erd\u0151s Problems Database changed the informal classification from \u201copen\u201d to \u201cfalsifiable\u201d. This is a change to the catalogue. No new proof or disproof is attributed here.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "Original problem",
+            "url": "https://www.erdosproblems.com/149"
+          },
+          {
+            "label": "Tao database \u00b7 falsifiable",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L2755"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105630",
       "record_code": "WS-105630",
@@ -13917,15 +14427,15 @@ var erdosProblems = {
       }
     ],
     "completion": 58.0,
-    "status": "open",
+    "status": "falsifiable",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-10-26",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/151.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -13933,6 +14443,24 @@ var erdosProblems = {
     },
     "llm_completion": 58.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Database classification updated to \u201cfalsifiable\u201d",
+        "outcome": "classification",
+        "summary": "The Erd\u0151s Problems Database changed the informal classification from \u201copen\u201d to \u201cfalsifiable\u201d. This is a change to the catalogue. No new proof or disproof is attributed here.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "Original problem",
+            "url": "https://www.erdosproblems.com/151"
+          },
+          {
+            "label": "Tao database \u00b7 falsifiable",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L2792"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105632",
       "record_code": "WS-105632",
@@ -14310,19 +14838,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/157.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos157/Unconditional.lean"
     },
     "llm_completion": 20.0,
     "completion_source": "database",
@@ -14589,8 +15117,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/161.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -14657,8 +15185,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/162.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -14701,19 +15229,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-09-13",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/163.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos163.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -14827,8 +15355,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/165.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -14871,19 +15399,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/166.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos166.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -14946,8 +15474,8 @@ var erdosProblems = {
     "status_updated": "2025-09-28",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/167.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -15086,8 +15614,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/169.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -15270,22 +15798,48 @@ var erdosProblems = {
       }
     ],
     "completion": 30.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/172.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/cadamcat/hindman-sums-products-lean4/blob/3064cac5f9133a968482886ab1c7a1d69c16207f/audit/Erdos172.lean#L18"
     },
     "llm_completion": 30.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Monochromatic sums and products",
+        "outcome": "proved",
+        "summary": "The Lean development of OpenAI\u2019s result finds arbitrarily large finite sets in any finite colouring of the naturals for which all nonempty subset sums and products have one common colour.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "cadamcat/hindman-sums-products-lean4",
+            "url": "https://github.com/cadamcat/hindman-sums-products-lean4"
+          },
+          {
+            "label": "Lean \u00b7 Erdos172.lean",
+            "url": "https://github.com/cadamcat/hindman-sums-products-lean4/blob/3064cac5f9133a968482886ab1c7a1d69c16207f/audit/Erdos172.lean#L18"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/172.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L3189"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105653",
       "record_code": "WS-105653",
@@ -15340,22 +15894,52 @@ var erdosProblems = {
       }
     ],
     "completion": 30.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-12-04",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/173.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-19-000008"
     },
     "llm_completion": 30.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Two-colourings of the plane",
+        "outcome": "proved",
+        "summary": "Jacob Parish formalizes the existence of monochromatic congruent copies for all but at most one triangle type in any two-colouring. No measurability hypothesis is imposed.",
+        "date": "2026-12-04",
+        "links": [
+          {
+            "label": "plasma-ai/erdos-173",
+            "url": "https://github.com/plasma-ai/erdos-173"
+          },
+          {
+            "label": "Lean \u00b7 Solution.lean",
+            "url": "https://github.com/plasma-ai/erdos-173/blob/4a368a652753fab53272f7a747755876f04bc2cc/Solution.lean"
+          },
+          {
+            "label": "Palomar record",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-10-19-000008-v1.json"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/173.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L3209"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105654",
       "record_code": "WS-105654",
@@ -15417,8 +16001,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/174.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -15843,22 +16427,48 @@ var erdosProblems = {
       }
     ],
     "completion": 30.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/181.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/cadamcat/hypercube-ramsey-lean4/blob/ad206e1bf8240c28b538dfe72f10364cbc1591da/HypercubeRamsey/Main.lean#L14"
     },
     "llm_completion": 30.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Ramsey numbers of hypercubes",
+        "outcome": "proved",
+        "summary": "The linked theorem bounds the diagonal Ramsey number of the n-dimensional hypercube by an absolute constant times 2\u207f. This is linear in the number of vertices of the cube.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "cadamcat/hypercube-ramsey-lean4",
+            "url": "https://github.com/cadamcat/hypercube-ramsey-lean4"
+          },
+          {
+            "label": "Lean \u00b7 Main.lean",
+            "url": "https://github.com/cadamcat/hypercube-ramsey-lean4/blob/ad206e1bf8240c28b538dfe72f10364cbc1591da/HypercubeRamsey/Main.lean#L14"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/181.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L3359"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105662",
       "record_code": "WS-105662",
@@ -16030,22 +16640,52 @@ var erdosProblems = {
       }
     ],
     "completion": 30.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-10-16",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/184.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/CycleDecomposition/Main.lean#L207"
     },
     "llm_completion": 30.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "OpenAI on the Erd\u0151s\u2013Gallai decomposition",
+        "outcome": "proved",
+        "summary": "The proof partitions the edges of any n-vertex graph into at most a constant times n pieces. Each piece is a cycle or a single edge, as required by the conjecture.",
+        "date": "2026-10-16",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Lean \u00b7 Main.lean",
+            "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/CycleDecomposition/Main.lean#L207"
+          },
+          {
+            "label": "Manuscript",
+            "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-linear-cycle-and-edge-decomposition-of-every-graph-September-24-2026/main.pdf"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/184.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L3421"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105665",
       "record_code": "WS-105665",
@@ -16139,8 +16779,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/186.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -16394,8 +17034,8 @@ var erdosProblems = {
     "status_updated": "2026-09-15",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/190.lean"
     },
     "solution_formalization": {
       "state": "Lean",
@@ -16743,23 +17383,57 @@ var erdosProblems = {
         }
       }
     ],
-    "completion": 30.0,
-    "status": "open",
+    "completion": 100,
+    "status": "disproved (Lean)",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
+    "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
-    "is_solved": false,
+    "status_updated": "2026-11-29",
+    "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/196.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/lkruer/conjectures/blob/8ede860e8fc90a300207a2c17e8aefe6167b3086/problems/erdos-196/lean/Erdos196.lean"
     },
     "llm_completion": 30.0,
-    "completion_source": "llm",
+    "completion_source": "database",
+    "proof_updates": [
+      {
+        "title": "Boon Suan Ho\u2019s permutation avoiding four terms",
+        "outcome": "disproved",
+        "summary": "Ho constructs a permutation of the natural numbers with no monotone four-term arithmetic progression. This single example refutes the proposed property of every permutation. The September paper and the later Lean formalization are separate sources.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "Paper",
+            "url": "https://arxiv.org/abs/2609.12780"
+          },
+          {
+            "label": "lkruer/conjectures",
+            "url": "https://github.com/lkruer/conjectures"
+          },
+          {
+            "label": "Lean proof",
+            "url": "https://github.com/lkruer/conjectures/blob/8ede860e8fc90a300207a2c17e8aefe6167b3086/problems/erdos-196/lean/Erdos196.lean"
+          },
+          {
+            "label": "Catalogue review",
+            "url": "https://github.com/teorth/erdosproblems/pull/506"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/196.lean"
+          },
+          {
+            "label": "Tao database \u00b7 disproved",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L3653"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105677",
       "record_code": "WS-105677",
@@ -17471,8 +18145,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/207.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -17652,19 +18326,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-12-09",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/210.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000062"
     },
     "llm_completion": 55.0,
     "completion_source": "database",
@@ -17703,19 +18377,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/211.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos211.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -18124,8 +18798,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/217.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -18597,19 +19271,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/225.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos225.lean"
     },
     "llm_completion": 20.0,
     "completion_source": "database",
@@ -18954,19 +19628,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/232.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos232.lean"
     },
     "llm_completion": 40.0,
     "completion_source": "database",
@@ -19179,19 +19853,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/235.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos235.lean"
     },
     "llm_completion": 30.0,
     "completion_source": "database",
@@ -19324,8 +19998,8 @@ var erdosProblems = {
     "status_updated": "2026-03-04",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/237.lean"
     },
     "solution_formalization": {
       "state": "Lean",
@@ -19467,7 +20141,7 @@ var erdosProblems = {
     },
     "solution_formalization": {
       "state": "Lean",
-      "url": null
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos239.erdos_239.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -19506,19 +20180,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/240.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos240.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -20477,22 +21151,52 @@ var erdosProblems = {
       }
     ],
     "completion": 78.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-12-04",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/252.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-12-000001"
     },
     "llm_completion": 78.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Irrationality of factorial divisor sums",
+        "outcome": "proved",
+        "summary": "The registered Lean solution treats every positive integer parameter k in the factorially weighted divisor-sum series. Its conclusion is irrationality for the entire indexed family.",
+        "date": "2026-12-04",
+        "links": [
+          {
+            "label": "tokengr1nder/Erdos252",
+            "url": "https://github.com/tokengr1nder/Erdos252"
+          },
+          {
+            "label": "Lean \u00b7 Erdos252/Solution.lean",
+            "url": "https://github.com/tokengr1nder/Erdos252/blob/575f822540523120bcfc9e0d59fcbf731fa8b7b9/Erdos252/Solution.lean"
+          },
+          {
+            "label": "Palomar record",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-10-12-000001-v1.json"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/252.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L4697"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105733",
       "record_code": "WS-105733",
@@ -20614,22 +21318,48 @@ var erdosProblems = {
       }
     ],
     "completion": 35.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/254.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-254/Research/Basic.lean"
     },
     "llm_completion": 35.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Representation by distinct summands",
+        "outcome": "proved",
+        "summary": "Growth in dyadic intervals and divergence of the distances to integers for every nontrivial rotation suffice to represent every sufficiently large integer as a sum of distinct members.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "williamjblair/lean-proofs",
+            "url": "https://github.com/williamjblair/lean-proofs"
+          },
+          {
+            "label": "Lean \u00b7 Basic.lean",
+            "url": "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-254/Research/Basic.lean"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/254.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L4739"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105735",
       "record_code": "WS-105735",
@@ -21093,22 +21823,48 @@ var erdosProblems = {
       }
     ],
     "completion": 50.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/260.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/Hanziwww/erdos260/blob/1f2baf4547f2c2805cdd160611b0b983f43941aa/Erdos260/DeepMind.lean#L92-L132"
     },
     "llm_completion": 50.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Wang on sparse weighted binary expansions",
+        "outcome": "proved",
+        "summary": "The formal argument gives irrationality of the sum of a\u2099 divided by 2 raised to a\u2099 when the sequence is strictly increasing and a\u2099/n tends to infinity.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "Hanziwww/erdos260",
+            "url": "https://github.com/Hanziwww/erdos260"
+          },
+          {
+            "label": "Lean \u00b7 DeepMind.lean",
+            "url": "https://github.com/Hanziwww/erdos260/blob/1f2baf4547f2c2805cdd160611b0b983f43941aa/Erdos260/DeepMind.lean#L92-L132"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/260.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L4854"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105741",
       "record_code": "WS-105741",
@@ -21663,22 +22419,48 @@ var erdosProblems = {
       }
     ],
     "completion": 78.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/267.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-267/Research/Basic.lean"
     },
     "llm_completion": 78.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Lacunary Fibonacci reciprocals",
+        "outcome": "proved",
+        "summary": "If successive indices have ratio bounded below by a constant greater than one, the sum of their Fibonacci reciprocals is irrational. This concerns the stated lacunary case.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "williamjblair/lean-proofs",
+            "url": "https://github.com/williamjblair/lean-proofs"
+          },
+          {
+            "label": "Lean \u00b7 Basic.lean",
+            "url": "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-267/Research/Basic.lean"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/267.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L4988"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105748",
       "record_code": "WS-105748",
@@ -23110,19 +23892,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/284.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos284.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -23173,7 +23955,7 @@ var erdosProblems = {
     },
     "solution_formalization": {
       "state": "Lean",
-      "url": null
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos285.erdos_285.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -23212,19 +23994,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/286.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos286.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -23545,22 +24327,48 @@ var erdosProblems = {
       }
     ],
     "completion": 25.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-12-06",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/289.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/lfsong-google/formal-conjectures/blob/ff33e501bb78a90ae4703e22e052f8bb38e10146/FormalConjectures/ErdosProblems/289.lean#L9514"
     },
     "llm_completion": 25.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "An interval decomposition of one",
+        "outcome": "proved",
+        "summary": "For all sufficiently large k, the formal solution gives k separated intervals of at least two consecutive integers each. The sum of the reciprocals over all those intervals equals one.",
+        "date": "2026-12-06",
+        "links": [
+          {
+            "label": "lfsong-google/formal-conjectures",
+            "url": "https://github.com/lfsong-google/formal-conjectures"
+          },
+          {
+            "label": "Lean \u00b7 289.lean",
+            "url": "https://github.com/lfsong-google/formal-conjectures/blob/ff33e501bb78a90ae4703e22e052f8bb38e10146/FormalConjectures/ErdosProblems/289.lean#L9514"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/289.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L5411"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105770",
       "record_code": "WS-105770",
@@ -23782,19 +24590,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/292.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos292.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -23892,23 +24700,53 @@ var erdosProblems = {
         }
       }
     ],
-    "completion": 48.0,
-    "status": "open",
+    "completion": 100,
+    "status": "solved",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
+    "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
-    "is_solved": false,
+    "status_updated": "2026-10-16",
+    "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/293.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
       "url": null
     },
     "llm_completion": 48.0,
-    "completion_source": "llm",
+    "completion_source": "database",
+    "proof_updates": [
+      {
+        "title": "Doubly exponential growth of the unit-fraction threshold",
+        "outcome": "solved",
+        "summary": "The catalogue review credits a Bloom\u2013van Doorn exposition of OpenAI\u2019s lower bound log log v(k) \u226b k, giving the conjectured doubly exponential scale. The earlier van Doorn\u2013Tang result log v(k) \u226b k\u00b2 gives a weaker lower bound. The attached review explains the distinction.",
+        "date": "2026-10-16",
+        "links": [
+          {
+            "label": "Earlier paper",
+            "url": "https://arxiv.org/abs/2512.22083"
+          },
+          {
+            "label": "Original problem and exposition",
+            "url": "https://www.erdosproblems.com/293"
+          },
+          {
+            "label": "Catalogue review",
+            "url": "https://github.com/teorth/erdosproblems/pull/546"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/293.lean"
+          },
+          {
+            "label": "Tao database \u00b7 solved",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L5500"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105774",
       "record_code": "WS-105774",
@@ -23951,8 +24789,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/294.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -24164,8 +25002,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/297.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -24691,13 +25529,13 @@ var erdosProblems = {
         }
       }
     ],
-    "completion": 27.0,
-    "status": "open",
+    "completion": 100,
+    "status": "proved",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
+    "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
-    "is_solved": false,
+    "status_updated": "2026-10-16",
+    "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/304.lean"
@@ -24707,7 +25545,41 @@ var erdosProblems = {
       "url": null
     },
     "llm_completion": 27.0,
-    "completion_source": "llm",
+    "completion_source": "database",
+    "proof_updates": [
+      {
+        "title": "OpenAI on short Egyptian fractions",
+        "outcome": "proved",
+        "summary": "The bound N(b) = O(log log b) limits the worst-case number of distinct unit fractions needed to represent a fraction with denominator b. Together with the lower bound, this fixes the order of growth up to absolute factors. The October status update follows the September manuscript.",
+        "date": "2026-10-16",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf"
+          },
+          {
+            "label": "Lean \u00b7 Main.lean",
+            "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/ShortEgyptian/Main.lean#L33"
+          },
+          {
+            "label": "Catalogue review",
+            "url": "https://github.com/teorth/erdosproblems/pull/505"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/304.lean"
+          },
+          {
+            "label": "Tao database \u00b7 proved",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L5698"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105785",
       "record_code": "WS-105785",
@@ -24743,19 +25615,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/305.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos305.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -24853,22 +25725,48 @@ var erdosProblems = {
       }
     ],
     "completion": 34.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/306.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/linrock/math-proofs/blob/e1a5e2a3317007f0e31b98bf2e80383187b31238/erdos-306/Solution.lean#L34"
     },
     "llm_completion": 34.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "S. Li on semiprime denominators",
+        "outcome": "proved",
+        "summary": "Every positive rational with squarefree reduced denominator is represented as a sum of distinct unit fractions whose denominators are each the product of two different primes.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "linrock/math-proofs",
+            "url": "https://github.com/linrock/math-proofs"
+          },
+          {
+            "label": "Lean \u00b7 Solution.lean",
+            "url": "https://github.com/linrock/math-proofs/blob/e1a5e2a3317007f0e31b98bf2e80383187b31238/erdos-306/Solution.lean#L34"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/306.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L5736"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105787",
       "record_code": "WS-105787",
@@ -25015,19 +25913,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/308.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos308.lean"
     },
     "llm_completion": 80.0,
     "completion_source": "database",
@@ -25235,8 +26133,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/311.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -25893,19 +26791,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-04-04",
+    "status_updated": "2026-09-16",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/318.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/CollinYuanjieRen/awards/blob/8c4f1b2b4b9d1e7fb872340b7ae88dde5e862097/submissions/jsp-000264-cyr/README.md"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -26019,6 +26917,36 @@ var erdosProblems = {
     },
     "llm_completion": 60.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "A coefficient formula for a reciprocal-sum extremum",
+        "outcome": "pending",
+        "summary": "The submission scales reciprocals by a factorial and represents the finite extremal cardinality through a polynomial coefficient. The Left to Solve snapshot marks this submission pending. A match to the intended problem remains to be assessed.",
+        "date": "2026-12-09",
+        "links": [
+          {
+            "label": "Left to Solve",
+            "url": "https://lefttosolve.com/p/Erdos319.erdos_319"
+          },
+          {
+            "label": "open-math-agents",
+            "url": "https://github.com/lefttosolve2/open-math-agents"
+          },
+          {
+            "label": "Lean \u00b7 Erdos319.erdos_319",
+            "url": "https://github.com/lefttosolve2/open-math-agents/blob/704b40b7e05fff0d457a3d639ab4d82b573ff5a0/proofs/Erdos319.erdos_319.lean"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/319.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L5991"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105800",
       "record_code": "WS-105800",
@@ -26620,8 +27548,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/327.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -27208,6 +28136,56 @@ var erdosProblems = {
     },
     "llm_completion": 40.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Nikhil Kadalge and Claude compute eight exact orders",
+        "outcome": "partial",
+        "summary": "For orders r = 4 through 11, the largest exact orders are respectively 10, 15, 20, 25, 32, 39, 46 and 55. Each matches Plagne\u2019s lower bound \u230ar(r+4)/3\u230b. The December 13 revision adds r = 10 and 11. The general formula remains open.",
+        "date": "2026-12-13",
+        "links": [
+          {
+            "label": "nik190799/math-proofs/erdos-336",
+            "url": "https://github.com/nik190799/math-proofs/tree/c2575e1617f53fbd598063eb052a105867fd5d40/erdos-336"
+          },
+          {
+            "label": "Lean \u00b7 h(4)",
+            "url": "https://github.com/nik190799/math-proofs/blob/c2575e1617f53fbd598063eb052a105867fd5d40/erdos-336/H4.lean"
+          },
+          {
+            "label": "Lean \u00b7 h(5)",
+            "url": "https://github.com/nik190799/math-proofs/blob/c2575e1617f53fbd598063eb052a105867fd5d40/erdos-336/H5.lean"
+          },
+          {
+            "label": "Lean \u00b7 h(6)",
+            "url": "https://github.com/nik190799/math-proofs/blob/c2575e1617f53fbd598063eb052a105867fd5d40/erdos-336/H6.lean"
+          },
+          {
+            "label": "Lean \u00b7 h(7)",
+            "url": "https://github.com/nik190799/math-proofs/blob/c2575e1617f53fbd598063eb052a105867fd5d40/erdos-336/H7.lean"
+          },
+          {
+            "label": "Lean \u00b7 h(8)",
+            "url": "https://github.com/nik190799/math-proofs/blob/c2575e1617f53fbd598063eb052a105867fd5d40/erdos-336/H8.lean"
+          },
+          {
+            "label": "Lean \u00b7 h(9)",
+            "url": "https://github.com/nik190799/math-proofs/blob/c2575e1617f53fbd598063eb052a105867fd5d40/erdos-336/H9.lean"
+          },
+          {
+            "label": "Lean \u00b7 h(10)",
+            "url": "https://github.com/nik190799/math-proofs/blob/c2575e1617f53fbd598063eb052a105867fd5d40/erdos-336/H10.lean"
+          },
+          {
+            "label": "Lean \u00b7 h(11)",
+            "url": "https://github.com/nik190799/math-proofs/blob/c2575e1617f53fbd598063eb052a105867fd5d40/erdos-336/H11.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L6315"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105817",
       "record_code": "WS-105817",
@@ -27318,8 +28296,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/338.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -27498,22 +28476,48 @@ var erdosProblems = {
       }
     ],
     "completion": 60.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/341.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos341.lean#L12"
     },
     "llm_completion": 60.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Z. Li on a greedy sequence",
+        "outcome": "disproved",
+        "summary": "A finite initial segment leads to a greedy continuation whose successive gaps are never eventually periodic. This disproves the proposed periodicity for all initial segments.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "plby/lean-proofs",
+            "url": "https://github.com/plby/lean-proofs"
+          },
+          {
+            "label": "Lean \u00b7 Erdos341.lean",
+            "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos341.lean#L12"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/341.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L6406"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105822",
       "record_code": "WS-105822",
@@ -27617,19 +28621,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-09-16",
     "is_solved": true,
     "statement_formalization": {
       "state": "no",
       "url": null
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/CollinYuanjieRen/awards/blob/46ae0c27d3bb808ff4419cf0c88cac7afafa73f1/submissions/jsp-000285-cyr/README.md"
     },
     "llm_completion": 35.0,
     "completion_source": "database",
@@ -27668,19 +28672,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/344.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos344.lean"
     },
     "llm_completion": 35.0,
     "completion_source": "database",
@@ -27743,8 +28747,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/345.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -28024,6 +29028,36 @@ var erdosProblems = {
     },
     "llm_completion": 45.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "An interval certificate for geometric sequences",
+        "outcome": "pending",
+        "summary": "The submitted characterization uses a finite interval certificate for completeness of the rounded sequence \u230at\u03b1\u207f\u230b. The Left to Solve snapshot marks this submission pending. A match to the intended problem remains to be assessed.",
+        "date": "2026-12-09",
+        "links": [
+          {
+            "label": "Left to Solve",
+            "url": "https://lefttosolve.com/p/Erdos349.erdos_349"
+          },
+          {
+            "label": "open-math-agents",
+            "url": "https://github.com/lefttosolve2/open-math-agents"
+          },
+          {
+            "label": "Lean \u00b7 Erdos349.erdos_349",
+            "url": "https://github.com/lefttosolve2/open-math-agents/blob/704b40b7e05fff0d457a3d639ab4d82b573ff5a0/proofs/Erdos349.erdos_349.lean"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/349.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L6567"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105830",
       "record_code": "WS-105830",
@@ -28720,8 +29754,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/360.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -29074,8 +30108,8 @@ var erdosProblems = {
     "status_updated": "2025-09-20",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/365.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -29338,8 +30372,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/368.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -29567,22 +30601,52 @@ var erdosProblems = {
       }
     ],
     "completion": 70.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-10-16",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/371.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/JointDickman/PaperMain.lean#L21"
     },
     "llm_completion": 70.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "OpenAI on largest prime factors",
+        "outcome": "proved",
+        "summary": "The formal result assigns natural density \u00bd to the integers n for which the largest prime factor of n+1 exceeds that of n. It also records the decreasing comparison.",
+        "date": "2026-10-16",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Lean \u00b7 PaperMain.lean",
+            "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/JointDickman/PaperMain.lean#L21"
+          },
+          {
+            "label": "Manuscript",
+            "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/paper.pdf"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/371.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L6986"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105852",
       "record_code": "WS-105852",
@@ -30365,8 +31429,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/382.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -30508,7 +31572,7 @@ var erdosProblems = {
     },
     "solution_formalization": {
       "state": "Lean",
-      "url": null
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos384.erdos_384.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -30868,8 +31932,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/388.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -31216,8 +32280,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/393.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -31283,22 +32347,48 @@ var erdosProblems = {
       }
     ],
     "completion": 30.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-10-28",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/394.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-394/Research/FirstQuestion.lean"
     },
     "llm_completion": 30.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "A logarithmic saving for two consecutive factors",
+        "outcome": "partial",
+        "summary": "For the least m with n dividing m(m+1), the first-moment sum up to x saves a positive power of log x over x\u00b2. The comparison for longer products in part (ii) is separate.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "williamjblair/lean-proofs",
+            "url": "https://github.com/williamjblair/lean-proofs"
+          },
+          {
+            "label": "Lean \u00b7 FirstQuestion.lean",
+            "url": "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-394/Research/FirstQuestion.lean"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/394.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L7416"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105875",
       "record_code": "WS-105875",
@@ -31916,8 +33006,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/404.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -31972,7 +33062,7 @@ var erdosProblems = {
     },
     "solution_formalization": {
       "state": "Lean",
-      "url": null
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos405.erdos_405.lean"
     },
     "llm_completion": 30.0,
     "completion_source": "database",
@@ -32085,19 +33175,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/407.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos407.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -32159,22 +33249,52 @@ var erdosProblems = {
       }
     ],
     "completion": 45.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-12-04",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/408.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-19-000009"
     },
     "llm_completion": 45.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Iterated totient heights",
+        "outcome": "proved",
+        "summary": "Jacob Parish formalizes a normal order \u03b1 log n for the number of totient iterations needed to reach one. The mean-square estimate gives a limiting distribution concentrated at \u03b1 for the normalized height.",
+        "date": "2026-12-04",
+        "links": [
+          {
+            "label": "plasma-ai/erdos-408",
+            "url": "https://github.com/plasma-ai/erdos-408"
+          },
+          {
+            "label": "Lean \u00b7 Solution.lean",
+            "url": "https://github.com/plasma-ai/erdos-408/blob/4ea44bf911f8668aec10ec25c4b309e8ed476666/Solution.lean"
+          },
+          {
+            "label": "Palomar record",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-10-19-000009-v1.json"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/408.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L7682"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105889",
       "record_code": "WS-105889",
@@ -32393,8 +33513,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/411.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -32971,8 +34091,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/420.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -33069,19 +34189,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/421.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos421.lean"
     },
     "llm_completion": 70.0,
     "completion_source": "database",
@@ -33310,20 +34430,46 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/424.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos424.lean#L6409"
     },
+    "proof_updates": [
+      {
+        "title": "Density for the product-minus-one construction",
+        "outcome": "partial",
+        "summary": "Starting from two and three, closure under xy\u22121 for distinct elements produces a set of positive lower density. Existence of a natural density is a stronger assertion.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "plby/lean-proofs",
+            "url": "https://github.com/plby/lean-proofs"
+          },
+          {
+            "label": "Lean \u00b7 Erdos424.lean",
+            "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos424.lean#L6409"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/424.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L7983"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105905",
       "record_code": "WS-105905",
@@ -33398,8 +34544,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/425.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -33715,8 +34861,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/430.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -33789,20 +34935,50 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/431.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/Ostmann/Complete.lean#L16"
     },
+    "proof_updates": [
+      {
+        "title": "OpenAI on inverse Goldbach",
+        "outcome": "disproved",
+        "summary": "The formal proof rules out two infinite sets whose sumset agrees with the primes apart from finitely many exceptions. This is an additive decomposition of the primes, distinct from representing even numbers.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Lean \u00b7 Complete.lean",
+            "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/Ostmann/Complete.lean#L16"
+          },
+          {
+            "label": "Manuscript",
+            "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/the-additive-indecomposability-of-the-primes-September-24-2026/paper.pdf"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/431.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L8115"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105912",
       "record_code": "WS-105912",
@@ -33877,8 +35053,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/432.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -33931,7 +35107,7 @@ var erdosProblems = {
     },
     "solution_formalization": {
       "state": "Lean",
-      "url": null
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos433.erdos_433.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -34111,8 +35287,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/436.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -34153,19 +35329,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/437.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos437.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -34204,19 +35380,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/438.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos438.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -34306,19 +35482,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-12-27",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/440.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos440.lean"
     },
     "llm_completion": 65.0,
     "completion_source": "database",
@@ -34357,19 +35533,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "disproved",
+    "status": "disproved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-09-16",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/441.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/CollinYuanjieRen/awards/blob/7d38593f55eb49c6854a4d0b2fc7bee33f33e4a9/submissions/jsp-000360-cyr/README.md"
     },
     "llm_completion": 50.0,
     "completion_source": "database",
@@ -34510,19 +35686,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/444.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos444.lean"
     },
     "llm_completion": 45.0,
     "completion_source": "database",
@@ -34640,19 +35816,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-30",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/446.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos446.lean#L57"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -34958,8 +36134,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/451.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -35590,8 +36766,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/460.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -35667,8 +36843,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/461.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -35965,19 +37141,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/466.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos466.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -36051,8 +37227,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/467.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -36128,8 +37304,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/468.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -36322,8 +37498,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/471.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -36413,8 +37589,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/472.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -36455,19 +37631,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/473.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos473.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -36587,8 +37763,8 @@ var erdosProblems = {
     "status_updated": "2026-02-23",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/475.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -36705,19 +37881,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/477.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos477.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -36997,7 +38173,7 @@ var erdosProblems = {
     },
     "solution_formalization": {
       "state": "Lean",
-      "url": null
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos481.erdos_481.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -37036,19 +38212,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-09-26",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/482.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/gotrevor/lean-gallery/blob/a834bbad2f36eedcc16066b2bc4da49f98ab5b85/LeanGallery/NumberTheory/Erdos482/Statement.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -37122,8 +38298,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/483.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -37215,19 +38391,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/485.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos485.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -37294,20 +38470,46 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/486.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos486.lean#L20"
     },
+    "proof_updates": [
+      {
+        "title": "A sieve with no logarithmic density",
+        "outcome": "disproved",
+        "summary": "The counterexample chooses forbidden residue sets so that the surviving integers do not have a logarithmic density. The sieve only enforces conditions from moduli below the candidate integer.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "plby/lean-proofs",
+            "url": "https://github.com/plby/lean-proofs"
+          },
+          {
+            "label": "Lean \u00b7 Erdos486.lean",
+            "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos486.lean#L20"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/486.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L9166"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105967",
       "record_code": "WS-105967",
@@ -37499,20 +38701,46 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/489.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-489/F061/Erdos489.lean"
     },
+    "proof_updates": [
+      {
+        "title": "Second moments of gaps in a sifted set",
+        "outcome": "proved",
+        "summary": "If the count of excluded divisors up to x is little-o of \u221ax and infinitely many integers survive, the normalized sum of squared successive gaps among survivors has a finite limit.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "williamjblair/lean-proofs",
+            "url": "https://github.com/williamjblair/lean-proofs"
+          },
+          {
+            "label": "Lean \u00b7 Erdos489.lean",
+            "url": "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-489/F061/Erdos489.lean"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/489.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L9228"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-105970",
       "record_code": "WS-105970",
@@ -37599,19 +38827,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/491.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos491.lean"
     },
     "llm_completion": 30.0,
     "completion_source": "database",
@@ -38155,8 +39383,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/500.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -38418,8 +39646,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/504.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -39123,8 +40351,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/514.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -39474,20 +40702,46 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/520.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos520.lean#L24"
     },
+    "proof_updates": [
+      {
+        "title": "H\u00f8ystad on random multiplicative sums",
+        "outcome": "disproved",
+        "summary": "H\u00f8ystad\u2019s work with GPT and Claude rules out a fixed positive almost-sure limsup for Rademacher multiplicative sums at the proposed \u221a(N log log N) normalization.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "plby/lean-proofs",
+            "url": "https://github.com/plby/lean-proofs"
+          },
+          {
+            "label": "Lean \u00b7 Erdos520.lean",
+            "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos520.lean#L24"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/520.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L9825"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106001",
       "record_code": "WS-106001",
@@ -39577,22 +40831,48 @@ var erdosProblems = {
       }
     ],
     "completion": 81.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/521.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-521/Research/LateFourthFinal.lean"
     },
     "llm_completion": 81.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Zeros of random sign polynomials",
+        "outcome": "disproved",
+        "summary": "The claimed almost-sure limit for the number of real roots divided by log n fails. The formalization concerns one infinite random sign sequence and its successive truncations.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "williamjblair/lean-proofs",
+            "url": "https://github.com/williamjblair/lean-proofs"
+          },
+          {
+            "label": "Lean \u00b7 LateFourthFinal.lean",
+            "url": "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-521/Research/LateFourthFinal.lean"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/521.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L9848"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106002",
       "record_code": "WS-106002",
@@ -39656,19 +40936,19 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-12-08",
+    "status_updated": "2026-09-25",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/522.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/chreia/erdos-522/blob/03b373231dea614a8476aa0ab6623c15166cebf5/lean/Erdos522/Probability/RademacherZeroDistribution.lean#L25-L32"
     },
     "we_solve": {
       "code": "WS-106003",
@@ -39784,20 +41064,50 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-12-09",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/524.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000027&version=1"
     },
+    "proof_updates": [
+      {
+        "title": "Sigurd H\u00f8ystad on random Littlewood polynomials",
+        "outcome": "proved",
+        "summary": "For the maximum absolute value on [\u22121,1], the almost-sure limsup after division by \u221a(2n log log n) equals one. H\u00f8ystad\u2019s formalization also treats the lower envelope, strengthening its logarithmic scale to a deterministic positive constant in the finer normalization.",
+        "date": "2026-12-09",
+        "links": [
+          {
+            "label": "saasom/Erdos524",
+            "url": "https://github.com/saasom/Erdos524"
+          },
+          {
+            "label": "Lean \u00b7 Solution.lean",
+            "url": "https://github.com/saasom/Erdos524/blob/e8cc36f25e1e074690e341a2b01b7348cf9f2dcf/Solution.lean"
+          },
+          {
+            "label": "Palomar record",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-09-000027-v1.json"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/524.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L9911"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106005",
       "record_code": "WS-106005",
@@ -39833,19 +41143,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/525.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos525.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -40175,8 +41485,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/530.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -40413,19 +41723,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/534.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos534.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -40931,19 +42241,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/542.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos542.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -41230,19 +42540,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/546.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/linrock/math-proofs/blob/7caa4144741e10f96cf79d6f7313a0efd9a18b67/erdos-546/Proofs/OriginalStatement546.lean#L33"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -41281,19 +42591,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-09-03",
+    "status_updated": "2026-11-29",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/547.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/zhangjun725/erdos557/blob/c4e0ab13027f8bb50defade11cf8a53c7b8b0ba9/Erdos557/Erdos547.lean#L84"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -41784,8 +43094,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/554.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -41873,8 +43183,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/555.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -41922,8 +43232,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/556.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -41996,8 +43306,8 @@ var erdosProblems = {
     "status_updated": "2026-09-03",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/557.lean"
     },
     "solution_formalization": {
       "state": "Lean",
@@ -42087,8 +43397,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/558.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -42129,19 +43439,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "disproved",
+    "status": "disproved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/559.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos559.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -42227,8 +43537,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/560.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -42316,8 +43626,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/561.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -43355,8 +44665,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/573.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -43501,8 +44811,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/575.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -43592,8 +44902,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/576.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -43634,19 +44944,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/577.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos577.lean"
     },
     "llm_completion": 40.0,
     "completion_source": "database",
@@ -43692,8 +45002,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/578.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -43876,19 +45186,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/581.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos581.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -44167,8 +45477,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/585.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -44209,19 +45519,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "disproved",
+    "status": "disproved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/586.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos586.lean"
     },
     "llm_completion": 35.0,
     "completion_source": "database",
@@ -44346,8 +45656,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/588.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -44423,8 +45733,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/589.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -44828,11 +46138,11 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "not disprovable",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
+    "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-10-26",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
@@ -44842,6 +46152,24 @@ var erdosProblems = {
       "state": "unformalized",
       "url": null
     },
+    "proof_updates": [
+      {
+        "title": "Database classification updated to \u201cnot disprovable\u201d",
+        "outcome": "classification",
+        "summary": "The Erd\u0151s Problems Database changed the informal classification from \u201copen\u201d to \u201cnot disprovable\u201d. This is a change to the catalogue. No new proof or disproof is attributed here.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "Original problem",
+            "url": "https://www.erdosproblems.com/595"
+          },
+          {
+            "label": "Tao database \u00b7 not disprovable",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L11216"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106076",
       "record_code": "WS-106076",
@@ -44989,8 +46317,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/597.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -45264,20 +46592,38 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "not provable",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
+    "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-10-26",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/601.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
       "url": null
     },
+    "proof_updates": [
+      {
+        "title": "Database classification updated to \u201cnot provable\u201d",
+        "outcome": "classification",
+        "summary": "The Erd\u0151s Problems Database changed the informal classification from \u201copen\u201d to \u201cnot provable\u201d. This is a change to the catalogue. No new proof or disproof is attributed here.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "Original problem",
+            "url": "https://www.erdosproblems.com/601"
+          },
+          {
+            "label": "Tao database \u00b7 not provable",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L11321"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106082",
       "record_code": "WS-106082",
@@ -45355,6 +46701,40 @@ var erdosProblems = {
       "state": "unformalized",
       "url": null
     },
+    "proof_updates": [
+      {
+        "title": "Claude Opus 5.5 proves Property B for the stated family",
+        "outcome": "proved",
+        "summary": "For an arbitrarily indexed family of countably infinite sets with finite pairwise intersections, excluding intersections of size one suffices for a two-colouring meeting both colours in every set. The proof submitted through Claude Code treats the full index set. Its author reports machine checking and no human expert review.",
+        "date": "2026-11-28",
+        "links": [
+          {
+            "label": "Left to Solve",
+            "url": "https://lefttosolve.com/p/Erdos602.erdos_602"
+          },
+          {
+            "label": "open-math-agents",
+            "url": "https://github.com/lefttosolve2/open-math-agents"
+          },
+          {
+            "label": "Lean \u00b7 Erdos602.erdos_602",
+            "url": "https://github.com/lefttosolve2/open-math-agents/blob/704b40b7e05fff0d457a3d639ab4d82b573ff5a0/proofs/Erdos602.erdos_602.lean"
+          },
+          {
+            "label": "Merged submission",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/43816"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/602.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L11337"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106083",
       "record_code": "WS-106083",
@@ -45420,8 +46800,8 @@ var erdosProblems = {
     "status_updated": "2026-07-06",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/603.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -45504,20 +46884,46 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/604.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/MendozaLab/erdos-experiments/blob/09f72c57ed2d98906b9cf03bff2091f6fe73807f/proofs/erdos604/Erdos604Proof/ExternalApplication.lean#L17"
     },
+    "proof_updates": [
+      {
+        "title": "The weak pinned distance theorem",
+        "outcome": "partial",
+        "summary": "The formalization of OpenAI\u2019s result finds a point determining at least n^(1\u2212\u03b5) distinct distances for any fixed positive \u03b5 and sufficiently large n. Sharper asymptotic estimates are outside this bound.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "MendozaLab/erdos-experiments",
+            "url": "https://github.com/MendozaLab/erdos-experiments"
+          },
+          {
+            "label": "Lean \u00b7 ExternalApplication.lean",
+            "url": "https://github.com/MendozaLab/erdos-experiments/blob/09f72c57ed2d98906b9cf03bff2091f6fe73807f/proofs/erdos604/Erdos604Proof/ExternalApplication.lean#L17"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/604.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L11375"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106085",
       "record_code": "WS-106085",
@@ -45967,8 +47373,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/611.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -46172,8 +47578,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/614.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -46308,8 +47714,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/616.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -46610,8 +48016,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/620.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -46791,13 +48197,13 @@ var erdosProblems = {
         }
       }
     ],
-    "completion": 40.0,
-    "status": "open",
+    "completion": 100,
+    "status": "independent",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
+    "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
-    "is_solved": false,
+    "status_updated": "2026-10-26",
+    "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/623.lean"
@@ -46807,7 +48213,25 @@ var erdosProblems = {
       "url": null
     },
     "llm_completion": 40.0,
-    "completion_source": "llm",
+    "completion_source": "database",
+    "proof_updates": [
+      {
+        "title": "Database classification updated to \u201cindependent\u201d",
+        "outcome": "classification",
+        "summary": "The Erd\u0151s Problems Database changed the informal classification from \u201copen\u201d to \u201cindependent\u201d. This is a change to the catalogue. No new proof or disproof is attributed here.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "Original problem",
+            "url": "https://www.erdosproblems.com/623"
+          },
+          {
+            "label": "Tao database \u00b7 independent",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L11724"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106104",
       "record_code": "WS-106104",
@@ -46966,19 +48390,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-16",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/625.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/SamPetkov/Erdos/blob/22a2c9fd635c613113dab5c54414b7cd35d8eb58/625/formalization/Erdos625SelfContained.lean"
     },
     "llm_completion": 55.0,
     "completion_source": "database",
@@ -47060,8 +48484,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/626.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -47147,8 +48571,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/627.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -47311,8 +48735,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/629.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -47320,6 +48744,36 @@ var erdosProblems = {
     },
     "llm_completion": 62.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "A binomial formula for a list-colouring threshold",
+        "outcome": "pending",
+        "summary": "The proposed formula counts signed lists via alternating sums over families of Boolean vectors and looks for the first obstruction. The Left to Solve snapshot marks this submission pending. A match to the intended problem remains to be assessed.",
+        "date": "2026-12-09",
+        "links": [
+          {
+            "label": "Left to Solve",
+            "url": "https://lefttosolve.com/p/Erdos629.erdos_629"
+          },
+          {
+            "label": "open-math-agents",
+            "url": "https://github.com/lefttosolve2/open-math-agents"
+          },
+          {
+            "label": "Lean \u00b7 Erdos629.erdos_629",
+            "url": "https://github.com/lefttosolve2/open-math-agents/blob/704b40b7e05fff0d457a3d639ab4d82b573ff5a0/proofs/Erdos629.erdos_629.lean"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/629.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L11839"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106110",
       "record_code": "WS-106110",
@@ -47355,19 +48809,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-09-16",
     "is_solved": true,
     "statement_formalization": {
       "state": "no",
       "url": null
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/CollinYuanjieRen/awards/blob/566c5b9b083ebcdbe5e256ceb59f79472a36a41e/submissions/jsp-000511-cyr/README.md"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -47638,8 +49092,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/634.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -47769,19 +49223,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/636.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos636.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -48053,8 +49507,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/640.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -48097,19 +49551,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "disproved",
+    "status": "disproved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/641.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos641.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -48191,8 +49645,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/642.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -48271,22 +49725,64 @@ var erdosProblems = {
       }
     ],
     "completion": 52.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-12-04",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/643.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000039&version=1"
     },
     "llm_completion": 52.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Mira Leung and Yilin Liu on disjoint pairs with equal unions",
+        "outcome": "solved",
+        "summary": "Leung\u2019s formalization gives the asymptotic number of edges forcing two different disjoint pairs with the same union at each fixed rank. Liu\u2019s separate part (ii) result gives the binomial threshold at rank at least three and the eventual exact avoiding maximum at each fixed rank at least four.",
+        "date": "2026-12-04",
+        "links": [
+          {
+            "label": "miraleung/formal-conjectures-proofs",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs"
+          },
+          {
+            "label": "Lean \u00b7 erdos-643-parts-i/Solution.lean",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/blob/e9d5fe02a609187db84fd7e2d27c0199b09d4fd0/erdos-643-parts-i/Solution.lean"
+          },
+          {
+            "label": "Palomar record",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-03-000039-v1.json"
+          },
+          {
+            "label": "icekylinx/jsp-000523-proof",
+            "url": "https://github.com/icekylinx/jsp-000523-proof"
+          },
+          {
+            "label": "Lean \u00b7 Solution.lean",
+            "url": "https://github.com/icekylinx/jsp-000523-proof/blob/59d41a6a1f3b8f99f148fa21b21e834525eed3a5/Solution.lean"
+          },
+          {
+            "label": "Palomar record",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-23-000012-v1.json"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/643.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L12097"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106124",
       "record_code": "WS-106124",
@@ -48365,8 +49861,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/644.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -48777,19 +50273,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "disproved",
+    "status": "disproved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-09-16",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/651.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/CollinYuanjieRen/awards/blob/169af3b2c1a7abe50786e6276c0f56b895823a91/submissions/jsp-000527-cyr/README.md"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -48869,8 +50365,8 @@ var erdosProblems = {
     "status_updated": "2026-01-17",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/652.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -49059,8 +50555,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/654.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -49164,22 +50660,48 @@ var erdosProblems = {
       "issue_url": "https://github.com/mehmetmars7/Erdosproblems-llm-hunter/issues/28"
     },
     "completion": 100.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "solved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-12-06",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/655.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/AlperTheKing/formal-conjectures/blob/4aaaf544b6ed0ef22580787a8d8a19e85dc49556/FormalConjectures/ErdosProblems/655.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Zach Hunter\u2019s regular polygon counterexample",
+        "outcome": "disproved",
+        "summary": "The regular polygon meets the circle-incidence restriction but determines only about n/2 distances. It rules out a uniform positive proportional improvement over this count.",
+        "date": "2026-12-06",
+        "links": [
+          {
+            "label": "AlperTheKing/formal-conjectures",
+            "url": "https://github.com/AlperTheKing/formal-conjectures"
+          },
+          {
+            "label": "Lean \u00b7 655.lean",
+            "url": "https://github.com/AlperTheKing/formal-conjectures/blob/4aaaf544b6ed0ef22580787a8d8a19e85dc49556/FormalConjectures/ErdosProblems/655.lean"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/655.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L12331"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106136",
       "record_code": "WS-106136",
@@ -49222,8 +50744,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/656.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -49313,8 +50835,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/657.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -49418,7 +50940,7 @@ var erdosProblems = {
     },
     "solution_formalization": {
       "state": "Lean",
-      "url": null
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos659.erdos_659.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -49593,8 +51115,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/661.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -49771,8 +51293,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/663.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -49813,19 +51335,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "disproved",
+    "status": "disproved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/664.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos664.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -49912,8 +51434,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/665.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -50040,8 +51562,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/667.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -50117,8 +51639,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/668.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -50194,8 +51716,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/669.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -50264,20 +51786,50 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-04-16",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/670.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-11-000002"
     },
+    "proof_updates": [
+      {
+        "title": "John Tripodo on separated distances",
+        "outcome": "disproved",
+        "summary": "The registered construction works in the fixed space of dimension 29. Its pairwise distances have unit separation while the diameters violate the proposed asymptotic lower bound along arbitrarily large examples.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "jjtripodo-lgtm/erdos-670-r29",
+            "url": "https://github.com/jjtripodo-lgtm/erdos-670-r29"
+          },
+          {
+            "label": "Lean \u00b7 Solution.lean",
+            "url": "https://github.com/jjtripodo-lgtm/erdos-670-r29/blob/6d629227b1e8d21ab9f09d8a3a667015e78e468a/Solution.lean"
+          },
+          {
+            "label": "Palomar record",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-11-000002-v1.json"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/670.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L12621"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106151",
       "record_code": "WS-106151",
@@ -50515,19 +52067,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/673.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos673.lean"
     },
     "llm_completion": 75.0,
     "completion_source": "database",
@@ -50664,8 +52216,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/675.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -50753,8 +52305,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/676.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -50835,11 +52387,11 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "falsifiable",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-10-26",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
@@ -50849,6 +52401,24 @@ var erdosProblems = {
       "state": "unformalized",
       "url": null
     },
+    "proof_updates": [
+      {
+        "title": "Database classification updated to \u201cfalsifiable\u201d",
+        "outcome": "classification",
+        "summary": "The Erd\u0151s Problems Database changed the informal classification from \u201copen\u201d to \u201cfalsifiable\u201d. This is a change to the catalogue. No new proof or disproof is attributed here.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "Original problem",
+            "url": "https://www.erdosproblems.com/677"
+          },
+          {
+            "label": "Tao database \u00b7 falsifiable",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L12759"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106158",
       "record_code": "WS-106158",
@@ -50970,8 +52540,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/679.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -51166,19 +52736,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/682.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos682.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -51329,8 +52899,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/684.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -51406,8 +52976,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/685.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -51560,8 +53130,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/687.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -51733,22 +53303,48 @@ var erdosProblems = {
       }
     ],
     "completion": 56.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/689.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/linrock/math-proofs/blob/54f272582dd71321ab9d458663d675edd3d0a463/erdos-689/Solution.lean#L18"
     },
     "llm_completion": 56.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "A two-fold covering by prime moduli",
+        "outcome": "proved",
+        "summary": "For all sufficiently large n one can choose one class modulo each prime at most n so that every integer from 1 through n is covered twice. The statement catalogue cites Chojecki\u2019s matching argument.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "linrock/math-proofs",
+            "url": "https://github.com/linrock/math-proofs"
+          },
+          {
+            "label": "Lean \u00b7 Solution.lean",
+            "url": "https://github.com/linrock/math-proofs/blob/54f272582dd71321ab9d458663d675edd3d0a463/erdos-689/Solution.lean#L18"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/689.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L12976"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106170",
       "record_code": "WS-106170",
@@ -51812,19 +53408,19 @@ var erdosProblems = {
       "issue_url": "https://github.com/mehmetmars7/Erdosproblems-llm-hunter/issues/27"
     },
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/690.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos690.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -51898,8 +53494,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/691.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -52026,8 +53622,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/693.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -52097,7 +53693,7 @@ var erdosProblems = {
     },
     "solution_formalization": {
       "state": "Lean",
-      "url": null
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos694.erdos_694.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -52237,12 +53833,12 @@ var erdosProblems = {
     "status_updated": "2026-05-11",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/696.lean"
     },
     "solution_formalization": {
       "state": "Lean",
-      "url": null
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos696.erdos_696.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -52565,20 +54161,50 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "falsifiable (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/701.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-09-17-000004"
     },
+    "proof_updates": [
+      {
+        "title": "Chv\u00e1tal\u2019s conjecture for hereditary families",
+        "outcome": "proved",
+        "summary": "Boon Suan Ho formalized the result of Fan Chang, Hong Liu and Miao Liu. In a family closed under subsets, some largest intersecting subfamily is a star. The database\u2019s logical classification is recorded separately.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "boonsuan/chvatal",
+            "url": "https://github.com/boonsuan/chvatal"
+          },
+          {
+            "label": "Lean \u00b7 Solution.lean",
+            "url": "https://github.com/boonsuan/chvatal/blob/c46f715af9d400523eb0d4c9c0d2335abbdc9fdd/Solution.lean"
+          },
+          {
+            "label": "Palomar record",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-09-17-000004-v1.json"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/701.lean"
+          },
+          {
+            "label": "Tao database \u00b7 falsifiable",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L13216"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106182",
       "record_code": "WS-106182",
@@ -52614,19 +54240,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/702.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos702.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -52665,19 +54291,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-09-16",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/703.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/CollinYuanjieRen/awards/blob/bb7c6ed15ed8c2cf8b7a2be0e9388871cb16d59c/submissions/jsp-000573-cyr/README.md"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -52751,8 +54377,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/704.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -52816,19 +54442,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "disproved",
+    "status": "disproved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-01-27",
+    "status_updated": "2026-11-29",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/705.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos705.lean#L8323"
     },
     "llm_completion": 65.0,
     "completion_source": "database",
@@ -52914,8 +54540,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/706.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -53143,8 +54769,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/709.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -53232,8 +54858,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/710.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -53321,8 +54947,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/711.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -53410,13 +55036,47 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/712.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
       "url": null
     },
+    "proof_updates": [
+      {
+        "title": "GPT-6.3 Astra and Codex give an effective series",
+        "outcome": "partial",
+        "summary": "The submission represents the limiting extremal density for every k > r > 2 by an effectively convergent series. Its author flags computational expense and the question of whether this meets the intended evaluation. It leaves simpler values, including the proposed 5/9 at (4,3), open.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "Left to Solve",
+            "url": "https://lefttosolve.com/p/Erdos712.erdos_712"
+          },
+          {
+            "label": "open-math-agents",
+            "url": "https://github.com/lefttosolve2/open-math-agents"
+          },
+          {
+            "label": "Lean \u00b7 Erdos712.erdos_712",
+            "url": "https://github.com/lefttosolve2/open-math-agents/blob/704b40b7e05fff0d457a3d639ab4d82b573ff5a0/proofs/Erdos712.erdos_712.lean"
+          },
+          {
+            "label": "Merged submission",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/260463"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/712.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L13442"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106193",
       "record_code": "WS-106193",
@@ -53688,12 +55348,12 @@ var erdosProblems = {
     "status_updated": "2026-06-21",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/716.lean"
     },
     "solution_formalization": {
       "state": "Lean",
-      "url": null
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos716.erdos_716.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -53732,19 +55392,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/717.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos717.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -53881,8 +55541,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/719.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -53923,19 +55583,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/720.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos720.lean"
     },
     "llm_completion": 75.0,
     "completion_source": "database",
@@ -53981,8 +55641,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/721.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -54032,8 +55692,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/722.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -54212,8 +55872,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/724.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -54301,8 +55961,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/725.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -54640,19 +56300,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/730.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/williamjblair/lean-proofs/blob/03729c9cbb0b602f5a828bb850c85e84c5a6d460/ErdosProblems/Erdos730/FullDensityTheorem.lean#L40"
     },
     "llm_completion": 40.0,
     "completion_source": "database",
@@ -54726,8 +56386,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/731.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -54775,8 +56435,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/732.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -54819,19 +56479,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/733.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos733.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -54905,8 +56565,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/734.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -54947,19 +56607,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/735.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos735/Final.lean"
     },
     "llm_completion": 60.0,
     "completion_source": "database",
@@ -55049,19 +56709,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-10-01",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/737.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos737.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -55143,8 +56803,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/738.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -55194,8 +56854,8 @@ var erdosProblems = {
     "status_updated": "2025-10-01",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/739.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -55274,11 +56934,11 @@ var erdosProblems = {
       }
     ],
     "completion": 72.0,
-    "status": "open",
+    "status": "not provable",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
+    "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-10-26",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
@@ -55290,6 +56950,24 @@ var erdosProblems = {
     },
     "llm_completion": 72.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Database classification updated to \u201cnot provable\u201d",
+        "outcome": "classification",
+        "summary": "The Erd\u0151s Problems Database changed the informal classification from \u201copen\u201d to \u201cnot provable\u201d. This is a change to the catalogue. No new proof or disproof is attributed here.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "Original problem",
+            "url": "https://www.erdosproblems.com/740"
+          },
+          {
+            "label": "Tao database \u00b7 not provable",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L13977"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106221",
       "record_code": "WS-106221",
@@ -55411,22 +57089,52 @@ var erdosProblems = {
       }
     ],
     "completion": 5.0,
-    "status": "decidable",
+    "status": "decidable (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/742.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-01-000011"
     },
     "llm_completion": 5.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Das and Fox on diameter-two-critical graphs",
+        "outcome": "proved",
+        "summary": "Juan Pablo Traverso Gianini formalized the Murty\u2013Simon theorem of Sanjana Das and Jacob Fox. An n-vertex graph of diameter two in which every edge is critical has at most \u230an\u00b2/4\u230b edges.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "jtraverso/murty-simon-conjecture",
+            "url": "https://github.com/jtraverso/murty-simon-conjecture"
+          },
+          {
+            "label": "Lean \u00b7 Solution.lean",
+            "url": "https://github.com/jtraverso/murty-simon-conjecture/blob/adadd2fbd0ba9e9c71faadd105f357f7b12a814f/Solution.lean"
+          },
+          {
+            "label": "Palomar record",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-01-000011-v1.json"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/742.lean"
+          },
+          {
+            "label": "Tao database \u00b7 decidable",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L14016"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106223",
       "record_code": "WS-106223",
@@ -55497,8 +57205,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/743.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -55590,19 +57298,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/745.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos745.lean"
     },
     "llm_completion": 80.0,
     "completion_source": "database",
@@ -55692,19 +57400,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/747.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos747.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -55743,19 +57451,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/748.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos748.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -56137,19 +57845,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-09-16",
     "is_solved": true,
     "statement_formalization": {
       "state": "no",
       "url": null
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/CollinYuanjieRen/awards/blob/19f6269a89a6161bef13b90af62a79de6d9a683a/submissions/jsp-000620-cyr/README.md"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -56251,7 +57959,7 @@ var erdosProblems = {
     },
     "solution_formalization": {
       "state": "Lean",
-      "url": null
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos756.erdos_756.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -56573,8 +58281,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/761.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -56668,19 +58376,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "disproved",
+    "status": "disproved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/763.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos763.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -56719,19 +58427,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "disproved",
+    "status": "disproved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/764.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos764.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -56864,8 +58572,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/766.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -56908,19 +58616,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/767.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos767.lean"
     },
     "llm_completion": 65.0,
     "completion_source": "database",
@@ -57019,8 +58727,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/768.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -57116,22 +58824,48 @@ var erdosProblems = {
       }
     ],
     "completion": 46.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/769.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-769/Research/Solution.lean"
     },
     "llm_completion": 46.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Tiling a cube by smaller copies",
+        "outcome": "partial",
+        "summary": "The formal counterexample refutes the suggested lower bound of order n\u207f for the threshold on the number of cubes. It leaves the broader task of finding sharp bounds.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "williamjblair/lean-proofs",
+            "url": "https://github.com/williamjblair/lean-proofs"
+          },
+          {
+            "label": "Lean \u00b7 Solution.lean",
+            "url": "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-769/Research/Solution.lean"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/769.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L14534"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106250",
       "record_code": "WS-106250",
@@ -57278,8 +59012,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/771.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -57322,19 +59056,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/772.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos772.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -57682,19 +59416,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/777.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos777.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -57775,8 +59509,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/778.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -57896,19 +59630,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/780.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos780.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -57947,19 +59681,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "disproved",
+    "status": "disproved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/781.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos781.lean"
     },
     "llm_completion": 55.0,
     "completion_source": "database",
@@ -58040,8 +59774,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/782.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -58452,8 +60186,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/787.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -58728,8 +60462,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/790.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -58894,8 +60628,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/792.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -58968,7 +60702,7 @@ var erdosProblems = {
     },
     "solution_formalization": {
       "state": "Lean",
-      "url": null
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos793.erdos_793.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -59143,20 +60877,46 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/796.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-796/Research/CanonicalTail.lean"
     },
+    "proof_updates": [
+      {
+        "title": "Second-order behaviour for restricted products",
+        "outcome": "proved",
+        "summary": "For the multiplicative extremal problem with fewer than three representations per product, the normalized second-order error converges. This gives the requested constant term after the main n log log n / log n term.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "williamjblair/lean-proofs",
+            "url": "https://github.com/williamjblair/lean-proofs"
+          },
+          {
+            "label": "Lean \u00b7 CanonicalTail.lean",
+            "url": "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-796/Research/CanonicalTail.lean"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/796.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L15057"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106277",
       "record_code": "WS-106277",
@@ -59396,19 +61156,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/801.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos801.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -59500,8 +61260,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/802.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -59542,19 +61302,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "disproved",
+    "status": "disproved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-09-16",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/803.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/CollinYuanjieRen/awards/blob/137faffa350f15cbeb9b73c03a7382a288b97b1d/submissions/jsp-000660-cyr/README.md"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -59593,19 +61353,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "disproved",
+    "status": "disproved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/804.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos804.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -59697,8 +61457,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/805.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -59739,19 +61499,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/806.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos806.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -59841,19 +61601,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "disproved",
+    "status": "disproved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/808.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos808.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -59945,8 +61705,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/809.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -60022,8 +61782,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/810.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -60253,8 +62013,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/813.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -60295,19 +62055,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/814.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos814.lean"
     },
     "llm_completion": 65.0,
     "completion_source": "database",
@@ -60397,19 +62157,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/816.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos816.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -60476,20 +62236,46 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/817.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://zenodo.org/records/22638810"
     },
+    "proof_updates": [
+      {
+        "title": "Simone Costa on progression-free subset sums",
+        "outcome": "partial",
+        "summary": "Costa disproves the proposed lower bound by a positive constant times 3\u207f for g\u2083(n). The attached Lean source is distributed as a Zenodo archive. Determining the full asymptotic growth remains separate.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "Paper",
+            "url": "https://zenodo.org/records/22638810/files/Erdos_Sarkozy.pdf"
+          },
+          {
+            "label": "Lean source archive",
+            "url": "https://zenodo.org/records/22638810/files/erdos817_negative_lean.zip"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/817.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L15442"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106298",
       "record_code": "WS-106298",
@@ -60611,8 +62397,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/819.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -60688,8 +62474,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/820.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -60758,20 +62544,46 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/821.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/cadamcat/totient-fibers-lean4/blob/dfce35707a67fce7362cb2bd95af8b80a0b0373e/Erdos821/Theorem.lean#L18"
     },
+    "proof_updates": [
+      {
+        "title": "Large fibres of Euler\u2019s totient",
+        "outcome": "proved",
+        "summary": "The Lean development of OpenAI\u2019s result finds infinitely many values n with more than n^(1\u2212\u03b5) preimages under Euler\u2019s totient function, for every \u03b5 > 0.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "cadamcat/totient-fibers-lean4",
+            "url": "https://github.com/cadamcat/totient-fibers-lean4"
+          },
+          {
+            "label": "Lean \u00b7 Theorem.lean",
+            "url": "https://github.com/cadamcat/totient-fibers-lean4/blob/dfce35707a67fce7362cb2bd95af8b80a0b0373e/Erdos821/Theorem.lean#L18"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/821.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L15523"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106302",
       "record_code": "WS-106302",
@@ -60858,19 +62670,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/823.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos823.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -60937,20 +62749,46 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/824.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/cadamcat/equal-divisor-sums-lean4/blob/6280393739de142f3c54160ce7083110ed55f194/Erdos824/Theorem.lean#L17"
     },
+    "proof_updates": [
+      {
+        "title": "Coprime pairs with equal divisor sums",
+        "outcome": "proved",
+        "summary": "The formalization of OpenAI\u2019s work gives more than x^(2\u2212\u03b5) coprime pairs below x having equal sums of divisors, for each \u03b5 > 0 and sufficiently large x. It addresses the exponent in the main question.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "cadamcat/equal-divisor-sums-lean4",
+            "url": "https://github.com/cadamcat/equal-divisor-sums-lean4"
+          },
+          {
+            "label": "Lean \u00b7 Theorem.lean",
+            "url": "https://github.com/cadamcat/equal-divisor-sums-lean4/blob/6280393739de142f3c54160ce7083110ed55f194/Erdos824/Theorem.lean#L17"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/824.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L15583"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106305",
       "record_code": "WS-106305",
@@ -61166,8 +63004,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/827.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -61474,8 +63312,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/831.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -61523,8 +63361,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/832.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -61574,8 +63412,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/833.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -61625,8 +63463,8 @@ var erdosProblems = {
     "status_updated": "2026-01-01",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/834.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -61774,20 +63612,46 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/836.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/linrock/math-proofs/blob/ad12db51383ed41ec8b6b54e0ffabfa828773d38/erdos-836/Solution.lean#L33"
     },
+    "proof_updates": [
+      {
+        "title": "Alon\u2019s intersecting hypergraph counterexample",
+        "outcome": "disproved",
+        "summary": "The construction gives intersecting, three-chromatic r-uniform hypergraphs with exponentially many vertices in the union of their edges. This refutes a quadratic bound even after isolated vertices are excluded.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "linrock/math-proofs",
+            "url": "https://github.com/linrock/math-proofs"
+          },
+          {
+            "label": "Lean \u00b7 Solution.lean",
+            "url": "https://github.com/linrock/math-proofs/blob/ad12db51383ed41ec8b6b54e0ffabfa828773d38/erdos-836/Solution.lean#L33"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/836.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L15799"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106317",
       "record_code": "WS-106317",
@@ -61858,8 +63722,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/837.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -61935,8 +63799,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/838.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -62089,8 +63953,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/840.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -62131,19 +63995,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/841.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos841/Core.lean#L16920"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -62182,19 +64046,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/842.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos842.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -62786,11 +64650,11 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "verifiable",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
+    "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-10-26",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
@@ -62800,6 +64664,24 @@ var erdosProblems = {
       "state": "unformalized",
       "url": null
     },
+    "proof_updates": [
+      {
+        "title": "Database classification updated to \u201cverifiable\u201d",
+        "outcome": "classification",
+        "summary": "The Erd\u0151s Problems Database changed the informal classification from \u201copen\u201d to \u201cverifiable\u201d. This is a change to the catalogue. No new proof or disproof is attributed here.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "Original problem",
+            "url": "https://www.erdosproblems.com/850"
+          },
+          {
+            "label": "Tao database \u00b7 verifiable",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L16060"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106331",
       "record_code": "WS-106331",
@@ -62858,19 +64740,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-02-07",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/851.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos851.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -62944,8 +64826,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/852.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -63098,8 +64980,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/854.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -63252,8 +65134,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/856.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -63322,12 +65204,12 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "proved",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
+    "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
-    "is_solved": false,
+    "status_updated": "2026-10-20",
+    "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/857.lean"
@@ -63336,6 +65218,46 @@ var erdosProblems = {
       "state": "unformalized",
       "url": null
     },
+    "completion": 100,
+    "completion_source": "database",
+    "proof_updates": [
+      {
+        "title": "Buci\u0107, He and Lee on sunflowers in the power set",
+        "outcome": "proved",
+        "summary": "For each fixed k \u2265 3, a family of subsets of an n-element set avoiding a k-petal sunflower has size at most (2\u2212c\u2096)\u207f for some c\u2096 > 0 and all sufficiently large n. This gives the requested exponential saving. It leaves the optimal base undetermined.",
+        "date": "2026-10-20",
+        "links": [
+          {
+            "label": "Paper",
+            "url": "https://arxiv.org/abs/2610.26686"
+          },
+          {
+            "label": "Left to Solve",
+            "url": "https://lefttosolve.com/p/Erdos857.erdos_857"
+          },
+          {
+            "label": "open-math-agents",
+            "url": "https://github.com/lefttosolve2/open-math-agents"
+          },
+          {
+            "label": "Lean \u00b7 Erdos857.erdos_857",
+            "url": "https://github.com/lefttosolve2/open-math-agents/blob/704b40b7e05fff0d457a3d639ab4d82b573ff5a0/proofs/Erdos857.erdos_857.lean"
+          },
+          {
+            "label": "Catalogue review",
+            "url": "https://github.com/teorth/erdosproblems/pull/505"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/857.lean"
+          },
+          {
+            "label": "Tao database \u00b7 proved",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L16201"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106338",
       "record_code": "WS-106338",
@@ -63388,19 +65310,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-04-24",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/858.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos858.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -63551,8 +65473,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/860.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -63798,8 +65720,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/864.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -64121,19 +66043,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "disproved",
+    "status": "disproved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/869.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos869.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -64592,8 +66514,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/875.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -64671,8 +66593,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/876.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -64713,19 +66635,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/877.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos877.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -64799,8 +66721,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/878.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -65018,20 +66940,62 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-12-04",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/881.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000121&version=1"
     },
+    "proof_updates": [
+      {
+        "title": "Max Guillabert\u2019s counterexample for additive bases",
+        "outcome": "disproved",
+        "summary": "An asymptotic basis of order 17 containing zero loses even the order-18 property when any infinite subset is deleted. This refutes the universal assertion about minimal bases. The order-two variant requires separate evidence. The registry and Claude-assisted submission link the same negative direction.",
+        "date": "2026-12-04",
+        "links": [
+          {
+            "label": "max-otc/crx-erdos-881",
+            "url": "https://github.com/max-otc/crx-erdos-881"
+          },
+          {
+            "label": "Lean \u00b7 Solution.lean",
+            "url": "https://github.com/max-otc/crx-erdos-881/blob/41353a7b3b1e9faf39b1360da42099d8e0fd251d/Solution.lean"
+          },
+          {
+            "label": "Palomar record",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-03-000121-v1.json"
+          },
+          {
+            "label": "Left to Solve",
+            "url": "https://lefttosolve.com/p/Erdos881.erdos_881"
+          },
+          {
+            "label": "open-math-agents",
+            "url": "https://github.com/lefttosolve2/open-math-agents"
+          },
+          {
+            "label": "Lean \u00b7 Erdos881.erdos_881",
+            "url": "https://github.com/lefttosolve2/open-math-agents/blob/704b40b7e05fff0d457a3d639ab4d82b573ff5a0/proofs/Erdos881.erdos_881.lean"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/881.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L16653"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106362",
       "record_code": "WS-106362",
@@ -65074,8 +67038,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/882.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -66170,19 +68134,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/894.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos894.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -66221,19 +68185,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/895.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos895.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -66493,19 +68457,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/900.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos900.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -66579,8 +68543,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/901.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -66656,8 +68620,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/902.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -66705,8 +68669,8 @@ var erdosProblems = {
     "status_updated": "2025-10-14",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/903.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -67088,8 +69052,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/910.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -67167,8 +69131,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/911.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -67414,19 +69378,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-10-28",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/915.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos915.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -67551,8 +69515,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/917.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -67633,11 +69597,11 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "not disprovable",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
+    "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-10-26",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
@@ -67647,6 +69611,24 @@ var erdosProblems = {
       "state": "unformalized",
       "url": null
     },
+    "proof_updates": [
+      {
+        "title": "Database classification updated to \u201cnot disprovable\u201d",
+        "outcome": "classification",
+        "summary": "The Erd\u0151s Problems Database changed the informal classification from \u201copen\u201d to \u201cnot disprovable\u201d. This is a change to the catalogue. No new proof or disproof is attributed here.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "Original problem",
+            "url": "https://www.erdosproblems.com/918"
+          },
+          {
+            "label": "Tao database \u00b7 not disprovable",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L17335"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106399",
       "record_code": "WS-106399",
@@ -67729,8 +69711,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/919.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -67794,19 +69776,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/920.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos920.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -67845,19 +69827,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/921.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos921.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -67896,19 +69878,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/922.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos922.lean"
     },
     "llm_completion": 50.0,
     "completion_source": "database",
@@ -68100,19 +70082,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/926.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos926.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -68338,8 +70320,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/929.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -68783,8 +70765,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/934.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -68872,8 +70854,8 @@ var erdosProblems = {
     "status_updated": "2025-09-04",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/935.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -69680,19 +71662,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/946.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos946.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -69799,19 +71781,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-07-06",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/948.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos948.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -70109,20 +72091,50 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/952.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/GaussianMoat/Main.lean#L102"
     },
+    "proof_updates": [
+      {
+        "title": "OpenAI on walks through Gaussian primes",
+        "outcome": "disproved",
+        "summary": "For any fixed bound on step length, there is no infinite walk through distinct Gaussian primes obeying that bound. The Lean file includes the main and uniform versions.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Lean \u00b7 Main.lean",
+            "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/GaussianMoat/Main.lean#L102"
+          },
+          {
+            "label": "Manuscript",
+            "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Bounded-Step-Walks-on-Gaussian-Primes-September-26-2026/paper.pdf"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/952.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L17966"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106433",
       "record_code": "WS-106433",
@@ -70282,8 +72294,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/954.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -70502,19 +72514,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-09-07",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/957.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos957.lean"
     },
     "llm_completion": 55.0,
     "completion_source": "database",
@@ -70992,8 +73004,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/963.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -71041,8 +73053,8 @@ var erdosProblems = {
     "status_updated": "2026-02-14",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/964.lean"
     },
     "solution_formalization": {
       "state": "Lean",
@@ -71278,20 +73290,50 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/968.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/PrimeGaps/RatioCorollary.lean#L30"
     },
+    "proof_updates": [
+      {
+        "title": "OpenAI on normalized successive primes",
+        "outcome": "proved",
+        "summary": "Indices for which the next prime divided by its index exceeds the current normalized prime have positive lower density. The formal corollary derives the comparison from large prime gaps.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Lean \u00b7 RatioCorollary.lean",
+            "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/PrimeGaps/RatioCorollary.lean#L30"
+          },
+          {
+            "label": "Manuscript",
+            "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Positive-lower-density-of-large-prime-gaps-September-25-2026/main.pdf"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/968.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L18267"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106449",
       "record_code": "WS-106449",
@@ -71374,8 +73416,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/969.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -71444,20 +73486,50 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/970.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/Jacobsthal/Conclusions/QuadraticBound.lean#L13"
     },
+    "proof_updates": [
+      {
+        "title": "OpenAI\u2019s quadratic Jacobsthal bound",
+        "outcome": "partial",
+        "summary": "For some absolute C, every block of \u2308Ck\u00b2\u2309 consecutive integers contains a number coprime to any given integer with at most k distinct prime factors. The exact growth rate remains separate.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Lean \u00b7 QuadraticBound.lean",
+            "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/NumberTheory/Jacobsthal/Conclusions/QuadraticBound.lean#L13"
+          },
+          {
+            "label": "Manuscript",
+            "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/paper.pdf"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/970.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L18305"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106451",
       "record_code": "WS-106451",
@@ -71675,19 +73747,19 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-10-11",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/973.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/linrock/math-proofs/blob/1571a487465fb6a87f92dcc46f1bd71b0846c413/erdos-973/Solution.lean#L47"
     },
     "we_solve": {
       "code": "WS-106454",
@@ -71899,8 +73971,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/976.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -71941,19 +74013,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/977.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos977.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -72177,8 +74249,8 @@ var erdosProblems = {
     "status_updated": "2025-09-03",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/980.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -72221,19 +74293,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-12-26",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/981.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos981.lean"
     },
     "llm_completion": 65.0,
     "completion_source": "database",
@@ -72408,8 +74480,8 @@ var erdosProblems = {
     "status_updated": "2025-08-31",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/983.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -72613,19 +74685,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-06-21",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/986.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos986.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -73128,19 +75200,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "disproved",
+    "status": "disproved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-09-07",
+    "status_updated": "2026-09-16",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/994.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/CollinYuanjieRen/awards/blob/0e9e601721e330405a477dc7b33965349da9ffe4/submissions/jsp-000827-cyr/README.md"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -73219,20 +75291,50 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-09-07",
+    "status_updated": "2026-12-09",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/995.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000007&version=1"
     },
+    "proof_updates": [
+      {
+        "title": "Sigurd H\u00f8ystad refutes the lacunary dilation estimate",
+        "outcome": "disproved",
+        "summary": "The proposed almost-everywhere o(N\u221a(log log N)) estimate for sums of L\u00b2 functions along lacunary dilations fails. The formalization identifies o(N\u221a(log N)) as the sharp replacement scale in the modern formulation.",
+        "date": "2026-12-09",
+        "links": [
+          {
+            "label": "saasom/Erdos995",
+            "url": "https://github.com/saasom/Erdos995"
+          },
+          {
+            "label": "Lean \u00b7 Solution.lean",
+            "url": "https://github.com/saasom/Erdos995/blob/7754f40734a437cc0e9e5967461ae979c48ad9ef/Solution.lean"
+          },
+          {
+            "label": "Palomar record",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-09-000007-v1.json"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/995.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L18791"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106476",
       "record_code": "WS-106476",
@@ -73584,19 +75686,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-09-07",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1001.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1001.lean"
     },
     "llm_completion": 45.0,
     "completion_source": "database",
@@ -74129,19 +76231,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-10-31",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1009.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1009.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -74180,19 +76282,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-09-10",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1010.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1010.lean"
     },
     "llm_completion": 85.0,
     "completion_source": "database",
@@ -74278,8 +76380,8 @@ var erdosProblems = {
     "status_updated": "2025-09-10",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1011.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -74418,8 +76520,8 @@ var erdosProblems = {
     "status_updated": "2025-09-10",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1013.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -74535,8 +76637,8 @@ var erdosProblems = {
     "status_updated": "2025-09-10",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1015.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -74691,8 +76793,8 @@ var erdosProblems = {
     "status_updated": "2025-09-12",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1017.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -74733,19 +76835,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-12-12",
+    "status_updated": "2026-09-16",
     "is_solved": true,
     "statement_formalization": {
       "state": "no",
       "url": null
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/CollinYuanjieRen/awards/blob/2398377a9bb59c21ec2ff1f14e049e4753972c79/submissions/jsp-000848-cyr/README.md"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -74784,19 +76886,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-11-21",
+    "status_updated": "2026-09-16",
     "is_solved": true,
     "statement_formalization": {
       "state": "no",
       "url": null
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/CollinYuanjieRen/awards/blob/be3461dd89a6509c62a96ae201a41b36afa8cfa6/submissions/jsp-000849-cyr/README.md"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -74940,19 +77042,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-01-20",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1021.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1021.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -75117,8 +77219,8 @@ var erdosProblems = {
     "status_updated": "2025-09-12",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1024.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -75224,7 +77326,7 @@ var erdosProblems = {
     },
     "solution_formalization": {
       "state": "Lean",
-      "url": null
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/d26d05d11179d384268af045f8a4bf0e25b1d495/proofs/Erdos1026.erdos_1026.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -75263,19 +77365,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-10-01",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1027.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1027.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -75605,8 +77707,8 @@ var erdosProblems = {
     "status_updated": "2025-09-13",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1032.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -75675,20 +77777,62 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-12-12",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1033.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-03-000006"
     },
+    "proof_updates": [
+      {
+        "title": "Two bounds for triangle degree sums",
+        "outcome": "partial",
+        "summary": "A butterfly blow-up on 668t vertices has more than n\u00b2/4 edges and degree sum 978t at every triangle, disproving the proposed constant 2(\u221a3\u22121). In the other direction, ukniusanqian-alt\u2019s Claude-assisted certificate guarantees a triangle above 4574n/3125 = 1.46368n. The exact extremal value is still unknown.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "ukniusanqian-alt/erdos654-lean",
+            "url": "https://github.com/ukniusanqian-alt/erdos654-lean"
+          },
+          {
+            "label": "Lean \u00b7 Solution1033.lean",
+            "url": "https://github.com/ukniusanqian-alt/erdos654-lean/blob/3146ec1b4c120e366c10bbb92dec8de596cd7aa1/Solution1033.lean"
+          },
+          {
+            "label": "Palomar record",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-03-000006-v1.json"
+          },
+          {
+            "label": "ukniusanqian-alt/erdos1033-k3-lean",
+            "url": "https://github.com/ukniusanqian-alt/erdos1033-k3-lean"
+          },
+          {
+            "label": "Lean \u00b7 Solution.lean",
+            "url": "https://github.com/ukniusanqian-alt/erdos1033-k3-lean/blob/89f15b51bb839f45e5e571d3325b32c6339ef93b/Solution.lean"
+          },
+          {
+            "label": "Palomar record",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-11-000012-v2.json"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/1033.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L19538"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106514",
       "record_code": "WS-106514",
@@ -76213,20 +78357,46 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "falsifiable",
+    "status": "falsifiable (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-09-15",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1041.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/wcook04/plectis-erdos-lean/blob/587c48f213106c20ba2cdf3d585700c1394fc44f/verification/FC1041HausdorffCounterexample/lean/ErdosProblems/Erdos1041/Counterexample/HausdorffLength.lean#L449-L454"
     },
+    "proof_updates": [
+      {
+        "title": "A polynomial lemniscate counterexample",
+        "outcome": "disproved",
+        "summary": "The construction refutes the universal path-length bound below two for joining two roots inside the unit sublevel set of a monic polynomial. The Lean statement specifies the Hausdorff-measure notion of length.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "wcook04/plectis-erdos-lean",
+            "url": "https://github.com/wcook04/plectis-erdos-lean"
+          },
+          {
+            "label": "Lean \u00b7 HausdorffLength.lean",
+            "url": "https://github.com/wcook04/plectis-erdos-lean/blob/587c48f213106c20ba2cdf3d585700c1394fc44f/verification/FC1041HausdorffCounterexample/lean/ErdosProblems/Erdos1041/Counterexample/HausdorffLength.lean#L449-L454"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/1041.lean"
+          },
+          {
+            "label": "Tao database \u00b7 falsifiable",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L19693"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106522",
       "record_code": "WS-106522",
@@ -76269,8 +78439,8 @@ var erdosProblems = {
     "status_updated": "2025-09-15",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1042.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -76538,19 +78708,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "disproved",
+    "status": "disproved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-09-15",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1046.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1046.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -77055,8 +79225,8 @@ var erdosProblems = {
     "status_updated": "2025-09-28",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1053.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -77125,20 +79295,46 @@ var erdosProblems = {
         }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-09-28",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1054.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/linrock/math-proofs/blob/0917cd01090b52088aa82b09c8c84689047b8171/erdos-1054/Solution.lean#L97"
     },
+    "proof_updates": [
+      {
+        "title": "Divisor sums and small witnesses",
+        "outcome": "disproved",
+        "summary": "The formalization rules out the proposed little-o of n estimate for the least integer whose initial divisors sum to n. The statement notes Tao\u2019s counterexample to this strong formulation.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "linrock/math-proofs",
+            "url": "https://github.com/linrock/math-proofs"
+          },
+          {
+            "label": "Lean \u00b7 Solution.lean",
+            "url": "https://github.com/linrock/math-proofs/blob/0917cd01090b52088aa82b09c8c84689047b8171/erdos-1054/Solution.lean#L97"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/1054.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L19942"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106535",
       "record_code": "WS-106535",
@@ -77405,19 +79601,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-09-28",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1058.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1058.lean"
     },
     "llm_completion": 25.0,
     "completion_source": "database",
@@ -78004,8 +80200,8 @@ var erdosProblems = {
     "status_updated": "2025-10-01",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1066.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -78181,8 +80377,8 @@ var erdosProblems = {
     "status_updated": "2025-10-05",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1069.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -78260,8 +80456,8 @@ var erdosProblems = {
     "status_updated": "2025-10-05",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1070.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -78684,8 +80880,8 @@ var erdosProblems = {
     "status_updated": "2025-10-05",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1075.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -78988,8 +81184,8 @@ var erdosProblems = {
     "status_updated": "2025-10-14",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1081.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -79387,8 +81583,8 @@ var erdosProblems = {
     "status_updated": "2025-10-17",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1086.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -79464,8 +81660,8 @@ var erdosProblems = {
     "status_updated": "2025-10-17",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1087.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -79600,19 +81796,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-02-01",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1089.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1089.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -80265,19 +82461,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-10-19",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1099.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1099.lean"
     },
     "llm_completion": 40.0,
     "completion_source": "database",
@@ -80351,8 +82547,8 @@ var erdosProblems = {
     "status_updated": "2025-10-19",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1100.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -80692,19 +82888,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-02-01",
+    "status_updated": "2026-11-29",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1105.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/linrock/math-proofs/blob/ba96303b34a95ac458958c1eb0bbdee54733484a/erdos-1105/Solution.lean#L72"
     },
     "llm_completion": 60.0,
     "completion_source": "database",
@@ -81163,8 +83359,8 @@ var erdosProblems = {
     "status_updated": "2025-12-07",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1111.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -81407,19 +83603,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-12-29",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1114.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1114.lean"
     },
     "llm_completion": 45.0,
     "completion_source": "database",
@@ -81465,8 +83661,8 @@ var erdosProblems = {
     "status_updated": "2025-12-29",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1115.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -81509,19 +83705,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-12-29",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1116.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1116.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -81656,8 +83852,8 @@ var erdosProblems = {
     "status_updated": "2025-12-29",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1118.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -81949,8 +84145,8 @@ var erdosProblems = {
     "status_updated": "2025-12-30",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1122.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -82230,8 +84426,8 @@ var erdosProblems = {
     "status_updated": "2025-12-30",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1127.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -82353,19 +84549,19 @@ var erdosProblems = {
       "issue_url": ""
     },
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-01-17",
+    "status_updated": "2026-09-16",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1129.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/CollinYuanjieRen/awards/blob/791bf61df4366b60b6b47b9e062661ee65b3143b/submissions/jsp-000936-cyr/README.md"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -82439,8 +84635,8 @@ var erdosProblems = {
     "status_updated": "2026-01-17",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1130.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -82595,8 +84791,8 @@ var erdosProblems = {
     "status_updated": "2026-01-01",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1132.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -82995,22 +85191,52 @@ var erdosProblems = {
       }
     ],
     "completion": 5.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-01-23",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1139.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-24-000011"
     },
     "llm_completion": 5.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Bruce Lee on gaps between almost primes",
+        "outcome": "proved",
+        "summary": "For integers with at most two prime factors counted with multiplicity, the gaps divided by the logarithm of the index have unbounded limsup. The linked registry gives the precise formal statement.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "BruceLoveLee000/erdos-lean-proofs",
+            "url": "https://github.com/BruceLoveLee000/erdos-lean-proofs"
+          },
+          {
+            "label": "Lean \u00b7 palomar/erdos1139/Solution.lean",
+            "url": "https://github.com/BruceLoveLee000/erdos-lean-proofs/blob/f63ced2fab6b2d90dd3cca59f0efad7f7208c702/palomar/erdos1139/Solution.lean"
+          },
+          {
+            "label": "Palomar record",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-24-000011-v1.json"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/1139.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L21543"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106620",
       "record_code": "WS-106620",
@@ -83053,8 +85279,8 @@ var erdosProblems = {
     "status_updated": "2026-01-24",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1140.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -83403,19 +85629,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "disproved",
+    "status": "disproved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-01-27",
+    "status_updated": "2026-09-16",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1147.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/CollinYuanjieRen/awards/blob/7e05ab7a1f3defe48d72d6af17a66c9d6a57567e/submissions/jsp-000952-cyr/README.md"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -83505,19 +85731,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-01-23",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1149.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1149.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -83556,22 +85782,52 @@ var erdosProblems = {
       }
     ],
     "completion": 8.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-01-23",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1150.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Analysis/Littlewood/Main.lean#L187"
     },
     "llm_completion": 8.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "OpenAI on polynomials with coefficients \u00b11",
+        "outcome": "disproved",
+        "summary": "The result rules out a fixed positive improvement over \u221an in a uniform lower bound for the maximum modulus on the unit circle for every sufficiently large degree.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Lean \u00b7 Main.lean",
+            "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Analysis/Littlewood/Main.lean#L187"
+          },
+          {
+            "label": "Manuscript",
+            "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Asymptotically-minimal-maxima-of-real-Littlewood-polynomials-September-23-2026/paper.pdf"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/1150.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L21760"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106631",
       "record_code": "WS-106631",
@@ -83665,8 +85921,8 @@ var erdosProblems = {
     "status_updated": "2026-01-23",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1152.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -83767,8 +86023,8 @@ var erdosProblems = {
     "status_updated": "2026-01-24",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1154.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -83920,8 +86176,8 @@ var erdosProblems = {
     "status_updated": "2026-01-23",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1157.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -83929,6 +86185,36 @@ var erdosProblems = {
     },
     "llm_completion": 8.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "A product formula for configuration extremal numbers",
+        "outcome": "pending",
+        "summary": "The formula encodes edge choices and local slack in integer products, then extracts a digit and a logarithm. Evaluation may require very large integers. The Left to Solve snapshot marks this submission pending. A match to the intended problem remains to be assessed.",
+        "date": "2026-12-09",
+        "links": [
+          {
+            "label": "Left to Solve",
+            "url": "https://lefttosolve.com/p/Erdos1157.erdos_1157"
+          },
+          {
+            "label": "open-math-agents",
+            "url": "https://github.com/lefttosolve2/open-math-agents"
+          },
+          {
+            "label": "Lean \u00b7 Erdos1157.erdos_1157",
+            "url": "https://github.com/lefttosolve2/open-math-agents/blob/704b40b7e05fff0d457a3d639ab4d82b573ff5a0/proofs/Erdos1157.erdos_1157.lean"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/1157.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L21892"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106638",
       "record_code": "WS-106638",
@@ -83971,8 +86257,8 @@ var erdosProblems = {
     "status_updated": "2026-01-23",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1158.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -84066,15 +86352,15 @@ var erdosProblems = {
       }
     ],
     "completion": 5.0,
-    "status": "open",
+    "status": "falsifiable",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-01-23",
+    "status_updated": "2026-10-26",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1160.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -84082,6 +86368,24 @@ var erdosProblems = {
     },
     "llm_completion": 5.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Database classification updated to \u201cfalsifiable\u201d",
+        "outcome": "classification",
+        "summary": "The Erd\u0151s Problems Database changed the informal classification from \u201copen\u201d to \u201cfalsifiable\u201d. This is a change to the catalogue. No new proof or disproof is attributed here.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "Original problem",
+            "url": "https://www.erdosproblems.com/1160"
+          },
+          {
+            "label": "Tao database \u00b7 falsifiable",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L21944"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106641",
       "record_code": "WS-106641",
@@ -84117,19 +86421,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-01-26",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1161.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1161.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -84175,8 +86479,8 @@ var erdosProblems = {
     "status_updated": "2026-01-23",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1162.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -84277,8 +86581,8 @@ var erdosProblems = {
     "status_updated": "2026-01-23",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1164.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -84328,8 +86632,8 @@ var erdosProblems = {
     "status_updated": "2026-01-23",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1165.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -84379,8 +86683,8 @@ var erdosProblems = {
     "status_updated": "2026-01-23",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1166.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -84474,15 +86778,15 @@ var erdosProblems = {
       }
     ],
     "completion": 4.0,
-    "status": "open",
+    "status": "not disprovable",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
+    "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-01-23",
+    "status_updated": "2026-10-26",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1168.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -84490,6 +86794,24 @@ var erdosProblems = {
     },
     "llm_completion": 4.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Database classification updated to \u201cnot disprovable\u201d",
+        "outcome": "classification",
+        "summary": "The Erd\u0151s Problems Database changed the informal classification from \u201copen\u201d to \u201cnot disprovable\u201d. This is a change to the catalogue. No new proof or disproof is attributed here.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "Original problem",
+            "url": "https://www.erdosproblems.com/1168"
+          },
+          {
+            "label": "Tao database \u00b7 not disprovable",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L22093"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106649",
       "record_code": "WS-106649",
@@ -84532,8 +86854,8 @@ var erdosProblems = {
     "status_updated": "2026-01-24",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1169.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -84634,8 +86956,8 @@ var erdosProblems = {
     "status_updated": "2026-09-05",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1171.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -84736,8 +87058,8 @@ var erdosProblems = {
     "status_updated": "2026-01-23",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1173.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -84787,8 +87109,8 @@ var erdosProblems = {
     "status_updated": "2026-03-19",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1174.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -84940,8 +87262,8 @@ var erdosProblems = {
     "status_updated": "2026-01-23",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1177.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -84991,8 +87313,8 @@ var erdosProblems = {
     "status_updated": "2026-01-25",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1178.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -85035,19 +87357,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-01-26",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1179.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1179.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -85086,19 +87408,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-03-06",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1180.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1180.lean"
     },
     "llm_completion": 60.0,
     "completion_source": "database",
@@ -85188,22 +87510,52 @@ var erdosProblems = {
       }
     ],
     "completion": 10.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-03-07",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1182.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000021"
     },
     "llm_completion": 10.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Ramsey-good graphs",
+        "outcome": "solved",
+        "summary": "The registry reports f(n) of order n^(3/2)\u221a(log n) and F(n) of order n for the two extremal functions concerning goodness against a triangle. The linked Lean project separates the required bounds.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "Liesegang/erdos-1182-lean",
+            "url": "https://github.com/Liesegang/erdos-1182-lean"
+          },
+          {
+            "label": "Lean \u00b7 Solution.lean",
+            "url": "https://github.com/Liesegang/erdos-1182-lean/blob/92fa79dc1e872d725aa07c13b507c7f217a1b64a/Solution.lean"
+          },
+          {
+            "label": "Palomar record",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-28-000021-v1.json"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/1182.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L22348"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106663",
       "record_code": "WS-106663",
@@ -85246,8 +87598,8 @@ var erdosProblems = {
     "status_updated": "2026-03-07",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1183.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -85297,8 +87649,8 @@ var erdosProblems = {
     "status_updated": "2026-04-04",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1184.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -85341,19 +87693,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-04-04",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1185.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1185.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -85399,8 +87751,8 @@ var erdosProblems = {
     "status_updated": "2026-04-04",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1186.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -85443,19 +87795,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-04-04",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1187.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1187.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -85494,22 +87846,48 @@ var erdosProblems = {
       }
     ],
     "completion": 10.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-04-04",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1188.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-1188/Research/SparseAsymptotic.lean"
     },
     "llm_completion": 10.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Counting minimal distinct coverings",
+        "outcome": "proved",
+        "summary": "The linked theorem gives limit one for the ratio of the double logarithm of the covering count to log x. This establishes the requested growth exponent for minimal distinct covering systems.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "williamjblair/lean-proofs",
+            "url": "https://github.com/williamjblair/lean-proofs"
+          },
+          {
+            "label": "Lean \u00b7 SparseAsymptotic.lean",
+            "url": "https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-1188/Research/SparseAsymptotic.lean"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/1188.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L22469"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106669",
       "record_code": "WS-106669",
@@ -85552,8 +87930,8 @@ var erdosProblems = {
     "status_updated": "2026-04-04",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1189.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -85654,8 +88032,8 @@ var erdosProblems = {
     "status_updated": "2026-04-04",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1191.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -85807,8 +88185,8 @@ var erdosProblems = {
     "status_updated": "2026-04-04",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1194.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -85816,6 +88194,36 @@ var erdosProblems = {
     },
     "llm_completion": 7.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "An arithmetic tree test for perfect difference sets",
+        "outcome": "pending",
+        "summary": "The proposed answer describes monotone functions by well-foundedness of trees built from finite arithmetic tests. Compactness turns a surviving branch into a witness. The Left to Solve snapshot marks this submission pending. A match to the intended problem remains to be assessed.",
+        "date": "2026-12-09",
+        "links": [
+          {
+            "label": "Left to Solve",
+            "url": "https://lefttosolve.com/p/Erdos1194.erdos_1194"
+          },
+          {
+            "label": "open-math-agents",
+            "url": "https://github.com/lefttosolve2/open-math-agents"
+          },
+          {
+            "label": "Lean \u00b7 Erdos1194.erdos_1194",
+            "url": "https://github.com/lefttosolve2/open-math-agents/blob/704b40b7e05fff0d457a3d639ab4d82b573ff5a0/proofs/Erdos1194.erdos_1194.lean"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/1194.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L22582"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106675",
       "record_code": "WS-106675",
@@ -85851,19 +88259,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-04-28",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1195.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1195.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -86011,8 +88419,8 @@ var erdosProblems = {
     "status_updated": "2026-04-24",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1198.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -86113,8 +88521,8 @@ var erdosProblems = {
     "status_updated": "2026-04-04",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1200.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -86208,19 +88616,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-04-04",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1202.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1202.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -86317,8 +88725,8 @@ var erdosProblems = {
     "status_updated": "2026-04-04",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1204.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -86361,19 +88769,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-04-04",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1205.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1205.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -86521,8 +88929,8 @@ var erdosProblems = {
     "status_updated": "2026-04-04",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1208.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -86667,19 +89075,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-04-04",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1211.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1211.lean"
     },
     "llm_completion": 65.0,
     "completion_source": "database",
@@ -86718,22 +89126,48 @@ var erdosProblems = {
       }
     ],
     "completion": 6.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-04-04",
+    "status_updated": "2026-11-29",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1212.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/crabsatellite/erdos-1212-visible-lattice-path/blob/400001f0847afe36a26c588d34445210dbdc116e/kernel/Erdos1212Kernel/AlgebraicCorridorKernelAudit.lean"
     },
     "llm_completion": 6.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "An infinite path of visible lattice points",
+        "outcome": "proved",
+        "summary": "The construction gives an injective nearest-neighbour path escaping to infinity through coprime coordinate pairs. Both coordinates exceed one and at least one coordinate at every vertex is composite.",
+        "date": "2026-11-29",
+        "links": [
+          {
+            "label": "crabsatellite/erdos-1212-visible-lattice-path",
+            "url": "https://github.com/crabsatellite/erdos-1212-visible-lattice-path"
+          },
+          {
+            "label": "Lean \u00b7 AlgebraicCorridorKernelAudit.lean",
+            "url": "https://github.com/crabsatellite/erdos-1212-visible-lattice-path/blob/400001f0847afe36a26c588d34445210dbdc116e/kernel/Erdos1212Kernel/AlgebraicCorridorKernelAudit.lean"
+          },
+          {
+            "label": "Problem statement in Lean",
+            "url": "https://github.com/google-deepmind/formal-conjectures/blob/81d5b5bf297e57ff74092ef558d6667814c5809c/FormalConjectures/ErdosProblems/1212.lean"
+          },
+          {
+            "label": "Tao database \u00b7 open",
+            "url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml#L22918"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-106693",
       "record_code": "WS-106693",
@@ -86769,19 +89203,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-04-21",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1213.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1213.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -86820,19 +89254,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-04-21",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1214.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1214.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -86973,19 +89407,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "solved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-04-21",
+    "status_updated": "2026-11-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1217.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/plby/lean-proofs/blob/8822f7ddef30fadbd92e1c6ab4ed897af356af5e/src/latest/ErdosProblems/Erdos1217.lean"
     },
     "llm_completion": 100.0,
     "completion_source": "database",
@@ -87031,8 +89465,8 @@ var erdosProblems = {
     "status_updated": "2026-09-12",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1218.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -87075,19 +89509,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "proved",
+    "status": "proved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-09-12",
+    "status_updated": "2026-09-28",
     "is_solved": true,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1219.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/jbaelaw/erdos1219-lean"
     },
     "llm_completion": 35.0,
     "completion_source": "database",
@@ -87126,19 +89560,19 @@ var erdosProblems = {
       }
     ],
     "completion": 4.0,
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "unresolved",
     "llm_status_source": "database_rule",
-    "status_updated": "2026-09-12",
+    "status_updated": "2026-09-26",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1220.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/jbaelaw/erdos1220-lean"
     },
     "llm_completion": 4.0,
     "completion_source": "llm",
@@ -87184,8 +89618,8 @@ var erdosProblems = {
     "status_updated": "2026-09-12",
     "is_solved": false,
     "statement_formalization": {
-      "state": "no",
-      "url": null
+      "state": "yes",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1221.lean"
     },
     "solution_formalization": {
       "state": "unformalized",
@@ -87205,8 +89639,8 @@ var erdosProblems = {
   }
 };
 var erdosStatusSync = {
-  "source_url": "https://github.com/teorth/erdosproblems/blob/0d5c40436411ab1a7a37e7abb2894dd116e5ba13/data/problems.yaml",
-  "source_commit": "0d5c40436411ab1a7a37e7abb2894dd116e5ba13",
-  "checked_at": "2026-09-23T17:22:24Z",
+  "source_url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml",
+  "source_commit": "e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0",
+  "checked_at": "2026-12-13T19:04:17Z",
   "database_url": "https://teorth.github.io/erdosproblems/"
 };

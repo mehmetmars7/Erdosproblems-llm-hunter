@@ -188,7 +188,7 @@ var openProblems = {
         "url": "https://arxiv.org/html/2609.02882v2"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -317,9 +317,77 @@ var openProblems = {
     ],
     "openai_claim": "partial",
     "source_status": "open",
-    "status_source": "source_catalogue",
-    "llm_status": "partial",
-    "llm_status_source": "openai_claim",
+    "status_source": "external_report",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on Dedekind zeta functions and the classical cases",
+        "outcome": "proved",
+        "summary": "OpenAI reports that every zero in the critical strip of the Dedekind zeta function of any number field has real part \u00bd. Its formal release also states classical RH and the result for primitive Dirichlet characters. Passing to an imprimitive character introduces finite Euler factors whose zeros are outside the open strip.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/384.md"
+          },
+          {
+            "label": "Lean \u00b7 Main.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Main.lean"
+          },
+          {
+            "label": "Lean \u00b7 FormalConjectures.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean"
+          }
+        ]
+      },
+      {
+        "title": "Levent Alp\u00f6ge and Claude on RH and Dirichlet GRH",
+        "outcome": "proved",
+        "summary": "Alp\u00f6ge and Claude give a proof of the critical-line assertion for the Riemann zeta function and for Dirichlet L-functions. The Lean community edition identifies the statements with Mathlib and Formal Conjectures and reports a dual-kernel check. Its repository preserves the original release alongside the later, shorter proof.",
+        "date": "2026-11-20",
+        "links": [
+          {
+            "label": "Alp\u00f6ge\u2019s note",
+            "url": "https://alpo.ge/remark.pdf"
+          },
+          {
+            "label": "leanprover-community/riemann-hypothesis",
+            "url": "https://github.com/leanprover-community/riemann-hypothesis"
+          },
+          {
+            "label": "Lean statements",
+            "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/6286ac8609d92973a2d35a9afb83bdc22e6fbe86/src/Statements.lean"
+          },
+          {
+            "label": "Proof \u00b7 Main.lean",
+            "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/6286ac8609d92973a2d35a9afb83bdc22e6fbe86/src/Main.lean"
+          },
+          {
+            "label": "Comparator solution",
+            "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/6286ac8609d92973a2d35a9afb83bdc22e6fbe86/comparator/FormalConjecturesSolution.lean"
+          },
+          {
+            "label": "lsernau/grh-lean",
+            "url": "https://github.com/lsernau/grh-lean"
+          },
+          {
+            "label": "Collaborators\u2019 edition \u00b7 Main.lean",
+            "url": "https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Main.lean"
+          }
+        ]
+      }
+    ],
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100002",
       "record_code": "WS-100002",
@@ -388,8 +456,42 @@ var openProblems = {
         }
       }
     ],
-    "llm_status": "unresolved",
-    "llm_status_source": "attempts",
+    "llm_status": "partial",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI\u2019s construction of pure Yang\u2013Mills theory",
+        "outcome": "partial",
+        "summary": "The Yang\u2013Mills group\u2019s November assessment covers a four-dimensional Wilson lattice scaling limit with the Wightman axioms for simple compact gauge groups. The existence construction leaves a positive mass gap and uniqueness of the infinite-volume limit open.",
+        "date": "2026-11-10",
+        "links": [
+          {
+            "label": "yang-mills-group/YM",
+            "url": "https://github.com/yang-mills-group/YM"
+          },
+          {
+            "label": "Group assessment",
+            "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/docs/assessment-1.pdf"
+          },
+          {
+            "label": "yang-mills-group/OpenAI-YM-20261028",
+            "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028"
+          },
+          {
+            "label": "Lean solution",
+            "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/Solution.lean"
+          },
+          {
+            "label": "Verification entry",
+            "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/Verify.lean"
+          },
+          {
+            "label": "November submissions",
+            "url": "https://github.com/yang-mills-group/submissions"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-100003",
       "record_code": "WS-100003",
@@ -751,6 +853,36 @@ var openProblems = {
     "status_source": "source_catalogue",
     "llm_status": "partial",
     "llm_status_source": "openai_claim",
+    "proof_updates": [
+      {
+        "title": "OpenAI on rational Hodge classes for CM abelian varieties",
+        "outcome": "partial",
+        "summary": "The formalization addresses rational Hodge classes on complex abelian varieties with complex multiplication. The October release includes a Comparator correction. General smooth projective varieties remain outside this result.",
+        "date": "2026-10-29",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/032.md"
+          },
+          {
+            "label": "Lean \u00b7 Solution.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/HodgeConjectureCMAbelianVarieties/Solution.lean"
+          },
+          {
+            "label": "Comparator correction",
+            "url": "https://github.com/openai/math/pull/4"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-100004",
       "record_code": "WS-100004",
@@ -819,8 +951,46 @@ var openProblems = {
         }
       }
     ],
-    "llm_status": "unresolved",
-    "llm_status_source": "attempts",
+    "llm_status": "partial",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "Levent Alp\u00f6ge and Tristan Buckmaster on Navier\u2013Stokes",
+        "outcome": "conditional",
+        "summary": "The authors claim finite-time blow-up for the unforced three-dimensional equations. Their Lean endpoints assume profiles or certificates. The release lists a certificate hash but omits the data and flags a pending rebuild. The unconditional breakdown claim remains under review. The linked Euler paper concerns a different, inviscid equation.",
+        "date": "2026-11-20",
+        "links": [
+          {
+            "label": "tristanbuckmaster/navier-stokes",
+            "url": "https://github.com/tristanbuckmaster/navier-stokes"
+          },
+          {
+            "label": "Navier\u2013Stokes paper",
+            "url": "https://github.com/tristanbuckmaster/navier-stokes/blob/ad53419de079eb8f95f60313473374624a348546/paper/finite-time-blow-up-navier-stokes.pdf"
+          },
+          {
+            "label": "Lean scope",
+            "url": "https://github.com/tristanbuckmaster/navier-stokes/blob/ad53419de079eb8f95f60313473374624a348546/lean/README.md"
+          },
+          {
+            "label": "Conditional Lean proof",
+            "url": "https://github.com/tristanbuckmaster/navier-stokes/blob/ad53419de079eb8f95f60313473374624a348546/lean/Solution.lean"
+          },
+          {
+            "label": "mcoiculescu/EulerBlowupPublic",
+            "url": "https://github.com/mcoiculescu/EulerBlowupPublic"
+          },
+          {
+            "label": "Euler paper with Matei P. Coiculescu",
+            "url": "https://github.com/mcoiculescu/EulerBlowupPublic/blob/fd3a1588967810b9abe42a1dcf46ee662d6434e2/manuscript/paper.pdf"
+          },
+          {
+            "label": "Euler verification",
+            "url": "https://github.com/mcoiculescu/EulerBlowupPublic/blob/fd3a1588967810b9abe42a1dcf46ee662d6434e2/formalization/lean/VerifyPaper.lean"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-100030",
       "record_code": "WS-100030",
@@ -1265,7 +1435,7 @@ var openProblems = {
         "url": "https://www.preprints.org/manuscript/202506.0481"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -1410,9 +1580,77 @@ var openProblems = {
     ],
     "openai_claim": "partial",
     "source_status": "open",
-    "status_source": "source_catalogue",
-    "llm_status": "partial",
-    "llm_status_source": "openai_claim",
+    "status_source": "external_report",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on Dedekind zeta functions and the classical cases",
+        "outcome": "proved",
+        "summary": "OpenAI reports that every zero in the critical strip of the Dedekind zeta function of any number field has real part \u00bd. Its formal release also states classical RH and the result for primitive Dirichlet characters. Passing to an imprimitive character introduces finite Euler factors whose zeros are outside the open strip.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/384.md"
+          },
+          {
+            "label": "Lean \u00b7 Main.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Main.lean"
+          },
+          {
+            "label": "Lean \u00b7 FormalConjectures.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean"
+          }
+        ]
+      },
+      {
+        "title": "Levent Alp\u00f6ge and Claude on RH and Dirichlet GRH",
+        "outcome": "proved",
+        "summary": "Alp\u00f6ge and Claude give a proof of the critical-line assertion for the Riemann zeta function and for Dirichlet L-functions. The Lean community edition identifies the statements with Mathlib and Formal Conjectures and reports a dual-kernel check. Its repository preserves the original release alongside the later, shorter proof.",
+        "date": "2026-11-20",
+        "links": [
+          {
+            "label": "Alp\u00f6ge\u2019s note",
+            "url": "https://alpo.ge/remark.pdf"
+          },
+          {
+            "label": "leanprover-community/riemann-hypothesis",
+            "url": "https://github.com/leanprover-community/riemann-hypothesis"
+          },
+          {
+            "label": "Lean statements",
+            "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/6286ac8609d92973a2d35a9afb83bdc22e6fbe86/src/Statements.lean"
+          },
+          {
+            "label": "Proof \u00b7 Main.lean",
+            "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/6286ac8609d92973a2d35a9afb83bdc22e6fbe86/src/Main.lean"
+          },
+          {
+            "label": "Comparator solution",
+            "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/6286ac8609d92973a2d35a9afb83bdc22e6fbe86/comparator/FormalConjecturesSolution.lean"
+          },
+          {
+            "label": "lsernau/grh-lean",
+            "url": "https://github.com/lsernau/grh-lean"
+          },
+          {
+            "label": "Collaborators\u2019 edition \u00b7 Main.lean",
+            "url": "https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Main.lean"
+          }
+        ]
+      }
+    ],
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100021",
       "record_code": "WS-100021",
@@ -1458,7 +1696,7 @@ var openProblems = {
         "url": "https://arxiv.org/abs/0706.0256"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -1589,9 +1827,69 @@ var openProblems = {
     ],
     "openai_claim": "partial",
     "source_status": "open",
-    "status_source": "source_catalogue",
-    "llm_status": "partial",
-    "llm_status_source": "openai_claim",
+    "status_source": "external_report",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on Dedekind zeta functions and the classical cases",
+        "outcome": "proved",
+        "summary": "OpenAI reports that every zero in the critical strip of the Dedekind zeta function of any number field has real part \u00bd. Its formal release also states classical RH and the result for primitive Dirichlet characters. Passing to an imprimitive character introduces finite Euler factors whose zeros are outside the open strip.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/384.md"
+          },
+          {
+            "label": "Lean \u00b7 Main.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Main.lean"
+          },
+          {
+            "label": "Lean \u00b7 FormalConjectures.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean"
+          }
+        ]
+      },
+      {
+        "title": "Levent Alp\u00f6ge and collaborators on Dedekind zeta functions",
+        "outcome": "announced",
+        "summary": "Alp\u00f6ge\u2019s December announcement describes Claude-assisted work. The publicly linked package specifies the target in Lean. It contains statements only, so this announcement supplies provenance and does not establish a resolution on its own.",
+        "date": "2026-12-07",
+        "links": [
+          {
+            "label": "Alp\u00f6ge\u2019s announcement",
+            "url": "https://x.com/__alpoge__/status/2130080183470411888"
+          },
+          {
+            "label": "Statement bundle",
+            "url": "https://alpo.ge/statements_only.tar.gz"
+          },
+          {
+            "label": "Release history",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026"
+          },
+          {
+            "label": "jconorgrogan/statements_only",
+            "url": "https://github.com/jconorgrogan/statements_only"
+          },
+          {
+            "label": "Statement \u00b7 ExtendedRiemannHypothesis.lean",
+            "url": "https://github.com/jconorgrogan/statements_only/blob/78e5d15b86d2307097d43735db2698c6f052e600/orig_statements_only/ExtendedRiemannHypothesis.lean"
+          }
+        ]
+      }
+    ],
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100020",
       "record_code": "WS-100020",
@@ -1637,7 +1935,7 @@ var openProblems = {
         "url": "https://arxiv.org/abs/2607.07641"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -1676,8 +1974,77 @@ var openProblems = {
         }
       }
     ],
-    "llm_status": "unresolved",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on abc and effective constants",
+        "outcome": "proved",
+        "summary": "For coprime positive integers a + b = c, the claimed bound is c \u2264 K(\u03b5) rad(abc)\u00b9\u207a\u1d4b for every \u03b5 > 0. The formalization gives an explicit cutoff for attaining the best multiplier and an algorithm for rational \u03b5. The paper also treats each fixed number field.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/383.md"
+          },
+          {
+            "label": "Lean \u00b7 Main.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ABC/Main.lean"
+          },
+          {
+            "label": "Lean \u00b7 Main.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ABC/Effective/Main.lean"
+          }
+        ]
+      },
+      {
+        "title": "Levent Alp\u00f6ge and collaborators on number-field abc",
+        "outcome": "announced",
+        "summary": "Alp\u00f6ge\u2019s December announcement describes Claude-assisted work. The publicly linked package specifies the target in Lean. It contains statements only, so this announcement supplies provenance and does not establish a resolution on its own.",
+        "date": "2026-12-07",
+        "links": [
+          {
+            "label": "Alp\u00f6ge\u2019s announcement",
+            "url": "https://x.com/__alpoge__/status/2130080183470411888"
+          },
+          {
+            "label": "Statement bundle",
+            "url": "https://alpo.ge/statements_only.tar.gz"
+          },
+          {
+            "label": "Release history",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026"
+          },
+          {
+            "label": "jconorgrogan/statements_only",
+            "url": "https://github.com/jconorgrogan/statements_only"
+          },
+          {
+            "label": "Statement \u00b7 AbcInequalityFields.lean",
+            "url": "https://github.com/jconorgrogan/statements_only/blob/78e5d15b86d2307097d43735db2698c6f052e600/orig_statements_only/AbcInequalityFields.lean"
+          },
+          {
+            "label": "Statement \u00b7 AbcInequalityRationals.lean",
+            "url": "https://github.com/jconorgrogan/statements_only/blob/78e5d15b86d2307097d43735db2698c6f052e600/orig_statements_only/AbcInequalityRationals.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100043",
       "record_code": "WS-100043",
@@ -2697,7 +3064,7 @@ var openProblems = {
         "url": "https://epoch.ai/frontiermath/open-problems/smooth-poincare-4d"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -2736,8 +3103,77 @@ var openProblems = {
         }
       }
     ],
-    "llm_status": "unresolved",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "Levent Alp\u00f6ge and Claude construct an exotic four-sphere",
+        "outcome": "disproved",
+        "summary": "Alp\u00f6ge\u2019s Claude-generated construction uses a nonabelian monopole argument to distinguish a smooth homotopy four-sphere from the standard sphere. The topologists who posted the files describe ongoing mathematical review. A separate report records a Lean build, an axiom audit and a nanoda replay.",
+        "date": "2026-12-07",
+        "links": [
+          {
+            "label": "manolesc/ExoticFourSphere",
+            "url": "https://github.com/manolesc/ExoticFourSphere"
+          },
+          {
+            "label": "Outline",
+            "url": "https://github.com/manolesc/ExoticFourSphere/blob/5845c7a2c1838138f1b73a862cb7225736977f77/outline.pdf"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/manolesc/ExoticFourSphere/blob/5845c7a2c1838138f1b73a862cb7225736977f77/exotic4sphere.pdf"
+          },
+          {
+            "label": "Lean proof",
+            "url": "https://github.com/manolesc/ExoticFourSphere/blob/5845c7a2c1838138f1b73a862cb7225736977f77/ExoticFourSphere.lean"
+          },
+          {
+            "label": "Replay report",
+            "url": "https://github.com/outside-context/lean-verification-receipts-2026-12/tree/main/exotic-four-sphere-an13"
+          }
+        ]
+      },
+      {
+        "title": "OpenAI on smooth four-dimensional Poincar\u00e9",
+        "outcome": "disproved",
+        "summary": "OpenAI constructs a manifold homeomorphic to the four-sphere by torus fillings and uses a monopole count to obstruct a diffeomorphism. The Lean argument takes a different route from the accompanying papers. It proves the negative smooth conclusion directly without computing the Yamabe invariant.",
+        "date": "2026-12-04",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Exotic four spheres detected by Khovanov homology",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+          },
+          {
+            "label": "The exact Yamabe invariant of an exotic four sphere",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/381.md"
+          },
+          {
+            "label": "Lean \u00b7 SmoothPoincare.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Geometry/SmoothPoincare.lean"
+          },
+          {
+            "label": "Lean \u00b7 SmoothPoincareClearing.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Geometry/SmoothPoincareClearing.lean"
+          }
+        ]
+      }
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
+    "tags": [
+      "openai"
+    ],
     "we_solve": {
       "code": "WS-100025",
       "record_code": "WS-100025",
@@ -3152,7 +3588,7 @@ var openProblems = {
         "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol325-itcs2025/html/LIPIcs.ITCS.2025.18/LIPIcs.ITCS.2025.18.html"
       }
     ],
-    "status": "partially_solved",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -3299,9 +3735,37 @@ var openProblems = {
     ],
     "openai_claim": "partial",
     "source_status": "partially_solved",
-    "status_source": "source_catalogue",
-    "llm_status": "partial",
-    "llm_status_source": "openai_claim",
+    "status_source": "external_report",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI gives the exponent 9/4",
+        "outcome": "disproved",
+        "summary": "The claimed equality \u03c9(F) = 9/4 holds over every field in the arithmetic circuit model. In particular, taking F to be the rationals rules out an exponent arbitrarily close to two. The paper also gives the dual exponent \u00bd and a rectangular exponent formula.",
+        "date": "2026-11-24",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/379.md"
+          },
+          {
+            "label": "Lean \u00b7 ExactExponent.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/LinearAlgebra/SpectralBooks/ExactExponent.lean"
+          }
+        ]
+      }
+    ],
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100116",
       "record_code": "WS-100116",
@@ -3426,7 +3890,7 @@ var openProblems = {
         "url": "https://webusers.imj-prg.fr/~michel.waldschmidt/articles/pdf/SchanuelPropertyAlmostAll.pdf"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -3466,8 +3930,49 @@ var openProblems = {
         }
       }
     ],
-    "llm_status": "unresolved",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on complex and p-adic Schanuel",
+        "outcome": "proved",
+        "summary": "For complex numbers linearly independent over the rationals, the report bounds the transcendence degree of the numbers together with their exponentials from below by their count. A second paper treats the p-adic exponential on its open convergence disk for each prime.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Schanuels conjecture",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "The p adic Schanuel conjecture",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-p-adic-Schanuel-conjecture-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md"
+          },
+          {
+            "label": "Lean \u00b7 Schanuel.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/Schanuel.lean"
+          },
+          {
+            "label": "Lean \u00b7 Theorem.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/PadicSchanuel/Theorem.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100022",
       "record_code": "WS-100022",
@@ -4608,7 +5113,7 @@ var openProblems = {
         "url": "https://www.preprints.org/manuscript/202602.1025"
       }
     ],
-    "status": "partially_solved",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -4702,11 +5207,33 @@ var openProblems = {
     ],
     "openai_claim": "partial",
     "source_status": "partially_solved",
-    "status_source": "source_catalogue",
-    "llm_status": "partial",
-    "llm_status_source": "openai_claim",
-    "completion": 0.0,
-    "completion_source": "llm",
+    "status_source": "external_report",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on Kakeya dimension",
+        "outcome": "proved",
+        "summary": "The Lean statement assigns full Hausdorff dimension n to any subset of Euclidean n-space containing a unit segment in every direction, for each n \u2265 2. It imposes no measurability assumption. Full Hausdorff dimension also forces full box dimension for bounded sets.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf"
+          },
+          {
+            "label": "Lean \u00b7 Comparator.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Analysis/Fourier/LocalSmoothing/Comparator.lean"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-100050",
       "record_code": "WS-100050",
@@ -5519,7 +6046,7 @@ var openProblems = {
         "url": "https://www.cs.toronto.edu/~roei/2026%20complexity/6%20stronger%20lbs.pdf"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -5554,10 +6081,61 @@ var openProblems = {
         "version": 2
       }
     ],
-    "llm_status": "unresolved",
-    "llm_status_source": "attempts",
-    "completion": 0.0,
-    "completion_source": "llm",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "Claude on deterministic subexponential 3-SAT",
+        "outcome": "disproved",
+        "summary": "Claude reports exact counting in time 2 raised to O(n log log n / \u221alog n) for n variables. Deciding whether the count vanishes suffices to refute 3-SAT ETH. This separate result concerns width three and makes no practical performance claim.",
+        "date": "2026-10-27",
+        "links": [
+          {
+            "label": "anthropics/formal-math/eth",
+            "url": "https://github.com/anthropics/formal-math/tree/6bb031d7ecd6f25331359cd20e5d4333f389da9b/eth"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/eth/paper.pdf"
+          },
+          {
+            "label": "Statement in Lean",
+            "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/eth/MainResults.lean"
+          },
+          {
+            "label": "Proof in Lean",
+            "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/eth/Solution.lean"
+          }
+        ]
+      },
+      {
+        "title": "OpenAI on subexponential counting for fixed-width SAT",
+        "outcome": "disproved",
+        "summary": "The deterministic algorithm counts satisfying assignments in subexponential time in the number of variables for each fixed clause width. Testing whether this count is positive decides SAT. Width three contradicts ETH, and the bound for every fixed width also contradicts SETH.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf"
+          },
+          {
+            "label": "Lean \u00b7 Final.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Algorithms/SubexponentialSAT/SqrtLogSpace/Final.lean"
+          }
+        ]
+      }
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "tags": [
+      "openai"
+    ],
     "we_solve": {
       "code": "WS-100117",
       "record_code": "WS-100117",
@@ -6575,7 +7153,7 @@ var openProblems = {
         "url": "https://arxiv.org/abs/2511.17010"
       }
     ],
-    "status": "partially_solved",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -6598,8 +7176,69 @@ var openProblems = {
         }
       }
     ],
-    "llm_status": "unresolved",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on strong Bombieri\u2013Lang",
+        "outcome": "proved",
+        "summary": "The paper isolates the geometric exceptional locus on a projective variety of general type. Over a number field only finitely many rational points remain outside it. For a positive-dimensional variety, adjoining those points still leaves a proper closed set, giving the requested failure of density.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/383.md"
+          },
+          {
+            "label": "Lean \u00b7 Main.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Main.lean"
+          }
+        ]
+      },
+      {
+        "title": "Levent Alp\u00f6ge and collaborators on Bombieri\u2013Lang",
+        "outcome": "announced",
+        "summary": "Alp\u00f6ge\u2019s December announcement describes Claude-assisted work. The publicly linked package specifies the target in Lean. It contains statements only, so this announcement supplies provenance and does not establish a resolution on its own.",
+        "date": "2026-12-07",
+        "links": [
+          {
+            "label": "Alp\u00f6ge\u2019s announcement",
+            "url": "https://x.com/__alpoge__/status/2130080183470411888"
+          },
+          {
+            "label": "Statement bundle",
+            "url": "https://alpo.ge/statements_only.tar.gz"
+          },
+          {
+            "label": "Release history",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026"
+          },
+          {
+            "label": "jconorgrogan/statements_only",
+            "url": "https://github.com/jconorgrogan/statements_only"
+          },
+          {
+            "label": "Statement \u00b7 BombieriLangConjecture.lean",
+            "url": "https://github.com/jconorgrogan/statements_only/blob/78e5d15b86d2307097d43735db2698c6f052e600/orig_statements_only/BombieriLangConjecture.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "partially_solved",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100136",
       "record_code": "WS-100136",
@@ -7450,7 +8089,7 @@ var openProblems = {
         "url": "https://arxiv.org/abs/2606.14074"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -7473,8 +8112,73 @@ var openProblems = {
         }
       }
     ],
-    "llm_status": "unresolved",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on Vojta\u2019s truncated inequality",
+        "outcome": "proved",
+        "summary": "For bounded-degree points on a smooth proper variety over a number field with normal crossings boundary, each prime of contact counts once. The report gives coefficient one on the logarithmic root discriminant and computes a proper exceptional locus and the additive constant from finite input.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/383.md"
+          },
+          {
+            "label": "Lean \u00b7 Main.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Main.lean"
+          },
+          {
+            "label": "Lean \u00b7 SolverTheorems.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/EffectiveVojta/SolverTheorems.lean"
+          }
+        ]
+      },
+      {
+        "title": "Levent Alp\u00f6ge and collaborators on Vojta\u2019s conjecture",
+        "outcome": "announced",
+        "summary": "Alp\u00f6ge\u2019s December announcement describes Claude-assisted work. The publicly linked package specifies the target in Lean. It contains statements only, so this announcement supplies provenance and does not establish a resolution on its own.",
+        "date": "2026-12-07",
+        "links": [
+          {
+            "label": "Alp\u00f6ge\u2019s announcement",
+            "url": "https://x.com/__alpoge__/status/2130080183470411888"
+          },
+          {
+            "label": "Statement bundle",
+            "url": "https://alpo.ge/statements_only.tar.gz"
+          },
+          {
+            "label": "Release history",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026"
+          },
+          {
+            "label": "jconorgrogan/statements_only",
+            "url": "https://github.com/jconorgrogan/statements_only"
+          },
+          {
+            "label": "Statement \u00b7 VojtaConjecture.lean",
+            "url": "https://github.com/jconorgrogan/statements_only/blob/78e5d15b86d2307097d43735db2698c6f052e600/orig_statements_only/VojtaConjecture.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100023",
       "record_code": "WS-100023",
@@ -7516,7 +8220,7 @@ var openProblems = {
         "url": "https://arxiv.org/abs/2603.12999"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -7539,8 +8243,37 @@ var openProblems = {
         }
       }
     ],
-    "llm_status": "unresolved",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on subexponential counting for fixed-width SAT",
+        "outcome": "disproved",
+        "summary": "The deterministic algorithm counts satisfying assignments in subexponential time in the number of variables for each fixed clause width. Testing whether this count is positive decides SAT. Width three contradicts ETH, and the bound for every fixed width also contradicts SETH.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf"
+          },
+          {
+            "label": "Lean \u00b7 Final.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Algorithms/SubexponentialSAT/SqrtLogSpace/Final.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100118",
       "record_code": "WS-100118",
@@ -7607,6 +8340,63 @@ var openProblems = {
     ],
     "llm_status": "unresolved",
     "llm_status_source": "attempts",
+    "proof_updates": [
+      {
+        "title": "OpenAI on zeros and poles of Artin L-functions",
+        "outcome": "related",
+        "summary": "The Artin statement locates possible zeros and poles in the critical strip. Holomorphy of every nontrivial irreducible Artin L-function would also require ruling out the poles. That conclusion does not follow from this location theorem.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/384.md"
+          },
+          {
+            "label": "Lean \u00b7 Main.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Main.lean"
+          }
+        ]
+      },
+      {
+        "title": "Levent Alp\u00f6ge and collaborators on Artin holomorphy",
+        "outcome": "announced",
+        "summary": "Alp\u00f6ge\u2019s December announcement describes Claude-assisted work. The publicly linked package specifies the target in Lean. It contains statements only, so this announcement supplies provenance and does not establish a resolution on its own.",
+        "date": "2026-12-07",
+        "links": [
+          {
+            "label": "Alp\u00f6ge\u2019s announcement",
+            "url": "https://x.com/__alpoge__/status/2130080183470411888"
+          },
+          {
+            "label": "Statement bundle",
+            "url": "https://alpo.ge/statements_only.tar.gz"
+          },
+          {
+            "label": "Release history",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026"
+          },
+          {
+            "label": "jconorgrogan/statements_only",
+            "url": "https://github.com/jconorgrogan/statements_only"
+          },
+          {
+            "label": "Statement \u00b7 ArtinHolomorphy.lean",
+            "url": "https://github.com/jconorgrogan/statements_only/blob/78e5d15b86d2307097d43735db2698c6f052e600/orig_statements_only/ArtinHolomorphy.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
     "we_solve": {
       "code": "WS-100040",
       "record_code": "WS-100040",
@@ -9210,7 +10000,7 @@ var openProblems = {
         "url": "https://arxiv.org/html/2209.07967"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -9342,9 +10132,65 @@ var openProblems = {
     ],
     "openai_claim": "partial",
     "source_status": "open",
-    "status_source": "source_catalogue",
-    "llm_status": "partial",
-    "llm_status_source": "openai_claim",
+    "status_source": "external_report",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on effective Zilber\u2013Pink",
+        "outcome": "proved",
+        "summary": "In a fixed complex mixed Shimura variety, the paper bounds the sum of the degrees of optimal subvarieties by a computable function of the input degree. This gives finiteness. For the specified algebraic input on a connected canonical model, an algorithm lists the optima, defects and special closures.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/383.md"
+          },
+          {
+            "label": "Lean \u00b7 EffectiveTheorems.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/AlgebraicGeometry/ZilberPink/EffectiveTheorems.lean"
+          }
+        ]
+      },
+      {
+        "title": "Levent Alp\u00f6ge and collaborators on Zilber\u2013Pink",
+        "outcome": "announced",
+        "summary": "Alp\u00f6ge\u2019s December announcement describes Claude-assisted work. The publicly linked package specifies the target in Lean. It contains statements only, so this announcement supplies provenance and does not establish a resolution on its own.",
+        "date": "2026-12-07",
+        "links": [
+          {
+            "label": "Alp\u00f6ge\u2019s announcement",
+            "url": "https://x.com/__alpoge__/status/2130080183470411888"
+          },
+          {
+            "label": "Statement bundle",
+            "url": "https://alpo.ge/statements_only.tar.gz"
+          },
+          {
+            "label": "Release history",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026"
+          },
+          {
+            "label": "jconorgrogan/statements_only",
+            "url": "https://github.com/jconorgrogan/statements_only"
+          },
+          {
+            "label": "Statement \u00b7 ZilberPinkConjecture.lean",
+            "url": "https://github.com/jconorgrogan/statements_only/blob/78e5d15b86d2307097d43735db2698c6f052e600/orig_statements_only/ZilberPinkConjecture.lean"
+          }
+        ]
+      }
+    ],
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100087",
       "record_code": "WS-100087",
@@ -10205,7 +11051,7 @@ var openProblems = {
         "url": "https://arxiv.org/html/2402.07935v2"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -10228,8 +11074,37 @@ var openProblems = {
         }
       }
     ],
-    "llm_status": "unresolved",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on the Mumford\u2013Tate conjecture",
+        "outcome": "proved",
+        "summary": "For an abelian variety over a number field the paper identifies the connected \u2113-adic monodromy group with the scalar extension of its Mumford\u2013Tate group at every prime \u2113. The formal scope document for the family lists other results. It does not certify this headline statement.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100089",
       "record_code": "WS-100089",
@@ -10784,6 +11659,43 @@ var openProblems = {
     ],
     "llm_status": "unresolved",
     "llm_status_source": "attempts",
+    "proof_updates": [
+      {
+        "title": "Levent Alp\u00f6ge and collaborators on effective Mordell",
+        "outcome": "announced",
+        "summary": "Alp\u00f6ge\u2019s December announcement describes Claude-assisted work. The publicly linked package specifies the target in Lean. It contains statements only, so this announcement supplies provenance and does not establish a resolution on its own.",
+        "date": "2026-12-07",
+        "links": [
+          {
+            "label": "Alp\u00f6ge\u2019s announcement",
+            "url": "https://x.com/__alpoge__/status/2130080183470411888"
+          },
+          {
+            "label": "Statement bundle",
+            "url": "https://alpo.ge/statements_only.tar.gz"
+          },
+          {
+            "label": "Release history",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026"
+          },
+          {
+            "label": "jconorgrogan/statements_only",
+            "url": "https://github.com/jconorgrogan/statements_only"
+          },
+          {
+            "label": "Statement \u00b7 EffectiveMordell.lean",
+            "url": "https://github.com/jconorgrogan/statements_only/blob/78e5d15b86d2307097d43735db2698c6f052e600/orig_statements_only/EffectiveMordell.lean"
+          },
+          {
+            "label": "Statement \u00b7 EffectiveMordellSharp.lean",
+            "url": "https://github.com/jconorgrogan/statements_only/blob/78e5d15b86d2307097d43735db2698c6f052e600/orig_statements_only/EffectiveMordellSharp.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
     "we_solve": {
       "code": "WS-100091",
       "record_code": "WS-100091",
@@ -11549,6 +12461,39 @@ var openProblems = {
     ],
     "llm_status": "unresolved",
     "llm_status_source": "attempts",
+    "proof_updates": [
+      {
+        "title": "Levent Alp\u00f6ge and collaborators on Szpiro\u2019s conjecture",
+        "outcome": "announced",
+        "summary": "Alp\u00f6ge\u2019s December announcement describes Claude-assisted work. The publicly linked package specifies the target in Lean. It contains statements only, so this announcement supplies provenance and does not establish a resolution on its own.",
+        "date": "2026-12-07",
+        "links": [
+          {
+            "label": "Alp\u00f6ge\u2019s announcement",
+            "url": "https://x.com/__alpoge__/status/2130080183470411888"
+          },
+          {
+            "label": "Statement bundle",
+            "url": "https://alpo.ge/statements_only.tar.gz"
+          },
+          {
+            "label": "Release history",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026"
+          },
+          {
+            "label": "jconorgrogan/statements_only",
+            "url": "https://github.com/jconorgrogan/statements_only"
+          },
+          {
+            "label": "Statement \u00b7 SzpiroConjecture.lean",
+            "url": "https://github.com/jconorgrogan/statements_only/blob/78e5d15b86d2307097d43735db2698c6f052e600/orig_statements_only/SzpiroConjecture.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
     "we_solve": {
       "code": "WS-100149",
       "record_code": "WS-100149",
@@ -11698,7 +12643,7 @@ var openProblems = {
         "url": "https://arxiv.org/pdf/2507.21834"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -11721,8 +12666,42 @@ var openProblems = {
         }
       }
     ],
-    "llm_status": "unresolved",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "Claude\u2019s counterexample to the invariant subspace problem",
+        "outcome": "disproved",
+        "summary": "An internal Claude research model constructs a contraction on complex \u2113\u00b2 as a limit of perturbations of finite-dimensional nilpotent operators. Every nonzero vector is cyclic, so the only closed invariant subspaces are zero and the entire space. Anthropic reports a human reading of the paper and a separate Lean formalization.",
+        "date": "2026-12-02",
+        "links": [
+          {
+            "label": "anthropics/formal-math/isp-hilbert-spaces",
+            "url": "https://github.com/anthropics/formal-math/tree/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/paper.pdf"
+          },
+          {
+            "label": "Statement in Lean",
+            "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/Statement.lean"
+          },
+          {
+            "label": "Proof in Lean",
+            "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/isp-hilbert-spaces/Solution.lean"
+          },
+          {
+            "label": "Release checks",
+            "url": "https://github.com/anthropics/formal-math/actions/runs/46938503872"
+          }
+        ]
+      }
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100052",
       "record_code": "WS-100052",
@@ -13019,7 +13998,7 @@ var openProblems = {
         "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol327-stacs2025/LIPIcs.STACS.2025.37/LIPIcs.STACS.2025.37.pdf"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -13042,8 +14021,45 @@ var openProblems = {
         }
       }
     ],
-    "llm_status": "unresolved",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on Tarski\u2019s real exponential field",
+        "outcome": "proved",
+        "summary": "The release derives decidability of the first-order theory of the real exponential field from complex Schanuel. The linked Lean theorem concerns the transcendence input. The decision procedure itself is a paper-level consequence outside the listed Comparator targets.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md"
+          },
+          {
+            "label": "Lean \u00b7 Schanuel.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/Schanuel.lean"
+          },
+          {
+            "label": "Family overview",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/CONTENTS.md#family-382"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100129",
       "record_code": "WS-100129",
@@ -14917,13 +15933,46 @@ var openProblems = {
         "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/full/10.1112/jlms.70380"
       }
     ],
-    "status": "partially_solved",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
     "attacks": [],
-    "llm_status": "none",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on the Erd\u0151s\u2013Rado sunflower conjecture",
+        "outcome": "proved",
+        "summary": "Fix the number of petals r. OpenAI reports a constant C depending only on r such that more than C\u1d4f distinct k-element sets force r sets with the same pairwise intersection. This is the uniform-family question. Erd\u0151s #857 asks for a different bound in the full power set.",
+        "date": "2026-11-24",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/379.md"
+          },
+          {
+            "label": "Lean \u00b7 FixedBase.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Combinatorics/Sunflower/FixedBase.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "partially_solved",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100122",
       "record_code": "WS-100122",
@@ -15518,7 +16567,7 @@ var openProblems = {
         "url": "https://link.springer.com/article/10.1007/s40993-026-00717-2"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -15541,8 +16590,41 @@ var openProblems = {
         }
       }
     ],
-    "llm_status": "unresolved",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on Leopoldt and Gross\u2013Kuz\u2019min",
+        "outcome": "proved",
+        "summary": "For every number field and prime p, the claimed p-adic logarithm theorem gives the expected regulator rank of the global units. The same paper treats the companion Gross\u2013Kuz\u2019min question through the span of local norm logarithms of p-units.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md"
+          },
+          {
+            "label": "Lean \u00b7 AlgebraicIndependence.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/PadicLogarithms/AlgebraicIndependence.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100077",
       "record_code": "WS-100077",
@@ -16350,7 +17432,7 @@ var openProblems = {
         "url": "https://people.maths.ox.ac.uk/pila/LMSNotes.pdf"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -16373,8 +17455,45 @@ var openProblems = {
         }
       }
     ],
-    "llm_status": "unresolved",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on algebraic independence of e and \u03c0",
+        "outcome": "proved",
+        "summary": "Apply complex Schanuel to 1 and i\u03c0. These are rationally independent, and their exponentials are e and \u22121. The asserted transcendence degree of at least two therefore gives algebraic independence of e and \u03c0. The release includes this corollary directly.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md"
+          },
+          {
+            "label": "Lean \u00b7 EulerPi.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/Exponential/EulerPi.lean"
+          },
+          {
+            "label": "Lean \u00b7 Schanuel.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/Schanuel.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100183",
       "record_code": "WS-100183",
@@ -17489,6 +18608,28 @@ var openProblems = {
     "status_source": "source_catalogue",
     "llm_status": "partial",
     "llm_status_source": "openai_claim",
+    "proof_updates": [
+      {
+        "title": "OpenAI on Bochner\u2013Riesz summability",
+        "outcome": "partial",
+        "summary": "OpenAI reports uniform bounds throughout the strict conjectured range. This entry asks for the exact region, so endpoints need separate treatment.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf"
+          },
+          {
+            "label": "Lean \u00b7 Comparator.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Analysis/Fourier/LocalSmoothing/Comparator.lean"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-100193",
       "record_code": "WS-100193",
@@ -19337,7 +20478,7 @@ var openProblems = {
         "url": "https://arxiv.org/html/2501.12805v1"
       }
     ],
-    "status": "partially_solved",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -19448,11 +20589,33 @@ var openProblems = {
     ],
     "openai_claim": "partial",
     "source_status": "partially_solved",
-    "status_source": "source_catalogue",
-    "llm_status": "partial",
-    "llm_status_source": "openai_claim",
-    "completion": 0.0,
-    "completion_source": "llm",
+    "status_source": "external_report",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on local smoothing",
+        "outcome": "proved",
+        "summary": "The formal statement covers every finite p \u2265 2 in the Euclidean wave estimate. It gives the conjectured saving up to arbitrary positive loss, with zero loss at p = 2. The release also derives estimates for spherical restriction and Kakeya maximal functions.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf"
+          },
+          {
+            "label": "Lean \u00b7 Comparator.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Analysis/Fourier/LocalSmoothing/Comparator.lean"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-100213",
       "record_code": "WS-100213",
@@ -20178,6 +21341,39 @@ var openProblems = {
     ],
     "llm_status": "unresolved",
     "llm_status_source": "attempts",
+    "proof_updates": [
+      {
+        "title": "Levent Alp\u00f6ge and collaborators on effective Roth",
+        "outcome": "announced",
+        "summary": "Alp\u00f6ge\u2019s December announcement describes Claude-assisted work. The publicly linked package specifies the target in Lean. It contains statements only, so this announcement supplies provenance and does not establish a resolution on its own.",
+        "date": "2026-12-07",
+        "links": [
+          {
+            "label": "Alp\u00f6ge\u2019s announcement",
+            "url": "https://x.com/__alpoge__/status/2130080183470411888"
+          },
+          {
+            "label": "Statement bundle",
+            "url": "https://alpo.ge/statements_only.tar.gz"
+          },
+          {
+            "label": "Release history",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026"
+          },
+          {
+            "label": "jconorgrogan/statements_only",
+            "url": "https://github.com/jconorgrogan/statements_only"
+          },
+          {
+            "label": "Statement \u00b7 EffectiveRoth.lean",
+            "url": "https://github.com/jconorgrogan/statements_only/blob/78e5d15b86d2307097d43735db2698c6f052e600/orig_statements_only/EffectiveRoth.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
     "we_solve": {
       "code": "WS-100220",
       "record_code": "WS-100220",
@@ -22498,7 +23694,7 @@ var openProblems = {
         "url": "https://www2.math.kyushu-u.ac.jp/~mkaneko/papers/40conjecture_dimension.pdf"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -22521,8 +23717,49 @@ var openProblems = {
         }
       }
     ],
-    "llm_status": "unresolved",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on odd zeta values and Zagier\u2019s dimension formula",
+        "outcome": "proved",
+        "summary": "The paper reports joint algebraic independence of \u03c0, \u03b6(3), \u03b6(5) and all subsequent odd zeta values. For multiple zeta values it gives a basis indexed by words in 2 and 3. Counting the words of weight w yields the coefficient of t\u02b7 in 1/(1\u2212t\u00b2\u2212t\u00b3), the requested dimension.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md"
+          },
+          {
+            "label": "Lean \u00b7 HoffmanBasis.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/MixedTate/HoffmanBasis.lean"
+          },
+          {
+            "label": "Lean \u00b7 ZagierMZV.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/MixedTate/ZagierMZV.lean"
+          },
+          {
+            "label": "Lean \u00b7 RiemannZetaValues.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/MixedTate/RiemannZetaValues.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100251",
       "record_code": "WS-100251",
@@ -33669,7 +34906,7 @@ var openProblems = {
         "url": "https://mathworld.wolfram.com/FourExponentialsConjecture.html"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -33692,8 +34929,41 @@ var openProblems = {
         }
       }
     ],
-    "llm_status": "unresolved",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on the four exponentials conjecture",
+        "outcome": "proved",
+        "summary": "Given two pairs of complex numbers, each pair linearly independent over the rationals, at least one of the four exponentials of pairwise products is transcendental. The formalization gives both the classical result and a logarithmic strengthening.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md"
+          },
+          {
+            "label": "Lean \u00b7 FourExponentials.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/Exponential/FourExponentials.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100385",
       "record_code": "WS-100385",
@@ -44623,7 +45893,7 @@ var openProblems = {
         "url": "https://mathworld.wolfram.com/SmalesProblems.html"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -44646,8 +45916,41 @@ var openProblems = {
         }
       }
     ],
-    "llm_status": "unresolved",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on strongly polynomial linear programming",
+        "outcome": "proved",
+        "summary": "The rational algorithm solves feasibility and optimization with an instruction count polynomial in the number of rows and columns. Intermediate rational bit lengths are polynomial in input size. The manuscript also treats real inputs, whereas the linked Lean theorems specify rational programs.",
+        "date": "2026-11-24",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/380.md"
+          },
+          {
+            "label": "Lean \u00b7 Optimization.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Optimization/LinearProgramming/Optimization.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100521",
       "record_code": "WS-100521",
@@ -74718,6 +76021,36 @@ var openProblems = {
     "llm_status_source": "openai_claim",
     "completion": 5.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "OpenAI on rational Hodge classes for CM abelian varieties",
+        "outcome": "partial",
+        "summary": "The formalization addresses rational Hodge classes on complex abelian varieties with complex multiplication. The October release includes a Comparator correction. General smooth projective varieties remain outside this result.",
+        "date": "2026-10-29",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/032.md"
+          },
+          {
+            "label": "Lean \u00b7 Solution.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/HodgeConjectureCMAbelianVarieties/Solution.lean"
+          },
+          {
+            "label": "Comparator correction",
+            "url": "https://github.com/openai/math/pull/4"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-100004",
       "record_code": "WS-100011",
@@ -83103,7 +84436,7 @@ var openProblems = {
         "url": "http://www.openproblemgarden.org/op/the_riemann_hypothesis"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -83198,9 +84531,77 @@ var openProblems = {
     ],
     "openai_claim": "partial",
     "source_status": "open",
-    "status_source": "source_catalogue",
-    "llm_status": "partial",
-    "llm_status_source": "openai_claim",
+    "status_source": "external_report",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on Dedekind zeta functions and the classical cases",
+        "outcome": "proved",
+        "summary": "OpenAI reports that every zero in the critical strip of the Dedekind zeta function of any number field has real part \u00bd. Its formal release also states classical RH and the result for primitive Dirichlet characters. Passing to an imprimitive character introduces finite Euler factors whose zeros are outside the open strip.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/384.md"
+          },
+          {
+            "label": "Lean \u00b7 Main.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/Main.lean"
+          },
+          {
+            "label": "Lean \u00b7 FormalConjectures.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean"
+          }
+        ]
+      },
+      {
+        "title": "Levent Alp\u00f6ge and Claude on RH and Dirichlet GRH",
+        "outcome": "proved",
+        "summary": "Alp\u00f6ge and Claude give a proof of the critical-line assertion for the Riemann zeta function and for Dirichlet L-functions. The Lean community edition identifies the statements with Mathlib and Formal Conjectures and reports a dual-kernel check. Its repository preserves the original release alongside the later, shorter proof.",
+        "date": "2026-11-20",
+        "links": [
+          {
+            "label": "Alp\u00f6ge\u2019s note",
+            "url": "https://alpo.ge/remark.pdf"
+          },
+          {
+            "label": "leanprover-community/riemann-hypothesis",
+            "url": "https://github.com/leanprover-community/riemann-hypothesis"
+          },
+          {
+            "label": "Lean statements",
+            "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/6286ac8609d92973a2d35a9afb83bdc22e6fbe86/src/Statements.lean"
+          },
+          {
+            "label": "Proof \u00b7 Main.lean",
+            "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/6286ac8609d92973a2d35a9afb83bdc22e6fbe86/src/Main.lean"
+          },
+          {
+            "label": "Comparator solution",
+            "url": "https://github.com/leanprover-community/riemann-hypothesis/blob/6286ac8609d92973a2d35a9afb83bdc22e6fbe86/comparator/FormalConjecturesSolution.lean"
+          },
+          {
+            "label": "lsernau/grh-lean",
+            "url": "https://github.com/lsernau/grh-lean"
+          },
+          {
+            "label": "Collaborators\u2019 edition \u00b7 Main.lean",
+            "url": "https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Main.lean"
+          }
+        ]
+      }
+    ],
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100002",
       "record_code": "WS-100008",
@@ -84514,13 +85915,82 @@ var openProblems = {
         "url": "http://www.openproblemgarden.org/op/smooth_4_dimensional_poincare_conjecture"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
     "attacks": [],
-    "llm_status": "none",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "Levent Alp\u00f6ge and Claude construct an exotic four-sphere",
+        "outcome": "disproved",
+        "summary": "Alp\u00f6ge\u2019s Claude-generated construction uses a nonabelian monopole argument to distinguish a smooth homotopy four-sphere from the standard sphere. The topologists who posted the files describe ongoing mathematical review. A separate report records a Lean build, an axiom audit and a nanoda replay.",
+        "date": "2026-12-07",
+        "links": [
+          {
+            "label": "manolesc/ExoticFourSphere",
+            "url": "https://github.com/manolesc/ExoticFourSphere"
+          },
+          {
+            "label": "Outline",
+            "url": "https://github.com/manolesc/ExoticFourSphere/blob/5845c7a2c1838138f1b73a862cb7225736977f77/outline.pdf"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/manolesc/ExoticFourSphere/blob/5845c7a2c1838138f1b73a862cb7225736977f77/exotic4sphere.pdf"
+          },
+          {
+            "label": "Lean proof",
+            "url": "https://github.com/manolesc/ExoticFourSphere/blob/5845c7a2c1838138f1b73a862cb7225736977f77/ExoticFourSphere.lean"
+          },
+          {
+            "label": "Replay report",
+            "url": "https://github.com/outside-context/lean-verification-receipts-2026-12/tree/main/exotic-four-sphere-an13"
+          }
+        ]
+      },
+      {
+        "title": "OpenAI on smooth four-dimensional Poincar\u00e9",
+        "outcome": "disproved",
+        "summary": "OpenAI constructs a manifold homeomorphic to the four-sphere by torus fillings and uses a monopole count to obstruct a diffeomorphism. The Lean argument takes a different route from the accompanying papers. It proves the negative smooth conclusion directly without computing the Yamabe invariant.",
+        "date": "2026-12-04",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Exotic four spheres detected by Khovanov homology",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+          },
+          {
+            "label": "The exact Yamabe invariant of an exotic four sphere",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/381.md"
+          },
+          {
+            "label": "Lean \u00b7 SmoothPoincare.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Geometry/SmoothPoincare.lean"
+          },
+          {
+            "label": "Lean \u00b7 SmoothPoincareClearing.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Geometry/SmoothPoincareClearing.lean"
+          }
+        ]
+      }
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
+    "tags": [
+      "openai"
+    ],
     "we_solve": {
       "code": "WS-101201",
       "record_code": "WS-101201",
@@ -93866,13 +95336,50 @@ var openProblems = {
         "url": "https://arxiv.org/abs/2603.08365"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
     "attacks": [],
-    "llm_status": "none",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on Tarski\u2019s real exponential field",
+        "outcome": "proved",
+        "summary": "The release derives decidability of the first-order theory of the real exponential field from complex Schanuel. The linked Lean theorem concerns the transcendence input. The decision procedure itself is a paper-level consequence outside the listed Comparator targets.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md"
+          },
+          {
+            "label": "Lean \u00b7 Schanuel.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/Schanuel.lean"
+          },
+          {
+            "label": "Family overview",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/CONTENTS.md#family-382"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100129",
       "record_code": "WS-101410",
@@ -100060,6 +101567,32 @@ var openProblems = {
     "status_source": "source_catalogue",
     "llm_status": "partial",
     "llm_status_source": "openai_claim",
+    "proof_updates": [
+      {
+        "title": "OpenAI on multiplication on tapes",
+        "outcome": "conditional",
+        "summary": "A single deterministic multitape machine multiplies n-bit integers in n(log n)^(\u00bd+o(1)) steps. The matching logarithmic exponent in the lower bound assumes Weak ETH. The unconditional upper bound still exceeds linear time.",
+        "date": "2026-11-24",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/379.md"
+          },
+          {
+            "label": "Lean \u00b7 Main.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Computability/NearSquareRoot/Main.lean"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-101542",
       "record_code": "WS-101542",
@@ -100305,13 +101838,50 @@ var openProblems = {
         "url": "https://arxiv.org/abs/math/0312440"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
     "attacks": [],
-    "llm_status": "none",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on independent logarithms",
+        "outcome": "proved",
+        "summary": "The complex result upgrades rational linear independence among logarithms of algebraic numbers to algebraic independence over the algebraic numbers. This is a direct consequence of the transcendence degree bound since the exponentials are algebraic.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md"
+          },
+          {
+            "label": "Lean \u00b7 NumericalPeriods.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/MixedTate/NumericalPeriods.lean"
+          },
+          {
+            "label": "Lean \u00b7 Schanuel.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/Schanuel.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-101548",
       "record_code": "WS-101548",
@@ -100623,13 +102193,54 @@ var openProblems = {
         "url": "https://webusers.imj-prg.fr/~michel.waldschmidt/articles/pdf/odp.pdf"
       }
     ],
-    "status": "partially_solved",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
     "attacks": [],
-    "llm_status": "none",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on odd zeta values and Zagier\u2019s dimension formula",
+        "outcome": "proved",
+        "summary": "The paper reports joint algebraic independence of \u03c0, \u03b6(3), \u03b6(5) and all subsequent odd zeta values. For multiple zeta values it gives a basis indexed by words in 2 and 3. Counting the words of weight w yields the coefficient of t\u02b7 in 1/(1\u2212t\u00b2\u2212t\u00b3), the requested dimension.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md"
+          },
+          {
+            "label": "Lean \u00b7 HoffmanBasis.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/MixedTate/HoffmanBasis.lean"
+          },
+          {
+            "label": "Lean \u00b7 ZagierMZV.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/MixedTate/ZagierMZV.lean"
+          },
+          {
+            "label": "Lean \u00b7 RiemannZetaValues.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/MixedTate/RiemannZetaValues.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "partially_solved",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-101555",
       "record_code": "WS-101555",
@@ -132380,7 +133991,7 @@ var openProblems = {
         "url": "https://www.math.ucla.edu/~tao/preprints/Expository/kakeya.pdf"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -132459,9 +134070,33 @@ var openProblems = {
     ],
     "openai_claim": "partial",
     "source_status": "open",
-    "status_source": "source_catalogue",
-    "llm_status": "partial",
-    "llm_status_source": "openai_claim",
+    "status_source": "external_report",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on Kakeya dimension",
+        "outcome": "proved",
+        "summary": "The Lean statement assigns full Hausdorff dimension n to any subset of Euclidean n-space containing a unit segment in every direction, for each n \u2265 2. It imposes no measurability assumption. Full Hausdorff dimension also forces full box dimension for bounded sets.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf"
+          },
+          {
+            "label": "Lean \u00b7 Comparator.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Analysis/Fourier/LocalSmoothing/Comparator.lean"
+          }
+        ]
+      }
+    ],
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-102213",
       "record_code": "WS-102213",
@@ -132940,6 +134575,28 @@ var openProblems = {
     "status_source": "source_catalogue",
     "llm_status": "partial",
     "llm_status_source": "openai_claim",
+    "proof_updates": [
+      {
+        "title": "Xulei Sun, Siyan Li and Xilin Xia on Perko\u2019s conjecture",
+        "outcome": "partial",
+        "summary": "The authors report a sharp maximum of two limit cycles for planar quadratic systems whose positive semi-orbits are all bounded. Their release credits assistance from Claude and GPT. The authors thus report a solution of the bounded quadratic case. The unrestricted degree and topology questions of Hilbert\u2019s sixteenth problem remain open.",
+        "date": "2026-12-09",
+        "links": [
+          {
+            "label": "feixukeji/bqs-two-limit-cycles",
+            "url": "https://github.com/feixukeji/bqs-two-limit-cycles"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/feixukeji/bqs-two-limit-cycles/blob/dc202e620a9c43300f90af8085615c0cddec6a59/paper/main.pdf"
+          },
+          {
+            "label": "Lean proof",
+            "url": "https://github.com/feixukeji/bqs-two-limit-cycles/blob/dc202e620a9c43300f90af8085615c0cddec6a59/lean/Perko/Main.lean"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-102215",
       "record_code": "WS-102215",
@@ -134742,7 +136399,7 @@ var openProblems = {
         "url": "https://www.math.ucla.edu/~tao/preprints/Expository/kakeya.pdf"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -134821,9 +136478,33 @@ var openProblems = {
     ],
     "openai_claim": "partial",
     "source_status": "open",
-    "status_source": "source_catalogue",
-    "llm_status": "partial",
-    "llm_status_source": "openai_claim",
+    "status_source": "external_report",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on Kakeya dimension",
+        "outcome": "proved",
+        "summary": "The Lean statement assigns full Hausdorff dimension n to any subset of Euclidean n-space containing a unit segment in every direction, for each n \u2265 2. It imposes no measurability assumption. Full Hausdorff dimension also forces full box dimension for bounded sets.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf"
+          },
+          {
+            "label": "Lean \u00b7 Comparator.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Analysis/Fourier/LocalSmoothing/Comparator.lean"
+          }
+        ]
+      }
+    ],
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-102213",
       "record_code": "WS-102229",
@@ -141816,6 +143497,60 @@ var openProblems = {
     "status_source": "source_catalogue",
     "llm_status": "partial",
     "llm_status_source": "openai_claim",
+    "proof_updates": [
+      {
+        "title": "OpenAI on the mixed Shimura case of Zilber\u2013Pink",
+        "outcome": "partial",
+        "summary": "The formal result bounds degrees of all optimal subvarieties in a fixed complex mixed Shimura variety. The additional algorithm requires algebraic input on a connected canonical model. The broader entry also asks about semiabelian varieties, so this update records the stated scope only.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/383.md"
+          },
+          {
+            "label": "Lean \u00b7 EffectiveTheorems.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/AlgebraicGeometry/ZilberPink/EffectiveTheorems.lean"
+          }
+        ]
+      },
+      {
+        "title": "Levent Alp\u00f6ge and collaborators on Zilber\u2013Pink",
+        "outcome": "announced",
+        "summary": "Alp\u00f6ge\u2019s December announcement describes Claude-assisted work. The publicly linked package specifies the target in Lean. It contains statements only, so this announcement supplies provenance and does not establish a resolution on its own.",
+        "date": "2026-12-07",
+        "links": [
+          {
+            "label": "Alp\u00f6ge\u2019s announcement",
+            "url": "https://x.com/__alpoge__/status/2130080183470411888"
+          },
+          {
+            "label": "Statement bundle",
+            "url": "https://alpo.ge/statements_only.tar.gz"
+          },
+          {
+            "label": "Release history",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026"
+          },
+          {
+            "label": "jconorgrogan/statements_only",
+            "url": "https://github.com/jconorgrogan/statements_only"
+          },
+          {
+            "label": "Statement \u00b7 ZilberPinkConjecture.lean",
+            "url": "https://github.com/jconorgrogan/statements_only/blob/78e5d15b86d2307097d43735db2698c6f052e600/orig_statements_only/ZilberPinkConjecture.lean"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-102284",
       "record_code": "WS-102284",
@@ -169738,6 +171473,60 @@ var openProblems = {
     "status_source": "source_catalogue",
     "llm_status": "partial",
     "llm_status_source": "openai_claim",
+    "proof_updates": [
+      {
+        "title": "OpenAI on the mixed Shimura case of Zilber\u2013Pink",
+        "outcome": "partial",
+        "summary": "The formal result bounds degrees of all optimal subvarieties in a fixed complex mixed Shimura variety. The additional algorithm requires algebraic input on a connected canonical model. The broader entry also asks about semiabelian varieties, so this update records the stated scope only.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/383.md"
+          },
+          {
+            "label": "Lean \u00b7 EffectiveTheorems.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/AlgebraicGeometry/ZilberPink/EffectiveTheorems.lean"
+          }
+        ]
+      },
+      {
+        "title": "Levent Alp\u00f6ge and collaborators on Zilber\u2013Pink",
+        "outcome": "announced",
+        "summary": "Alp\u00f6ge\u2019s December announcement describes Claude-assisted work. The publicly linked package specifies the target in Lean. It contains statements only, so this announcement supplies provenance and does not establish a resolution on its own.",
+        "date": "2026-12-07",
+        "links": [
+          {
+            "label": "Alp\u00f6ge\u2019s announcement",
+            "url": "https://x.com/__alpoge__/status/2130080183470411888"
+          },
+          {
+            "label": "Statement bundle",
+            "url": "https://alpo.ge/statements_only.tar.gz"
+          },
+          {
+            "label": "Release history",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026"
+          },
+          {
+            "label": "jconorgrogan/statements_only",
+            "url": "https://github.com/jconorgrogan/statements_only"
+          },
+          {
+            "label": "Statement \u00b7 ZilberPinkConjecture.lean",
+            "url": "https://github.com/jconorgrogan/statements_only/blob/78e5d15b86d2307097d43735db2698c6f052e600/orig_statements_only/ZilberPinkConjecture.lean"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-102507",
       "record_code": "WS-102507",
@@ -170873,6 +172662,28 @@ var openProblems = {
     "status_source": "source_catalogue",
     "llm_status": "partial",
     "llm_status_source": "openai_claim",
+    "proof_updates": [
+      {
+        "title": "OpenAI on restriction and Kakeya",
+        "outcome": "partial",
+        "summary": "The reported result gives spherical restriction in the strict mixed range, Kakeya maximal estimates with any positive loss and full dimension of Kakeya sets. Endpoint estimates or more general surfaces require additional arguments.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf"
+          },
+          {
+            "label": "Lean \u00b7 Comparator.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Analysis/Fourier/LocalSmoothing/Comparator.lean"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-102516",
       "record_code": "WS-102516",
@@ -170990,6 +172801,28 @@ var openProblems = {
     "status_source": "source_catalogue",
     "llm_status": "partial",
     "llm_status_source": "openai_claim",
+    "proof_updates": [
+      {
+        "title": "OpenAI on sets of all directions",
+        "outcome": "partial",
+        "summary": "The paper covers the full sphere of directions, giving ambient Hausdorff dimension for Kakeya sets. This entry also allows a smaller, possibly fractal set of directions. The all-directions theorem alone does not prove that general bound.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf"
+          },
+          {
+            "label": "Lean \u00b7 Comparator.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Analysis/Fourier/LocalSmoothing/Comparator.lean"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-102517",
       "record_code": "WS-102517",
@@ -173572,7 +175405,7 @@ var openProblems = {
         "url": "https://doi.org/10.4171/owr/2026/4"
       }
     ],
-    "status": "partially_solved",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -173637,9 +175470,33 @@ var openProblems = {
     ],
     "openai_claim": "partial",
     "source_status": "partially_solved",
-    "status_source": "source_catalogue",
-    "llm_status": "partial",
-    "llm_status_source": "openai_claim",
+    "status_source": "external_report",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on Kakeya dimension",
+        "outcome": "proved",
+        "summary": "The Lean statement assigns full Hausdorff dimension n to any subset of Euclidean n-space containing a unit segment in every direction, for each n \u2265 2. It imposes no measurability assumption. Full Hausdorff dimension also forces full box dimension for bounded sets.",
+        "date": "2026-10-26",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf"
+          },
+          {
+            "label": "Lean \u00b7 Comparator.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Analysis/Fourier/LocalSmoothing/Comparator.lean"
+          }
+        ]
+      }
+    ],
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-102538",
       "record_code": "WS-102538",
@@ -236332,8 +238189,46 @@ var openProblems = {
     "status_qualification": null,
     "status_reviewed_at": null,
     "attacks": [],
-    "llm_status": "none",
-    "llm_status_source": "attempts",
+    "llm_status": "partial",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "Levent Alp\u00f6ge and Tristan Buckmaster on Navier\u2013Stokes",
+        "outcome": "conditional",
+        "summary": "The authors claim finite-time blow-up for the unforced three-dimensional equations. Their Lean endpoints assume profiles or certificates. The release lists a certificate hash but omits the data and flags a pending rebuild. The unconditional breakdown claim remains under review. The linked Euler paper concerns a different, inviscid equation.",
+        "date": "2026-11-20",
+        "links": [
+          {
+            "label": "tristanbuckmaster/navier-stokes",
+            "url": "https://github.com/tristanbuckmaster/navier-stokes"
+          },
+          {
+            "label": "Navier\u2013Stokes paper",
+            "url": "https://github.com/tristanbuckmaster/navier-stokes/blob/ad53419de079eb8f95f60313473374624a348546/paper/finite-time-blow-up-navier-stokes.pdf"
+          },
+          {
+            "label": "Lean scope",
+            "url": "https://github.com/tristanbuckmaster/navier-stokes/blob/ad53419de079eb8f95f60313473374624a348546/lean/README.md"
+          },
+          {
+            "label": "Conditional Lean proof",
+            "url": "https://github.com/tristanbuckmaster/navier-stokes/blob/ad53419de079eb8f95f60313473374624a348546/lean/Solution.lean"
+          },
+          {
+            "label": "mcoiculescu/EulerBlowupPublic",
+            "url": "https://github.com/mcoiculescu/EulerBlowupPublic"
+          },
+          {
+            "label": "Euler paper with Matei P. Coiculescu",
+            "url": "https://github.com/mcoiculescu/EulerBlowupPublic/blob/fd3a1588967810b9abe42a1dcf46ee662d6434e2/manuscript/paper.pdf"
+          },
+          {
+            "label": "Euler verification",
+            "url": "https://github.com/mcoiculescu/EulerBlowupPublic/blob/fd3a1588967810b9abe42a1dcf46ee662d6434e2/formalization/lean/VerifyPaper.lean"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-100005",
       "record_code": "WS-100005",
@@ -236625,7 +238520,7 @@ var openProblems = {
         "url": "https://arxiv.org/pdf/1604.04039"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -236649,10 +238544,41 @@ var openProblems = {
         }
       }
     ],
-    "llm_status": "unresolved",
-    "llm_status_source": "attempts",
-    "completion": 0.0,
-    "completion_source": "llm",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on the polynomial Hirsch conjecture",
+        "outcome": "disproved",
+        "summary": "The manuscript gives bounded simple rational polytopes whose graph diameters exceed every proposed polynomial in the size parameters. These examples disprove a universal polynomial diameter bound even within this restricted class.",
+        "date": "2026-11-24",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/380.md"
+          },
+          {
+            "label": "Lean \u00b7 Main.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Geometry/Hirsch/Main.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
     "we_solve": {
       "code": "WS-103069",
       "record_code": "WS-103069",
@@ -238593,8 +240519,41 @@ var openProblems = {
     "status_qualification": null,
     "status_reviewed_at": null,
     "attacks": [],
-    "llm_status": "none",
-    "llm_status_source": "attempts",
+    "llm_status": "partial",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on rational Hodge classes for CM abelian varieties",
+        "outcome": "partial",
+        "summary": "The formalization addresses rational Hodge classes on complex abelian varieties with complex multiplication. The October release includes a Comparator correction. General smooth projective varieties remain outside this result.",
+        "date": "2026-10-29",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/032.md"
+          },
+          {
+            "label": "Lean \u00b7 Solution.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/HodgeConjectureCMAbelianVarieties/Solution.lean"
+          },
+          {
+            "label": "Comparator correction",
+            "url": "https://github.com/openai/math/pull/4"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
     "we_solve": {
       "code": "WS-100004",
       "record_code": "WS-100010",
@@ -239012,13 +240971,82 @@ var openProblems = {
         "url": "https://arxiv.org/abs/2505.13991"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
     "attacks": [],
-    "llm_status": "none",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on abc and effective constants",
+        "outcome": "proved",
+        "summary": "For coprime positive integers a + b = c, the claimed bound is c \u2264 K(\u03b5) rad(abc)\u00b9\u207a\u1d4b for every \u03b5 > 0. The formalization gives an explicit cutoff for attaining the best multiplier and an algorithm for rational \u03b5. The paper also treats each fixed number field.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/383.md"
+          },
+          {
+            "label": "Lean \u00b7 Main.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ABC/Main.lean"
+          },
+          {
+            "label": "Lean \u00b7 Main.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ABC/Effective/Main.lean"
+          }
+        ]
+      },
+      {
+        "title": "Levent Alp\u00f6ge and collaborators on number-field abc",
+        "outcome": "announced",
+        "summary": "Alp\u00f6ge\u2019s December announcement describes Claude-assisted work. The publicly linked package specifies the target in Lean. It contains statements only, so this announcement supplies provenance and does not establish a resolution on its own.",
+        "date": "2026-12-07",
+        "links": [
+          {
+            "label": "Alp\u00f6ge\u2019s announcement",
+            "url": "https://x.com/__alpoge__/status/2130080183470411888"
+          },
+          {
+            "label": "Statement bundle",
+            "url": "https://alpo.ge/statements_only.tar.gz"
+          },
+          {
+            "label": "Release history",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026"
+          },
+          {
+            "label": "jconorgrogan/statements_only",
+            "url": "https://github.com/jconorgrogan/statements_only"
+          },
+          {
+            "label": "Statement \u00b7 AbcInequalityFields.lean",
+            "url": "https://github.com/jconorgrogan/statements_only/blob/78e5d15b86d2307097d43735db2698c6f052e600/orig_statements_only/AbcInequalityFields.lean"
+          },
+          {
+            "label": "Statement \u00b7 AbcInequalityRationals.lean",
+            "url": "https://github.com/jconorgrogan/statements_only/blob/78e5d15b86d2307097d43735db2698c6f052e600/orig_statements_only/AbcInequalityRationals.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100043",
       "record_code": "WS-103121",
@@ -239558,13 +241586,46 @@ var openProblems = {
         "url": "https://arxiv.org/pdf/1908.08483"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
     "attacks": [],
-    "llm_status": "none",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on the Erd\u0151s\u2013Rado sunflower conjecture",
+        "outcome": "proved",
+        "summary": "Fix the number of petals r. OpenAI reports a constant C depending only on r such that more than C\u1d4f distinct k-element sets force r sets with the same pairwise intersection. This is the uniform-family question. Erd\u0151s #857 asks for a different bound in the full power set.",
+        "date": "2026-11-24",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/379.md"
+          },
+          {
+            "label": "Lean \u00b7 FixedBase.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Combinatorics/Sunflower/FixedBase.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-103134",
       "record_code": "WS-103134",
@@ -240318,13 +242379,46 @@ var openProblems = {
         "url": "https://arxiv.org/pdf/1908.08483"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
     "attacks": [],
-    "llm_status": "none",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on the Erd\u0151s\u2013Rado sunflower conjecture",
+        "outcome": "proved",
+        "summary": "Fix the number of petals r. OpenAI reports a constant C depending only on r such that more than C\u1d4f distinct k-element sets force r sets with the same pairwise intersection. This is the uniform-family question. Erd\u0151s #857 asks for a different bound in the full power set.",
+        "date": "2026-11-24",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/379.md"
+          },
+          {
+            "label": "Lean \u00b7 FixedBase.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Combinatorics/Sunflower/FixedBase.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-103151",
       "record_code": "WS-103151",
@@ -240743,8 +242837,42 @@ var openProblems = {
     "status_qualification": null,
     "status_reviewed_at": null,
     "attacks": [],
-    "llm_status": "none",
-    "llm_status_source": "attempts",
+    "llm_status": "partial",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI\u2019s construction of pure Yang\u2013Mills theory",
+        "outcome": "partial",
+        "summary": "The Yang\u2013Mills group\u2019s November assessment covers a four-dimensional Wilson lattice scaling limit with the Wightman axioms for simple compact gauge groups. The existence construction leaves a positive mass gap and uniqueness of the infinite-volume limit open.",
+        "date": "2026-11-10",
+        "links": [
+          {
+            "label": "yang-mills-group/YM",
+            "url": "https://github.com/yang-mills-group/YM"
+          },
+          {
+            "label": "Group assessment",
+            "url": "https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/docs/assessment-1.pdf"
+          },
+          {
+            "label": "yang-mills-group/OpenAI-YM-20261028",
+            "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028"
+          },
+          {
+            "label": "Lean solution",
+            "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/Solution.lean"
+          },
+          {
+            "label": "Verification entry",
+            "url": "https://github.com/yang-mills-group/OpenAI-YM-20261028/blob/3456e5e75cf8d4cd558955a5c7638fba2d68f464/Verify.lean"
+          },
+          {
+            "label": "November submissions",
+            "url": "https://github.com/yang-mills-group/submissions"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-100003",
       "record_code": "WS-100009",
@@ -242900,13 +245028,46 @@ var openProblems = {
         "url": "https://arxiv.org/abs/1908.08483"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
     "attacks": [],
-    "llm_status": "none",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on the Erd\u0151s\u2013Rado sunflower conjecture",
+        "outcome": "proved",
+        "summary": "Fix the number of petals r. OpenAI reports a constant C depending only on r such that more than C\u1d4f distinct k-element sets force r sets with the same pairwise intersection. This is the uniform-family question. Erd\u0151s #857 asks for a different bound in the full power set.",
+        "date": "2026-11-24",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/379.md"
+          },
+          {
+            "label": "Lean \u00b7 FixedBase.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Combinatorics/Sunflower/FixedBase.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-103151",
       "record_code": "WS-103211",
@@ -243366,13 +245527,46 @@ var openProblems = {
         "url": "https://arxiv.org/abs/2301.05700"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
     "attacks": [],
-    "llm_status": "none",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on Leopoldt and Gross\u2013Kuz\u2019min",
+        "outcome": "proved",
+        "summary": "For every number field and prime p, the claimed p-adic logarithm theorem gives the expected regulator rank of the global units. The same paper treats the companion Gross\u2013Kuz\u2019min question through the span of local norm logarithms of p-units.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md"
+          },
+          {
+            "label": "Lean \u00b7 AlgebraicIndependence.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/PadicLogarithms/AlgebraicIndependence.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100077",
       "record_code": "WS-103222",
@@ -243496,13 +245690,46 @@ var openProblems = {
         "url": "https://arxiv.org/abs/math/0312440"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
     "attacks": [],
-    "llm_status": "none",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on the four exponentials conjecture",
+        "outcome": "proved",
+        "summary": "Given two pairs of complex numbers, each pair linearly independent over the rationals, at least one of the four exponentials of pairwise products is transcendental. The formalization gives both the classical result and a logarithmic strengthening.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md"
+          },
+          {
+            "label": "Lean \u00b7 FourExponentials.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/Exponential/FourExponentials.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-100385",
       "record_code": "WS-103225",
@@ -243543,8 +245770,46 @@ var openProblems = {
     "status_qualification": null,
     "status_reviewed_at": null,
     "attacks": [],
-    "llm_status": "none",
-    "llm_status_source": "attempts",
+    "llm_status": "partial",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "Levent Alp\u00f6ge and Tristan Buckmaster on Navier\u2013Stokes",
+        "outcome": "conditional",
+        "summary": "The authors claim finite-time blow-up for the unforced three-dimensional equations. Their Lean endpoints assume profiles or certificates. The release lists a certificate hash but omits the data and flags a pending rebuild. The unconditional breakdown claim remains under review. The linked Euler paper concerns a different, inviscid equation.",
+        "date": "2026-11-20",
+        "links": [
+          {
+            "label": "tristanbuckmaster/navier-stokes",
+            "url": "https://github.com/tristanbuckmaster/navier-stokes"
+          },
+          {
+            "label": "Navier\u2013Stokes paper",
+            "url": "https://github.com/tristanbuckmaster/navier-stokes/blob/ad53419de079eb8f95f60313473374624a348546/paper/finite-time-blow-up-navier-stokes.pdf"
+          },
+          {
+            "label": "Lean scope",
+            "url": "https://github.com/tristanbuckmaster/navier-stokes/blob/ad53419de079eb8f95f60313473374624a348546/lean/README.md"
+          },
+          {
+            "label": "Conditional Lean proof",
+            "url": "https://github.com/tristanbuckmaster/navier-stokes/blob/ad53419de079eb8f95f60313473374624a348546/lean/Solution.lean"
+          },
+          {
+            "label": "mcoiculescu/EulerBlowupPublic",
+            "url": "https://github.com/mcoiculescu/EulerBlowupPublic"
+          },
+          {
+            "label": "Euler paper with Matei P. Coiculescu",
+            "url": "https://github.com/mcoiculescu/EulerBlowupPublic/blob/fd3a1588967810b9abe42a1dcf46ee662d6434e2/manuscript/paper.pdf"
+          },
+          {
+            "label": "Euler verification",
+            "url": "https://github.com/mcoiculescu/EulerBlowupPublic/blob/fd3a1588967810b9abe42a1dcf46ee662d6434e2/formalization/lean/VerifyPaper.lean"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-100005",
       "record_code": "WS-100013",
@@ -286003,13 +288268,46 @@ var openProblems = {
         "url": "https://arxiv.org/abs/math/0312440"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
     "attacks": [],
-    "llm_status": "none",
-    "llm_status_source": "attempts",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on strong four exponentials",
+        "outcome": "proved",
+        "summary": "The logarithmic form rules out a two-by-two array of products in the algebraic span of 1 and logarithms of algebraic numbers when each parameter pair is independent over the algebraic numbers.",
+        "date": "2026-12-12",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md"
+          },
+          {
+            "label": "Lean \u00b7 FourExponentials.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/Exponential/FourExponentials.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
     "we_solve": {
       "code": "WS-104220",
       "record_code": "WS-104220",
@@ -303390,6 +305688,44 @@ var openProblems = {
     "llm_status_source": "attempts",
     "completion": 0.0,
     "completion_source": "llm",
+    "proof_updates": [
+      {
+        "title": "Claude\u2019s four papers on lattices",
+        "outcome": "related",
+        "summary": "Anthropic\u2019s release includes quasi-polynomial quantum algorithms for integral and module lattices, reductions for approximate shortest vectors, a converse for the dual attack, and a public-key encryption construction. The algorithms do not provide a polynomial-time approximation for every instance in this question.",
+        "date": "2026-11-30",
+        "links": [
+          {
+            "label": "anthropics/formal-math/lattices",
+            "url": "https://github.com/anthropics/formal-math/tree/6bb031d7ecd6f25331359cd20e5d4333f389da9b/lattices"
+          },
+          {
+            "label": "Paper 1",
+            "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+          },
+          {
+            "label": "Paper 2",
+            "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/lattices/papers/02-search-svp-to-sis-and-lwe.pdf"
+          },
+          {
+            "label": "Paper 3",
+            "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/lattices/papers/03-converse-of-the-dual-attack.pdf"
+          },
+          {
+            "label": "Paper 4",
+            "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/lattices/papers/04-pke-from-gapsvp-classical.pdf"
+          },
+          {
+            "label": "Lean \u00b7 Paper 1",
+            "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/lattices/Solution/Paper1.lean"
+          },
+          {
+            "label": "Lean \u00b7 Papers 2\u20134",
+            "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/lattices/Solution/Papers2to4.lean"
+          }
+        ]
+      }
+    ],
     "we_solve": {
       "code": "WS-104573",
       "record_code": "WS-104573",
@@ -303882,7 +306218,7 @@ var openProblems = {
         "url": "https://doi.org/10.4171/owr/2007/31"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -303906,10 +306242,69 @@ var openProblems = {
         }
       }
     ],
-    "llm_status": "unresolved",
-    "llm_status_source": "attempts",
-    "completion": 0.0,
-    "completion_source": "llm",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on Valiant\u2019s arithmetic hierarchy",
+        "outcome": "proved",
+        "summary": "The square-grid state sums in the paper separate VP and VNP over every field. The explicit hard family uses combinatorial sums of monomials. The lower bound allows field constants and so applies also to circuits without them. The linked Lean endpoint states the field separation.",
+        "date": "2026-11-24",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paths trees and grids separate Valiants hierarchy",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf"
+          },
+          {
+            "label": "Circuit lower bounds for Hamiltonian cycle and the permanent",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/379.md"
+          },
+          {
+            "label": "Lean \u00b7 ClassSeparation.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Computability/VPVNP/ClassSeparation.lean"
+          }
+        ]
+      },
+      {
+        "title": "Claude on Hamiltonian cycle polynomials",
+        "outcome": "proved",
+        "summary": "Claude gives a superpolynomial arithmetic circuit lower bound for the Hamiltonian cycle polynomial over every field. This family belongs to constant-free VNP by summing over Boolean descriptions of cycles. Even circuits with field constants are ruled out. Anthropic supplies a formalization and says the argument has yet to receive human mathematical review.",
+        "date": "2026-11-23",
+        "links": [
+          {
+            "label": "anthropics/formal-math/vp-vnp",
+            "url": "https://github.com/anthropics/formal-math/tree/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/paper.pdf"
+          },
+          {
+            "label": "Statement in Lean",
+            "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/Statement.lean"
+          },
+          {
+            "label": "Proof in Lean",
+            "url": "https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/vp-vnp/Solution.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
     "we_solve": {
       "code": "WS-104581",
       "record_code": "WS-104581",
@@ -355504,7 +357899,7 @@ var openProblems = {
         "url": "https://link.springer.com/article/10.1007/s10107-024-02107-x"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -355528,10 +357923,41 @@ var openProblems = {
         }
       }
     ],
-    "llm_status": "unresolved",
-    "llm_status_source": "attempts",
-    "completion": 0.0,
-    "completion_source": "llm",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on the polynomial Hirsch conjecture",
+        "outcome": "disproved",
+        "summary": "The manuscript gives bounded simple rational polytopes whose graph diameters exceed every proposed polynomial in the size parameters. These examples disprove a universal polynomial diameter bound even within this restricted class.",
+        "date": "2026-11-24",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/380.md"
+          },
+          {
+            "label": "Lean \u00b7 Main.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Geometry/Hirsch/Main.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
     "we_solve": {
       "code": "WS-105359",
       "record_code": "WS-105359",
@@ -360518,7 +362944,7 @@ var openProblems = {
         "url": "https://doi.org/10.4171/OWR/2024/50"
       }
     ],
-    "status": "open",
+    "status": "solved",
     "status_statement": null,
     "status_qualification": null,
     "status_reviewed_at": null,
@@ -360542,10 +362968,41 @@ var openProblems = {
         }
       }
     ],
-    "llm_status": "unresolved",
-    "llm_status_source": "attempts",
-    "completion": 0.0,
-    "completion_source": "llm",
+    "llm_status": "solved",
+    "llm_status_source": "external_report",
+    "completion": 100,
+    "completion_source": "external_report",
+    "proof_updates": [
+      {
+        "title": "OpenAI on strongly polynomial linear programming",
+        "outcome": "proved",
+        "summary": "The rational algorithm solves feasibility and optimization with an instruction count polynomial in the number of rows and columns. Intermediate rational bit lengths are polynomial in input size. The manuscript also treats real inputs, whereas the linked Lean theorems specify rational programs.",
+        "date": "2026-11-24",
+        "links": [
+          {
+            "label": "openai/math",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf"
+          },
+          {
+            "label": "Formal scope",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/380.md"
+          },
+          {
+            "label": "Lean \u00b7 Optimization.lean",
+            "url": "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Optimization/LinearProgramming/Optimization.lean"
+          }
+        ]
+      }
+    ],
+    "tags": [
+      "openai"
+    ],
+    "source_status": "open",
+    "status_source": "external_report",
     "we_solve": {
       "code": "WS-100521",
       "record_code": "WS-105433",
