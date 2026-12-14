@@ -19,6 +19,10 @@ def load_updates(path):
                 or not row['problems'] or any(type(n) is not int or n < 1 for n in row['problems'])):
             raise ValueError(f'Invalid proof update {row!r}')
         date.fromisoformat(row['date'])
+        if 'date_posted' in row:
+            date.fromisoformat(row['date_posted'])
+        if 'model' in row and (not isinstance(row['model'], str) or not row['model'].strip()):
+            raise ValueError('Invalid model credit')
         for n in row['problems']:
             key = row['collection'], n, row['title']
             if key in seen:
@@ -43,7 +47,9 @@ def load_updates(path):
 def _contribution(row, number):
     outcome = row['outcome']
     cited = row['title'] + ' ' + row['summary']
-    if 'Claude' in cited:
+    if row.get('model'):
+        model = row['model']
+    elif 'Claude' in cited:
         model = 'Claude Opus 5.5' if 'Claude Opus 5.5' in cited else 'Claude'
     elif 'OpenAI' in cited or any(link['label'] == 'openai/math' for link in row['links']):
         model = 'OpenAI'
@@ -54,7 +60,7 @@ def _contribution(row, number):
     status = 'solved' if outcome in FULL else 'partial' if outcome in {'partial', 'conditional'} else 'unresolved'
     kind = 'statement_only' if outcome in {'announced', 'classification'} else 'external_claim'
     return dict(entry_kind=kind, status=status, model=model or 'Unspecified',
-                date_posted='2026-12-13', completion=100 if outcome in FULL else None,
+                date_posted=row.get('date_posted', '2026-12-13'), completion=100 if outcome in FULL else None,
                 raw=row['summary'], title=row['title'], outcome=outcome, source_date=row['date'],
                 links=row['links'], we_solve=row['we_solve'][str(number)])
 

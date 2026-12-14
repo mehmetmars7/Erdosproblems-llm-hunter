@@ -14929,25 +14929,78 @@ var erdosProblems = {
           "url": "https://we-solve.github.io/contributions/erdos-problem-156-27dd3626/attempt-2/r1/",
           "source_url": "https://github.com/we-solve/research/blob/main/problems/27/prb_27dd3626898b4d91990ee11d3c8705f5/contributions/con_22e5c3304c2444449a7fc04e5cd5f641/files/156.tex"
         }
+      },
+      {
+        "entry_kind": "external_claim",
+        "status": "solved",
+        "model": "Gemini",
+        "date_posted": "2026-12-14",
+        "completion": 100,
+        "raw": "Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer construct an inclusion-maximal Sidon set in {1, \u2026, N} with at most a constant times N^(1/3) elements. They start from a quadratic Sidon set and use a periodic colouring to block further insertions. Mira Leung\u2019s Gemini-assisted Lean proof gives the asymptotic bound for every sufficiently large N.",
+        "title": "Small maximal Sidon sets in every long interval",
+        "outcome": "proved",
+        "source_date": "2026-12-09",
+        "links": [
+          {
+            "label": "Palomar registration",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-09-000019-v1.json"
+          },
+          {
+            "label": "miraleung/formal-conjectures-proofs",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/tree/1c0bc1e398939d7f6bb512efbb0c844a60a33041/erdos-156"
+          },
+          {
+            "label": "Lean \u00b7 solution",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/blob/1c0bc1e398939d7f6bb512efbb0c844a60a33041/erdos-156/Solution.lean"
+          },
+          {
+            "label": "Lean \u00b7 proof development",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/blob/1c0bc1e398939d7f6bb512efbb0c844a60a33041/erdos-156/Erdos156.lean"
+          },
+          {
+            "label": "Lean \u00b7 statement",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/blob/1c0bc1e398939d7f6bb512efbb0c844a60a33041/erdos-156/Challenge.lean"
+          },
+          {
+            "label": "Author and model disclosures",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/blob/1c0bc1e398939d7f6bb512efbb0c844a60a33041/erdos-156/formalization.yaml"
+          },
+          {
+            "label": "Paper",
+            "url": "https://hexagonmath.org/2611.00767v1"
+          },
+          {
+            "label": "Tao database \u00b7 formal status",
+            "url": "https://github.com/teorth/erdosproblems/blob/5dff8c23b6c0f6ad2c420b006cdb1e38d4708533/data/problems.yaml#L2886"
+          },
+          {
+            "label": "Erd\u0151s problem",
+            "url": "https://www.erdosproblems.com/156"
+          }
+        ],
+        "we_solve": {
+          "url": "https://we-solve.github.io/contributions/erdos-problem-156-27dd3626/attempt-3/r1/",
+          "source_url": "https://github.com/we-solve/research/blob/main/problems/27/prb_27dd3626898b4d91990ee11d3c8705f5/contributions/con_24639d1a4f4f479abf2a37b10f786ab5/files/attempt.md"
+        }
       }
     ],
-    "completion": 20.0,
-    "status": "open",
+    "completion": 100,
+    "status": "solved",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
-    "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
-    "is_solved": false,
+    "llm_status": "solved",
+    "llm_status_source": "external_claim",
+    "status_updated": "2026-12-10",
+    "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/156.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000019&version=1"
     },
     "llm_completion": 20.0,
-    "completion_source": "llm",
+    "completion_source": "external_claim",
     "we_solve": {
       "code": "WS-105637",
       "record_code": "WS-105637",
@@ -14956,7 +15009,10 @@ var erdosProblems = {
       "canonical_alias": "ERDOS-156",
       "canonical_problem_id": "prb_27dd3626898b4d91990ee11d3c8705f5",
       "url": "https://we-solve.github.io/problems/erdos-problem-156-27dd3626/"
-    }
+    },
+    "source_status": "open (Lean)",
+    "source_is_solved": false,
+    "status_source": "external_claim"
   },
   "157": {
     "number": "157",
@@ -44435,21 +44491,90 @@ var erdosProblems = {
           "url": "https://we-solve.github.io/contributions/erdos-problem-566/attempt-3/r1/",
           "source_url": "https://github.com/we-solve/research/blob/main/problems/3a/prb_3a4bd844c08a4911a3ed8600b4945698/contributions/con_3d078ec20b19453785bea6963e7d37d5/files/566.tex"
         }
+      },
+      {
+        "entry_kind": "external_claim",
+        "status": "solved",
+        "model": "ChatGPT / Gemini",
+        "date_posted": "2026-12-14",
+        "completion": 100,
+        "raw": "Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer construct a fixed graph G with at most 2k \u2212 3 edges on every k vertices for k \u2265 2. Against cliques on 2^(570m) vertices its Ramsey number exceeds 2^(1144m \u2212 1) for all large m. This outgrows every constant multiple of the clique\u2019s edge count. The authors credit ChatGPT and reuse tools from OpenAI. Mira Leung used Gemini to port their formalization.",
+        "title": "A locally sparse graph with superlinear Ramsey growth",
+        "outcome": "disproved",
+        "source_date": "2026-12-08",
+        "links": [
+          {
+            "label": "Palomar registration",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-08-000004-v1.json"
+          },
+          {
+            "label": "miraleung/formal-conjectures-proofs",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/tree/8408bf583121c0af9081233c56d573ab5d8e6ca0/erdos-566"
+          },
+          {
+            "label": "Lean \u00b7 solution",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/blob/8408bf583121c0af9081233c56d573ab5d8e6ca0/erdos-566/Solution.lean"
+          },
+          {
+            "label": "Lean \u00b7 proof development",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/blob/8408bf583121c0af9081233c56d573ab5d8e6ca0/erdos-566/Erdos566.lean"
+          },
+          {
+            "label": "Lean \u00b7 statement",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/blob/8408bf583121c0af9081233c56d573ab5d8e6ca0/erdos-566/Challenge.lean"
+          },
+          {
+            "label": "Author and model disclosures",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/blob/8408bf583121c0af9081233c56d573ab5d8e6ca0/erdos-566/formalization.yaml"
+          },
+          {
+            "label": "Paper",
+            "url": "https://hexagonmath.org/2611.00786v1"
+          },
+          {
+            "label": "Ghuffy1/erdos-566",
+            "url": "https://github.com/Ghuffy1/erdos-566"
+          },
+          {
+            "label": "Original Lean development",
+            "url": "https://github.com/Ghuffy1/erdos-566/blob/d32074f712ae8b16154ce378e52282c9a2ee2180/Erdos566.lean"
+          },
+          {
+            "label": "Original manuscript",
+            "url": "https://github.com/Ghuffy1/erdos-566/blob/d32074f712ae8b16154ce378e52282c9a2ee2180/paper/paper.pdf"
+          },
+          {
+            "label": "OpenAI tools",
+            "url": "https://github.com/openai/ten-proofs"
+          },
+          {
+            "label": "Tao database \u00b7 formal status",
+            "url": "https://github.com/teorth/erdosproblems/blob/5dff8c23b6c0f6ad2c420b006cdb1e38d4708533/data/problems.yaml#L10699"
+          },
+          {
+            "label": "Erd\u0151s problem",
+            "url": "https://www.erdosproblems.com/566"
+          }
+        ],
+        "we_solve": {
+          "url": "https://we-solve.github.io/contributions/erdos-problem-566/attempt-4/r1/",
+          "source_url": "https://github.com/we-solve/research/blob/main/problems/3a/prb_3a4bd844c08a4911a3ed8600b4945698/contributions/con_1e34c012025b4d529aa2e005df20b49b/files/attempt.md"
+        }
       }
     ],
-    "status": "open",
+    "status": "solved",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
-    "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
-    "is_solved": false,
+    "llm_status": "solved",
+    "llm_status_source": "external_claim",
+    "status_updated": "2026-12-10",
+    "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/566.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000004&version=1"
     },
     "we_solve": {
       "code": "WS-106047",
@@ -44459,7 +44584,12 @@ var erdosProblems = {
       "canonical_alias": "ERDOS-566",
       "canonical_problem_id": "prb_3a4bd844c08a4911a3ed8600b4945698",
       "url": "https://we-solve.github.io/problems/erdos-problem-566/"
-    }
+    },
+    "source_status": "open (Lean)",
+    "source_is_solved": false,
+    "status_source": "external_claim",
+    "completion": 100,
+    "completion_source": "external_claim"
   },
   "567": {
     "number": "567",
@@ -44726,21 +44856,74 @@ var erdosProblems = {
           "url": "https://we-solve.github.io/contributions/erdos-problem-569-630b3d10/attempt-2/r1/",
           "source_url": "https://github.com/we-solve/research/blob/main/problems/63/prb_630b3d10893d4c8faed121a189ee2325/contributions/con_2b3bcbafa9f44dc5bfb6de18fe304198/files/569.tex"
         }
+      },
+      {
+        "entry_kind": "external_claim",
+        "status": "solved",
+        "model": "Gemini",
+        "date_posted": "2026-12-14",
+        "completion": 100,
+        "raw": "Mira Leung\u2019s Gemini-assisted Lean proof matches the lower bound from stars and graph blow-ups with an upper bound by induction on the edge count. It gives R(C\u2082\u2096\u208a\u2081, H) \u2264 (2k + 1)m for a graph H with m edges and no isolated vertices. The cited work is by Stijn Cambie, Andrea Freschi, Patryk Morawski, Kalina Petrova and Alexey Pokrovskiy.",
+        "title": "The sharp odd-cycle Ramsey constant is 2k + 1",
+        "outcome": "proved",
+        "source_date": "2026-12-08",
+        "links": [
+          {
+            "label": "Palomar registration",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-08-000002-v1.json"
+          },
+          {
+            "label": "miraleung/formal-conjectures-proofs",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/tree/7cf6c8a74b007417e4252bd9a7b4db1e8b0da5ee/erdos-569"
+          },
+          {
+            "label": "Lean \u00b7 solution",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/blob/7cf6c8a74b007417e4252bd9a7b4db1e8b0da5ee/erdos-569/Solution.lean"
+          },
+          {
+            "label": "Lean \u00b7 proof development",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/blob/7cf6c8a74b007417e4252bd9a7b4db1e8b0da5ee/erdos-569/Erdos569.lean"
+          },
+          {
+            "label": "Lean \u00b7 statement",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/blob/7cf6c8a74b007417e4252bd9a7b4db1e8b0da5ee/erdos-569/Challenge.lean"
+          },
+          {
+            "label": "Author and model disclosures",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/blob/7cf6c8a74b007417e4252bd9a7b4db1e8b0da5ee/erdos-569/formalization.yaml"
+          },
+          {
+            "label": "Paper",
+            "url": "https://arxiv.org/abs/2601.10238"
+          },
+          {
+            "label": "Tao database \u00b7 formal status",
+            "url": "https://github.com/teorth/erdosproblems/blob/5dff8c23b6c0f6ad2c420b006cdb1e38d4708533/data/problems.yaml#L10755"
+          },
+          {
+            "label": "Erd\u0151s problem",
+            "url": "https://www.erdosproblems.com/569"
+          }
+        ],
+        "we_solve": {
+          "url": "https://we-solve.github.io/contributions/erdos-problem-569-630b3d10/attempt-3/r1/",
+          "source_url": "https://github.com/we-solve/research/blob/main/problems/63/prb_630b3d10893d4c8faed121a189ee2325/contributions/con_c039bf72a56e4ed69ba319855f6fc290/files/attempt.md"
+        }
       }
     ],
-    "status": "open",
+    "status": "solved",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
-    "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
-    "is_solved": false,
+    "llm_status": "solved",
+    "llm_status_source": "external_claim",
+    "status_updated": "2026-12-10",
+    "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/569.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000002&version=1"
     },
     "we_solve": {
       "code": "WS-106050",
@@ -44750,7 +44933,12 @@ var erdosProblems = {
       "canonical_alias": "ERDOS-569",
       "canonical_problem_id": "prb_630b3d10893d4c8faed121a189ee2325",
       "url": "https://we-solve.github.io/problems/erdos-problem-569-630b3d10/"
-    }
+    },
+    "source_status": "open (Lean)",
+    "source_is_solved": false,
+    "status_source": "external_claim",
+    "completion": 100,
+    "completion_source": "external_claim"
   },
   "570": {
     "number": "570",
@@ -45066,21 +45254,86 @@ var erdosProblems = {
           "url": "https://we-solve.github.io/contributions/erdos-problem-573-2c275d45/attempt-2/r1/",
           "source_url": "https://github.com/we-solve/research/blob/main/problems/2c/prb_2c275d4594494278a681de06ec027a4b/contributions/con_e5311a2b70574cf2a7a1186bd483409e/files/573.tex"
         }
+      },
+      {
+        "entry_kind": "external_claim",
+        "status": "solved",
+        "model": "Gemini",
+        "date_posted": "2026-12-14",
+        "completion": 100,
+        "raw": "Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer give an infinite family of graphs with no triangles or four-cycles. A finite-field construction gives more than 1.00001 times (n/2)^(3/2) edges, so the proposed ratio cannot tend to one. Mira Leung formalized the counterexamples with Gemini.",
+        "title": "Graphs without triangles or four-cycles beat the proposed asymptotic",
+        "outcome": "disproved",
+        "source_date": "2026-12-08",
+        "links": [
+          {
+            "label": "Palomar registration",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-08-000010-v1.json"
+          },
+          {
+            "label": "miraleung/formal-conjectures-proofs",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/tree/1c0bc1e398939d7f6bb512efbb0c844a60a33041/erdos-573"
+          },
+          {
+            "label": "Lean \u00b7 solution",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/blob/1c0bc1e398939d7f6bb512efbb0c844a60a33041/erdos-573/Solution.lean"
+          },
+          {
+            "label": "Lean \u00b7 proof development",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/blob/1c0bc1e398939d7f6bb512efbb0c844a60a33041/erdos-573/Erdos573/Asymptotics.lean"
+          },
+          {
+            "label": "Lean \u00b7 statement",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/blob/1c0bc1e398939d7f6bb512efbb0c844a60a33041/erdos-573/Challenge.lean"
+          },
+          {
+            "label": "Author and model disclosures",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/blob/1c0bc1e398939d7f6bb512efbb0c844a60a33041/erdos-573/formalization.yaml"
+          },
+          {
+            "label": "Paper",
+            "url": "https://hexagonmath.org/2611.00749v1"
+          },
+          {
+            "label": "Ghuffy1/erdos-573",
+            "url": "https://github.com/Ghuffy1/erdos-573"
+          },
+          {
+            "label": "Original Lean development",
+            "url": "https://github.com/Ghuffy1/erdos-573/blob/1b16540df99d251a9f301e78ebad71eb2f073050/Erdos573.lean"
+          },
+          {
+            "label": "Original manuscript",
+            "url": "https://github.com/Ghuffy1/erdos-573/blob/1b16540df99d251a9f301e78ebad71eb2f073050/manuscript/Erdos573-Counterexample.pdf"
+          },
+          {
+            "label": "Tao database \u00b7 formal status",
+            "url": "https://github.com/teorth/erdosproblems/blob/5dff8c23b6c0f6ad2c420b006cdb1e38d4708533/data/problems.yaml#L10835"
+          },
+          {
+            "label": "Erd\u0151s problem",
+            "url": "https://www.erdosproblems.com/573"
+          }
+        ],
+        "we_solve": {
+          "url": "https://we-solve.github.io/contributions/erdos-problem-573-2c275d45/attempt-3/r1/",
+          "source_url": "https://github.com/we-solve/research/blob/main/problems/2c/prb_2c275d4594494278a681de06ec027a4b/contributions/con_fa4a0d18ae934fe1927d740815d8f8b9/files/attempt.md"
+        }
       }
     ],
-    "status": "open",
+    "status": "solved",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
-    "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
-    "is_solved": false,
+    "llm_status": "solved",
+    "llm_status_source": "external_claim",
+    "status_updated": "2026-12-10",
+    "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/573.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000010&version=1"
     },
     "we_solve": {
       "code": "WS-106054",
@@ -45090,7 +45343,12 @@ var erdosProblems = {
       "canonical_alias": "ERDOS-573",
       "canonical_problem_id": "prb_2c275d4594494278a681de06ec027a4b",
       "url": "https://we-solve.github.io/problems/erdos-problem-573-2c275d45/"
-    }
+    },
+    "source_status": "open (Lean)",
+    "source_is_solved": false,
+    "status_source": "external_claim",
+    "completion": 100,
+    "completion_source": "external_claim"
   },
   "574": {
     "number": "574",
@@ -48449,25 +48707,82 @@ var erdosProblems = {
           "url": "https://we-solve.github.io/contributions/erdos-problem-620-65571c85/attempt-3/r1/",
           "source_url": "https://github.com/we-solve/research/blob/main/problems/65/prb_65571c85f44348bb91dc68721271ea6e/contributions/con_1e554c82f6714a96b4fb4accce964b8b/files/620.tex"
         }
+      },
+      {
+        "entry_kind": "external_claim",
+        "status": "solved",
+        "model": "Gemini",
+        "date_posted": "2026-12-14",
+        "completion": 100,
+        "raw": "Mira Leung\u2019s Gemini-assisted formalization gives f\u2083,\u2084(n) of order \u221a(n log n). Every n-vertex graph without a four-clique contains an induced triangle-free set of at least that order. A construction by Robert Morris, Julian Sahasrabudhe and Jacques Verstra\u00ebte supplies the matching upper bound. The lower bound uses OpenAI\u2019s logarithmic independence estimate.",
+        "title": "Matching bounds for the Erd\u0151s\u2013Rogers function",
+        "outcome": "proved",
+        "source_date": "2026-12-10",
+        "links": [
+          {
+            "label": "Palomar registration",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-10-000002-v1.json"
+          },
+          {
+            "label": "miraleung/formal-conjectures-proofs",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/tree/685fd7877cffea5a0bbdba88015276fabf0b84c0/erdos-620"
+          },
+          {
+            "label": "Lean \u00b7 solution",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/blob/685fd7877cffea5a0bbdba88015276fabf0b84c0/erdos-620/Solution.lean"
+          },
+          {
+            "label": "Lean \u00b7 proof development",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/blob/685fd7877cffea5a0bbdba88015276fabf0b84c0/erdos-620/Erdos620/Bridge.lean"
+          },
+          {
+            "label": "Lean \u00b7 statement",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/blob/685fd7877cffea5a0bbdba88015276fabf0b84c0/erdos-620/Challenge.lean"
+          },
+          {
+            "label": "Author and model disclosures",
+            "url": "https://github.com/miraleung/formal-conjectures-proofs/blob/685fd7877cffea5a0bbdba88015276fabf0b84c0/erdos-620/formalization.yaml"
+          },
+          {
+            "label": "Paper",
+            "url": "https://arxiv.org/abs/2607.16118"
+          },
+          {
+            "label": "OpenAI mathematics",
+            "url": "https://github.com/openai/math"
+          },
+          {
+            "label": "Tao database \u00b7 formal status",
+            "url": "https://github.com/teorth/erdosproblems/blob/5dff8c23b6c0f6ad2c420b006cdb1e38d4708533/data/problems.yaml#L11684"
+          },
+          {
+            "label": "Erd\u0151s problem",
+            "url": "https://www.erdosproblems.com/620"
+          }
+        ],
+        "we_solve": {
+          "url": "https://we-solve.github.io/contributions/erdos-problem-620-65571c85/attempt-4/r1/",
+          "source_url": "https://github.com/we-solve/research/blob/main/problems/65/prb_65571c85f44348bb91dc68721271ea6e/contributions/con_7a5b5fd7817e4cdb9d218503c6201a49/files/attempt.md"
+        }
       }
     ],
-    "completion": 100.0,
-    "status": "open",
+    "completion": 100,
+    "status": "solved",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
-    "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
-    "is_solved": false,
+    "llm_status": "solved",
+    "llm_status_source": "external_claim",
+    "status_updated": "2026-12-10",
+    "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/620.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000002&version=1"
     },
     "llm_completion": 100.0,
-    "completion_source": "llm",
+    "completion_source": "external_claim",
     "we_solve": {
       "code": "WS-106101",
       "record_code": "WS-106101",
@@ -48476,7 +48791,10 @@ var erdosProblems = {
       "canonical_alias": "ERDOS-620",
       "canonical_problem_id": "prb_65571c85f44348bb91dc68721271ea6e",
       "url": "https://we-solve.github.io/problems/erdos-problem-620-65571c85/"
-    }
+    },
+    "source_status": "open (Lean)",
+    "source_is_solved": false,
+    "status_source": "external_claim"
   },
   "621": {
     "number": "621",
@@ -48750,25 +49068,86 @@ var erdosProblems = {
           "url": "https://we-solve.github.io/contributions/erdos-problem-624-885e9b41/attempt-3/r1/",
           "source_url": "https://github.com/we-solve/research/blob/main/problems/88/prb_885e9b412848497b83567fd2bbe6de03/contributions/con_2959625e64ee4b61bef915abca597fad/files/624.tex"
         }
+      },
+      {
+        "entry_kind": "external_claim",
+        "status": "solved",
+        "model": "Gemini 3.1 Pro",
+        "date_posted": "2026-12-14",
+        "completion": 100,
+        "raw": "Ying Chen formalized the ratio-hashing and repair method of Will Howe, Grant Huffman, Jensen Kohlmeyer and Liam Kruer with Gemini 3.1 Pro. For n = 2^(8k) and k \u2265 30 the formalization gives H(n) \u2264 8k + 31. Along this subsequence H(n) \u2212 log\u2082 n is at most 31, disproving divergence to infinity. The original authors also released Lean code.",
+        "title": "The gap above log\u2082 n stays bounded on a subsequence",
+        "outcome": "disproved",
+        "source_date": "2026-12-07",
+        "links": [
+          {
+            "label": "Palomar registration",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-07-000016-v1.json"
+          },
+          {
+            "label": "yingchen066/erdos-624-lean",
+            "url": "https://github.com/yingchen066/erdos-624-lean/tree/01b50e4fd89b72f59d0fbd5755a04b02a225f564"
+          },
+          {
+            "label": "Lean \u00b7 solution",
+            "url": "https://github.com/yingchen066/erdos-624-lean/blob/01b50e4fd89b72f59d0fbd5755a04b02a225f564/Solution.lean"
+          },
+          {
+            "label": "Lean \u00b7 proof development",
+            "url": "https://github.com/yingchen066/erdos-624-lean/blob/01b50e4fd89b72f59d0fbd5755a04b02a225f564/Erdos624/RepairAndMain.lean"
+          },
+          {
+            "label": "Lean \u00b7 statement",
+            "url": "https://github.com/yingchen066/erdos-624-lean/blob/01b50e4fd89b72f59d0fbd5755a04b02a225f564/Challenge.lean"
+          },
+          {
+            "label": "Author and model disclosures",
+            "url": "https://github.com/yingchen066/erdos-624-lean/blob/01b50e4fd89b72f59d0fbd5755a04b02a225f564/formalization.yaml"
+          },
+          {
+            "label": "Ghuffy1/erdos624-jsp-submission",
+            "url": "https://github.com/Ghuffy1/erdos624-jsp-submission"
+          },
+          {
+            "label": "Original Lean development",
+            "url": "https://github.com/Ghuffy1/erdos624-jsp-submission/blob/a16235353a0aea0a3ec300f22d491a804b11c40e/Erdos624.lean"
+          },
+          {
+            "label": "Original manuscript",
+            "url": "https://github.com/Ghuffy1/erdos624-jsp-submission/blob/a16235353a0aea0a3ec300f22d491a804b11c40e/paper/erdos-624-constant-gap.pdf"
+          },
+          {
+            "label": "Tao database \u00b7 formal status",
+            "url": "https://github.com/teorth/erdosproblems/blob/5dff8c23b6c0f6ad2c420b006cdb1e38d4708533/data/problems.yaml#L11764"
+          },
+          {
+            "label": "Erd\u0151s problem",
+            "url": "https://www.erdosproblems.com/624"
+          }
+        ],
+        "we_solve": {
+          "url": "https://we-solve.github.io/contributions/erdos-problem-624-885e9b41/attempt-4/r1/",
+          "source_url": "https://github.com/we-solve/research/blob/main/problems/88/prb_885e9b412848497b83567fd2bbe6de03/contributions/con_91ad9f202a0b4cb5af4cedd965ac37e9/files/attempt.md"
+        }
       }
     ],
-    "completion": 45.0,
-    "status": "open",
+    "completion": 100,
+    "status": "solved",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
-    "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
-    "is_solved": false,
+    "llm_status": "solved",
+    "llm_status_source": "external_claim",
+    "status_updated": "2026-12-10",
+    "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/624.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000016&version=1"
     },
     "llm_completion": 45.0,
-    "completion_source": "llm",
+    "completion_source": "external_claim",
     "we_solve": {
       "code": "WS-106105",
       "record_code": "WS-106105",
@@ -48777,7 +49156,10 @@ var erdosProblems = {
       "canonical_alias": "ERDOS-624",
       "canonical_problem_id": "prb_885e9b412848497b83567fd2bbe6de03",
       "url": "https://we-solve.github.io/problems/erdos-problem-624-885e9b41/"
-    }
+    },
+    "source_status": "open (Lean)",
+    "source_is_solved": false,
+    "status_source": "external_claim"
   },
   "625": {
     "number": "625",
@@ -56477,21 +56859,74 @@ var erdosProblems = {
           "url": "https://we-solve.github.io/contributions/erdos-problem-725-cf499070/attempt-2/r1/",
           "source_url": "https://github.com/we-solve/research/blob/main/problems/cf/prb_cf4990704c68457ca1cc18c7f368db36/contributions/con_052756b5d1214ce78aabd4f2e28e6dde/files/725.tex"
         }
+      },
+      {
+        "entry_kind": "external_claim",
+        "status": "solved",
+        "model": "Devin",
+        "date_posted": "2026-12-14",
+        "completion": 100,
+        "raw": "Daniel Alex Mineev directed and reviewed work by Devin agents at Cognition AI. The proof counts k \u00d7 n Latin rectangles uniformly for any sequence k \u2264 n. It combines switching identities with bounds on the number of completions when few rows remain. For Latin squares the formula simplifies to exp(5/6 \u2212 n/2) times (n!)^(3n)/(n\u00b2)!.",
+        "title": "An asymptotic count for Latin rectangles at every height",
+        "outcome": "proved",
+        "source_date": "2026-12-06",
+        "links": [
+          {
+            "label": "Palomar registration",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-06-000074-v1.json"
+          },
+          {
+            "label": "MrMineev/erdos725",
+            "url": "https://github.com/MrMineev/erdos725/tree/0f1d00c1d0d34ea2a5dfd5a6c66296522272620c"
+          },
+          {
+            "label": "Lean \u00b7 solution",
+            "url": "https://github.com/MrMineev/erdos725/blob/0f1d00c1d0d34ea2a5dfd5a6c66296522272620c/Solution.lean"
+          },
+          {
+            "label": "Lean \u00b7 proof development",
+            "url": "https://github.com/MrMineev/erdos725/blob/0f1d00c1d0d34ea2a5dfd5a6c66296522272620c/Erdos725Proof/AssemblyMain.lean"
+          },
+          {
+            "label": "Lean \u00b7 statement",
+            "url": "https://github.com/MrMineev/erdos725/blob/0f1d00c1d0d34ea2a5dfd5a6c66296522272620c/Challenge.lean"
+          },
+          {
+            "label": "Author and model disclosures",
+            "url": "https://github.com/MrMineev/erdos725/blob/0f1d00c1d0d34ea2a5dfd5a6c66296522272620c/formalization.yaml"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/MrMineev/erdos725/blob/0f1d00c1d0d34ea2a5dfd5a6c66296522272620c/paper/erdos725.pdf"
+          },
+          {
+            "label": "Tao database \u00b7 formal status",
+            "url": "https://github.com/teorth/erdosproblems/blob/5dff8c23b6c0f6ad2c420b006cdb1e38d4708533/data/problems.yaml#L13705"
+          },
+          {
+            "label": "Erd\u0151s problem",
+            "url": "https://www.erdosproblems.com/725"
+          }
+        ],
+        "we_solve": {
+          "url": "https://we-solve.github.io/contributions/erdos-problem-725-cf499070/attempt-3/r1/",
+          "source_url": "https://github.com/we-solve/research/blob/main/problems/cf/prb_cf4990704c68457ca1cc18c7f368db36/contributions/con_9bbb0b7de8984eb5b0def52d01abe402/files/attempt.md"
+        }
       }
     ],
-    "status": "open",
+    "status": "solved",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
-    "llm_status_source": "database_rule",
-    "status_updated": "2025-08-31",
-    "is_solved": false,
+    "llm_status": "solved",
+    "llm_status_source": "external_claim",
+    "status_updated": "2026-12-10",
+    "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/725.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000074"
     },
     "we_solve": {
       "code": "WS-106206",
@@ -56501,7 +56936,12 @@ var erdosProblems = {
       "canonical_alias": "ERDOS-725",
       "canonical_problem_id": "prb_cf4990704c68457ca1cc18c7f368db36",
       "url": "https://we-solve.github.io/problems/erdos-problem-725-cf499070/"
-    }
+    },
+    "source_status": "open (Lean)",
+    "source_is_solved": false,
+    "status_source": "external_claim",
+    "completion": 100,
+    "completion_source": "external_claim"
   },
   "726": {
     "number": "726",
@@ -57458,6 +57898,67 @@ var erdosProblems = {
         }
       },
       {
+        "entry_kind": "external_claim",
+        "status": "solved",
+        "model": "Gemini 3.1 Pro",
+        "date_posted": "2026-12-14",
+        "completion": 100,
+        "raw": "Johan Land takes the comparability graph of a tree of injective sequences of natural numbers indexed by countable ordinals. Its chromatic number is \u2135\u2081, while every triangle-free subgraph admits a countable colouring. This refutes the requirement already for r = 3. Ying Chen\u2019s Gemini 3.1 Pro formalization extends the earlier Lean treatment across universes.",
+        "title": "An uncountably chromatic graph whose triangle-free subgraphs are countably colourable",
+        "outcome": "disproved",
+        "source_date": "2026-12-07",
+        "links": [
+          {
+            "label": "Palomar registration",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-07-000014-v1.json"
+          },
+          {
+            "label": "yingchen066/erdos-740-lean",
+            "url": "https://github.com/yingchen066/erdos-740-lean/tree/843503a0d9eb86bb1b83af284923c784a47f56bf"
+          },
+          {
+            "label": "Lean \u00b7 solution",
+            "url": "https://github.com/yingchen066/erdos-740-lean/blob/843503a0d9eb86bb1b83af284923c784a47f56bf/Solution.lean"
+          },
+          {
+            "label": "Lean \u00b7 proof development",
+            "url": "https://github.com/yingchen066/erdos-740-lean/blob/843503a0d9eb86bb1b83af284923c784a47f56bf/Erdos740/Disproof.lean"
+          },
+          {
+            "label": "Lean \u00b7 statement",
+            "url": "https://github.com/yingchen066/erdos-740-lean/blob/843503a0d9eb86bb1b83af284923c784a47f56bf/Challenge.lean"
+          },
+          {
+            "label": "Author and model disclosures",
+            "url": "https://github.com/yingchen066/erdos-740-lean/blob/843503a0d9eb86bb1b83af284923c784a47f56bf/formalization.yaml"
+          },
+          {
+            "label": "beetree/math_erdos_740",
+            "url": "https://github.com/beetree/math_erdos_740"
+          },
+          {
+            "label": "Original Lean development",
+            "url": "https://github.com/beetree/math_erdos_740/blob/e7f5cced536709a0f8053c972ef5aff7bc81a727/Erdos740.lean"
+          },
+          {
+            "label": "Original manuscript",
+            "url": "https://github.com/beetree/math_erdos_740/blob/e7f5cced536709a0f8053c972ef5aff7bc81a727/erdos_740_full_proof.pdf"
+          },
+          {
+            "label": "Tao database \u00b7 formal status",
+            "url": "https://github.com/teorth/erdosproblems/blob/5dff8c23b6c0f6ad2c420b006cdb1e38d4708533/data/problems.yaml#L14005"
+          },
+          {
+            "label": "Erd\u0151s problem",
+            "url": "https://www.erdosproblems.com/740"
+          }
+        ],
+        "we_solve": {
+          "url": "https://we-solve.github.io/contributions/erdos-problem-740/attempt-5/r1/",
+          "source_url": "https://github.com/we-solve/research/blob/main/problems/1e/prb_1e20e80f233e4d37998c9eaf391528b5/contributions/con_9d3d4d4bbe414585b9e2778a981ece0b/files/attempt.md"
+        }
+      },
+      {
         "entry_kind": "statement_only",
         "status": "unresolved",
         "model": "Unspecified",
@@ -57483,23 +57984,23 @@ var erdosProblems = {
         }
       }
     ],
-    "completion": 72.0,
-    "status": "not provable",
+    "completion": 100,
+    "status": "solved",
     "attempt_status": "unresolved",
     "llm_status": "solved",
-    "llm_status_source": "database_rule",
-    "status_updated": "2026-10-26",
-    "is_solved": false,
+    "llm_status_source": "external_claim",
+    "status_updated": "2026-12-10",
+    "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/740.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000014&version=1"
     },
     "llm_completion": 72.0,
-    "completion_source": "llm",
+    "completion_source": "external_claim",
     "we_solve": {
       "code": "WS-106221",
       "record_code": "WS-106221",
@@ -57508,7 +58009,10 @@ var erdosProblems = {
       "canonical_alias": "ERDOS-740",
       "canonical_problem_id": "prb_1e20e80f233e4d37998c9eaf391528b5",
       "url": "https://we-solve.github.io/problems/erdos-problem-740/"
-    }
+    },
+    "source_status": "not provable (Lean)",
+    "source_is_solved": false,
+    "status_source": "external_claim"
   },
   "741": {
     "number": "741",
@@ -83073,21 +83577,54 @@ var erdosProblems = {
           "url": "https://we-solve.github.io/contributions/erdos-problem-1097/attempt-2/r1/",
           "source_url": "https://github.com/we-solve/research/blob/main/problems/ec/prb_ec29a99aea604e368f6c9a35a331cde1/contributions/con_374af26c619c4dc58bc05530b3213773/files/1097.tex"
         }
+      },
+      {
+        "entry_kind": "external_claim",
+        "status": "partial",
+        "model": "Unspecified",
+        "date_posted": "2026-12-14",
+        "completion": null,
+        "raw": "The December database revision links Moritz Firsching\u2019s May Lean file. Its construction uses at most 2^(M+1) integers and produces at least 3^M \u2212 1 distinct nonzero signed common differences of three-term progressions. Counting positive differences halves this lower bound. Since 3 exceeds 2^(3/2), the proposed O(n^(3/2)) estimate fails. The exact extremal growth asked for here remains unresolved.",
+        "title": "The proposed three-halves bound fails for progression differences",
+        "outcome": "partial",
+        "source_date": "2026-12-10",
+        "links": [
+          {
+            "label": "Lean \u00b7 counterexample",
+            "url": "https://github.com/mo271/formal-conjectures/blob/f13dd54b520cdf2136fdd3a04f0f9fa50e311358/FormalConjectures/ErdosProblems/1097.lean#L306"
+          },
+          {
+            "label": "mo271/formal-conjectures",
+            "url": "https://github.com/mo271/formal-conjectures"
+          },
+          {
+            "label": "Tao database \u00b7 formal status",
+            "url": "https://github.com/teorth/erdosproblems/blob/5dff8c23b6c0f6ad2c420b006cdb1e38d4708533/data/problems.yaml#L20770"
+          },
+          {
+            "label": "Erd\u0151s problem",
+            "url": "https://www.erdosproblems.com/1097"
+          }
+        ],
+        "we_solve": {
+          "url": "https://we-solve.github.io/contributions/erdos-problem-1097/attempt-3/r1/",
+          "source_url": "https://github.com/we-solve/research/blob/main/problems/ec/prb_ec29a99aea604e368f6c9a35a331cde1/contributions/con_ca3a367313934c96b670c0c0b6eb0283/files/attempt.md"
+        }
       }
     ],
-    "status": "open",
+    "status": "open (Lean)",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
-    "llm_status_source": "database_rule",
-    "status_updated": "2025-10-18",
+    "llm_status": "partial",
+    "llm_status_source": "external_claim",
+    "status_updated": "2026-12-10",
     "is_solved": false,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1097.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://github.com/mo271/formal-conjectures/blob/f13dd54b520cdf2136fdd3a04f0f9fa50e311358/FormalConjectures/ErdosProblems/1097.lean#L306"
     },
     "we_solve": {
       "code": "WS-106578",
@@ -84559,19 +85096,19 @@ var erdosProblems = {
       }
     ],
     "completion": 100,
-    "status": "solved",
+    "status": "solved (Lean)",
     "attempt_status": "unresolved",
     "llm_status": "solved",
     "llm_status_source": "database_rule",
-    "status_updated": "2025-12-29",
+    "status_updated": "2026-12-10",
     "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1118.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000019"
     },
     "llm_completion": 65.0,
     "completion_source": "database",
@@ -85496,21 +86033,82 @@ var erdosProblems = {
           "url": "https://we-solve.github.io/contributions/erdos-problem-1132/attempt-2/r1/",
           "source_url": "https://github.com/we-solve/research/blob/main/problems/ee/prb_ee182c436583476a8e71c96d84639b83/contributions/con_8002cb2a8aa34993b3e929b959fb873a/files/1132.tex"
         }
+      },
+      {
+        "entry_kind": "external_claim",
+        "status": "solved",
+        "model": "GPT-6.2 Sol / GPT-6.2 Astra / Claude Opus 5.5 / Claude Fable 5.2",
+        "date_posted": "2026-12-14",
+        "completion": 100,
+        "raw": "Ryan Pettry and Plasma AI report using GPT and Claude agents to study prefixes of one sequence of distinct nodes. On a comeager set, the excess of the Lebesgue function over (2/\u03c0) log n is unbounded on every tail. This gives the first assertion with C = 0. A separate Lean theorem specializes an earlier array result to give the almost-everywhere limsup bound 2/\u03c0. The comparator covers the first theorem. The project build covers both.",
+        "title": "Two lower bounds for interpolation at successive prefixes",
+        "outcome": "proved",
+        "source_date": "2026-12-03",
+        "links": [
+          {
+            "label": "Palomar registration",
+            "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-03-000010-v1.json"
+          },
+          {
+            "label": "plasma-ai/erdos-1132",
+            "url": "https://github.com/plasma-ai/erdos-1132/tree/62bb47d2a37462e6416a67465f900bfda8cbbb60"
+          },
+          {
+            "label": "Lean \u00b7 solution",
+            "url": "https://github.com/plasma-ai/erdos-1132/blob/62bb47d2a37462e6416a67465f900bfda8cbbb60/Solution.lean"
+          },
+          {
+            "label": "Lean \u00b7 second question",
+            "url": "https://github.com/plasma-ai/erdos-1132/blob/62bb47d2a37462e6416a67465f900bfda8cbbb60/Erdos1132/SecondQuestion.lean"
+          },
+          {
+            "label": "Lean \u00b7 statement",
+            "url": "https://github.com/plasma-ai/erdos-1132/blob/62bb47d2a37462e6416a67465f900bfda8cbbb60/Challenge.lean"
+          },
+          {
+            "label": "Author and model disclosures",
+            "url": "https://github.com/plasma-ai/erdos-1132/blob/62bb47d2a37462e6416a67465f900bfda8cbbb60/formalization.yaml"
+          },
+          {
+            "label": "Paper",
+            "url": "https://github.com/plasma-ai/erdos-1132/blob/62bb47d2a37462e6416a67465f900bfda8cbbb60/paper/nested_lebesgue_functions.pdf"
+          },
+          {
+            "label": "Lean \u00b7 statement checks",
+            "url": "https://github.com/plasma-ai/erdos-1132/blob/62bb47d2a37462e6416a67465f900bfda8cbbb60/scripts/StatementCheck.lean"
+          },
+          {
+            "label": "Earlier array theorem",
+            "url": "https://doi.org/10.5281/zenodo.22646508"
+          },
+          {
+            "label": "Tao database \u00b7 formal status",
+            "url": "https://github.com/teorth/erdosproblems/blob/5dff8c23b6c0f6ad2c420b006cdb1e38d4708533/data/problems.yaml#L21451"
+          },
+          {
+            "label": "Erd\u0151s problem",
+            "url": "https://www.erdosproblems.com/1132"
+          }
+        ],
+        "we_solve": {
+          "url": "https://we-solve.github.io/contributions/erdos-problem-1132/attempt-3/r1/",
+          "source_url": "https://github.com/we-solve/research/blob/main/problems/ee/prb_ee182c436583476a8e71c96d84639b83/contributions/con_7afe8bbd0f91496fb5aa573b6c5f5339/files/attempt.md"
+        }
       }
     ],
-    "status": "open",
+    "status": "solved",
     "attempt_status": "unresolved",
-    "llm_status": "unresolved",
-    "llm_status_source": "database_rule",
-    "status_updated": "2026-01-01",
-    "is_solved": false,
+    "llm_status": "solved",
+    "llm_status_source": "external_claim",
+    "status_updated": "2026-12-10",
+    "is_solved": true,
     "statement_formalization": {
       "state": "yes",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1132.lean"
     },
     "solution_formalization": {
-      "state": "unformalized",
-      "url": null
+      "state": "Lean",
+      "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000010"
     },
     "we_solve": {
       "code": "WS-106613",
@@ -85520,7 +86118,12 @@ var erdosProblems = {
       "canonical_alias": "ERDOS-1132",
       "canonical_problem_id": "prb_ee182c436583476a8e71c96d84639b83",
       "url": "https://we-solve.github.io/problems/erdos-problem-1132/"
-    }
+    },
+    "source_status": "open (Lean)",
+    "source_is_solved": false,
+    "status_source": "external_claim",
+    "completion": 100,
+    "completion_source": "external_claim"
   },
   "1133": {
     "number": "1133",
@@ -90431,8 +91034,8 @@ var erdosProblems = {
   }
 };
 var erdosStatusSync = {
-  "source_url": "https://github.com/teorth/erdosproblems/blob/e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0/data/problems.yaml",
-  "source_commit": "e739cd85948e3a66f6bfe350ca8582cc7ecf4fa0",
-  "checked_at": "2026-12-13T19:04:17Z",
+  "source_url": "https://github.com/teorth/erdosproblems/blob/5dff8c23b6c0f6ad2c420b006cdb1e38d4708533/data/problems.yaml",
+  "source_commit": "5dff8c23b6c0f6ad2c420b006cdb1e38d4708533",
+  "checked_at": "2026-12-14T01:36:57Z",
   "database_url": "https://teorth.github.io/erdosproblems/"
 };
