@@ -171,6 +171,7 @@ function sortAttemptsNewestFirst(attacks) {
 // OpenAI partial results keep their scope visible. Other legacy partial
 // attempts retain the existing unresolved label.
 function getAttemptClaim(attack) {
+    if (attack.outcome) return attack.status;
     if (isWithdrawnOpenAIClaim(attack)) return 'withdrawn';
     if (isPartialOpenAIClaim(attack)) return 'partial';
     if (isRelatedOpenAIClaim(attack)) return 'related';
@@ -182,6 +183,7 @@ function getAttemptClaim(attack) {
 
 function getOverallClaim(attacks) {
     const attempts = getMathematicalAttempts(attacks);
+    if (attempts.some(a => a.outcome && a.status === 'solved')) return 'solved';
     if (attempts.some(isSolvedOpenAIClaim)) return 'solved';
     if (attempts.some(isPartialOpenAIClaim)) return 'partial';
     if (attempts.some(isRelatedOpenAIClaim)) return 'related';
@@ -195,6 +197,7 @@ function getUniqueModels(attacks) {
     const attempts = getMathematicalAttempts(attacks);
     const authoredModels = new Set(attempts.filter(a => a.entry_kind !== 'reused_writeup').map(a => a.model));
     return [...new Set(attempts.flatMap(a => {
+        if (a.outcome && a.model === 'Unspecified') return [];
         if (a.entry_kind !== 'reused_writeup') return [a.model];
         const sourceModel = a.provenance.source_model.replace(/_/g, ' ');
         return authoredModels.has(a.model) ? [sourceModel] : [sourceModel, `${a.model} (collection)`];
@@ -335,15 +338,16 @@ function filterOpenProblems(problems, filters = {}) {
         return [problem.id, problem.problem_number, problem.mo_id, problem.rank, problem.title, problem.exact_target,
             problem.definition_tex, problem.domain_label, ...(problem.aliases || []), ...(problem.tags || []),
             (problem.tags || []).includes('openai') ? 'OpenAI' : '', ...openAITitles, sourceText,
-            ...(problem.proof_updates || []).flatMap(note => [note.title, note.summary])]
+            ...(problem.attacks || []).filter(a => a.outcome).flatMap(a => [a.title, a.raw])]
             .filter(value => value !== null && value !== undefined).join(' ').toLowerCase().includes(search);
     });
 }
 
 function getOpenProblemClaim(problem) {
-    if (problem.llm_status_source === 'external_report') return problem.llm_status;
+    if (problem.llm_status_source === 'external_claim') return problem.llm_status;
     const attempts = getMathematicalAttempts(problem.attacks);
     if (!attempts.length) return 'no attempt';
+    if (attempts.some(a => a.outcome && a.status === 'solved')) return 'solved';
     if (attempts.some(isSolvedOpenAIClaim)) return 'solved';
     if (attempts.some(isPartialOpenAIClaim)) return 'partial';
     if (attempts.some(isRelatedOpenAIClaim)) return 'related';
@@ -357,8 +361,9 @@ function getOpenProblemClaimLabel(problem) {
 }
 
 function getOpenProblemStatus(problem) {
-    if (problem.status_source === 'external_report') return problem.status;
+    if (problem.status_source === 'external_claim') return problem.status;
     const attempts = getMathematicalAttempts(problem.attacks);
+    if (attempts.some(a => a.outcome && a.status === 'solved')) return 'solved';
     if (attempts.some(isSolvedOpenAIClaim)) return 'solved';
     const sourceStatus = problem.source_status ?? problem.status;
     if (attempts.some(isPartialOpenAIClaim)) return sourceStatus || 'unreviewed';
@@ -373,7 +378,7 @@ function isOpenAIProblemStatus(problem) {
 function getOpenProblemStatusLabel(problem) {
     const status = getOpenProblemStatus(problem);
     const label = status === 'partial' ? 'partially solved' : String(status).replace(/_/g, ' ');
-    const source = problem.status_source === 'external_report' ? ' (reported)'
+    const source = problem.status_source === 'external_claim' ? ' (reported)'
         : isOpenAIProblemStatus(problem) ? ' (OpenAI claim)'
         : status === 'solved' && problem.status_source === 'llm_claim' ? ' (LLM claim)' : '';
     return label + source;
@@ -506,28 +511,11 @@ const reportLabels = {
     announced: 'Statement only', pending: 'Pending assessment', classification: 'Catalogue update'
 };
 
-function proofUpdateLink(problem, href) {
-    const notes = problem.proof_updates;
-    if (!notes?.length) return '';
-    const main = notes.find(n => ['proved', 'disproved', 'solved'].includes(n.outcome)) || notes[0];
-    return `<a class="catalogue-meta" href="${escapeHtml(href)}#proof-updates">${escapeHtml(reportLabels[main.outcome])} · sources</a>`;
-}
-
-function renderProofUpdates(problem) {
-    if (!problem.proof_updates?.length) return '';
-    const articles = problem.proof_updates.map(note => {
-        const links = note.links.filter(link => /^https:\/\//.test(link.url)).map(link =>
-            `<a href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(link.label)}</a>`);
-        return `<article>
-            <p class="catalogue-meta">${escapeHtml(reportLabels[note.outcome])} · Source update ${escapeHtml(note.date)}</p>
-            <h3>${escapeHtml(note.title)}</h3>
-            <p>${escapeHtml(note.summary)}</p>
-            <p>${links.join(' · ')}</p>
-        </article>`;
-    });
-    return `<section id="proof-updates"><h2>Research updates</h2>
-        <p class="status-note">These summaries credit the linked sources. Reported results have no independent verification by this site. Dates refer to releases or catalogue updates.</p>
-        ${articles.join('')}</section>`;
+function contributionSources(attack) {
+    const links = attack.links.filter(link => /^https:\/\//.test(link.url)).map(link =>
+        `<a href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(link.label)}</a>`);
+    return `<p>${escapeHtml(attack.raw)}</p><p class="claim-sources">${links.join(' · ')}</p>
+        <p class="status-note">Source dated ${escapeHtml(attack.source_date)}. The claim has not been independently verified here.</p>`;
 }
 
 function renderOpenProblemRows(problems) {
@@ -542,11 +530,11 @@ function renderOpenProblemRows(problems) {
             (problem.tags || []).includes('openai') ? 'OpenAI' : '',
             isMO && Number.isFinite(problem.score) ? `MO score: ${problem.score}` : ''].filter(Boolean).join(' · ');
         const claimLabel = getOpenProblemClaimLabel(problem) +
-            (problem.llm_status_source === 'external_report' ? ' · reported' : problem.llm_status_source === 'openai_claim' ||
+            (problem.llm_status_source === 'external_claim' ? ' · reported' : problem.llm_status_source === 'openai_claim' ||
                 attempts.some(attack => isSolvedOpenAIClaim(attack) || isPartialOpenAIClaim(attack)) ? ' · OpenAI' : '');
         const reviewed = problem.status_reviewed_at
             ? `<span class="catalogue-meta">${isOpenAIProblemStatus(problem) ? 'Source reviewed' : 'Reviewed'} ${escapeHtml(String(problem.status_reviewed_at).slice(0, 10))}</span>` : '';
-        const sourceStatus = problem.status_source === 'external_report' || attempts.some(attack => isSolvedOpenAIClaim(attack) || isPartialOpenAIClaim(attack))
+        const sourceStatus = problem.status_source === 'external_claim' || attempts.some(attack => isSolvedOpenAIClaim(attack) || isPartialOpenAIClaim(attack))
             ? `<span class="catalogue-meta">Source catalogue: ${escapeHtml(getOpenProblemSourceStatusLabel(problem))}</span>` : '';
         const qualification = problem.status_qualification
             ? ` title="${escapeHtml(problem.status_qualification)}"` : '';
@@ -561,11 +549,11 @@ function renderOpenProblemRows(problems) {
         const rankLink = rank === '—' ? rank : `<a href="${escapeHtml(localHref)}">${rank}</a>`;
         return `<tr>
             <td>${rankLink}</td>
-            <td class="catalogue-problem"><a href="${escapeHtml(problemHref)}">${escapeHtml(problem.title || problem.id)}</a><span class="catalogue-meta">${escapeHtml(metadata)}</span>${proofUpdateLink(problem, localHref)}</td>
+            <td class="catalogue-problem"><a href="${escapeHtml(problemHref)}">${escapeHtml(problem.title || problem.id)}</a><span class="catalogue-meta">${escapeHtml(metadata)}</span></td>
             <td${qualification}>${escapeHtml(getOpenProblemStatusLabel(problem))}${sourceStatus}${reviewed}</td>
             <td class="${escapeHtml(getReviewClass(problem.review))}"${reviewTitle}>${escapeHtml(getReviewLabel(problem.review))}</td>
             <td class="claim-status"><a href="${escapeHtml(problemHref)}">${escapeHtml(claimLabel)}</a><span class="catalogue-meta">${attempts.length} attempt${attempts.length === 1 ? '' : 's'}</span></td>
-            <td>${attempts.length || problem.completion_source === 'external_report' ? escapeHtml(formatCompletion(problem.completion)) || '—' : '—'}</td>
+            <td>${attempts.length || problem.completion_source === 'external_claim' ? escapeHtml(formatCompletion(problem.completion)) || '—' : '—'}</td>
             <td>${labels.length ? labels.map(escapeHtml).join(', ') : '—'}</td>
             <td>${sourceLink}</td>
             <td>${externalLink}</td>
@@ -888,6 +876,7 @@ function getProblemStatusClass(problem) {
 
 function getCompletionSourceLabel(problem) {
     if (!formatCompletion(problem.completion)) return '';
+    if (problem.completion_source === 'external_claim') return 'Claimed complete';
     if (problem.completion_source === 'database') return 'Resolved in Tao\'s database';
     if (problem.completion_source === 'llm_claim') return 'LLM claim';
     if (!getMathematicalAttempts(problem.attacks).length &&
@@ -1050,8 +1039,8 @@ window.ProblemHunting = {
     getOpenProblemDomains,
     filterOpenProblems,
     getOpenProblemClaim,
-    renderProofUpdates,
-    proofUpdateLink,
+    contributionSources,
+    reportLabels,
     getOpenProblemClaimLabel,
     getOpenProblemStatus,
     getOpenProblemStatusLabel,

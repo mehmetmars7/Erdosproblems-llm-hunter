@@ -1359,7 +1359,7 @@ def aggregate_problem_status(problems):
     return problems
 
 
-def generate_js_data(erdos_problems, mo_problems, open_problems=None, open_catalog=None):
+def generate_js_data(erdos_problems, mo_problems, open_problems=None, open_catalog=None, *, contributions=()):
     """Generate JavaScript data files for the frontend."""
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     if open_catalog is None:
@@ -1370,6 +1370,7 @@ def generate_js_data(erdos_problems, mo_problems, open_problems=None, open_catal
     attach_we_solve_links(erdos_problems, 'erdos', BASE_DIR)
     attach_we_solve_links(mo_problems, 'mo', BASE_DIR)
     attach_we_solve_links(open_problems, 'open_problems', BASE_DIR)
+    attach_updates(erdos_problems, open_problems, contributions)
 
     write_catalogue_data(DATA_DIR / 'erdos_catalogue.js', erdos_problems, 'var erdosProblems')
     write_catalogue_data(DATA_DIR / 'open_problems_catalogue.js', open_problems, 'var openProblems',
@@ -1439,10 +1440,12 @@ def generate_js_data(erdos_problems, mo_problems, open_problems=None, open_catal
                 if any(a.get('entry_kind') != 'statement_only' for a in p.get('attacks', []))
             ),
             'solved_problems': sum(1 for p in erdos_problems.values() if p['is_solved']),
+            'database_solved': sum(1 for p in erdos_problems.values() if p.get('source_is_solved', p['is_solved'])),
             'models': sorted(set(
                 a['model']
                 for p in erdos_problems.values()
                 for a in p.get('attacks', [])
+                if a.get('model') != 'Unspecified'
             ))
         },
         'mo': {
@@ -1472,7 +1475,7 @@ def generate_js_data(erdos_problems, mo_problems, open_problems=None, open_catal
             ),
             'models': sorted(set(
                 a['model'] for p in open_problems.values() for a in p.get('attacks', [])
-                if a.get('entry_kind') not in {'statement_only', 'human_contribution'}
+                if a.get('model') != 'Unspecified' and a.get('entry_kind') not in {'statement_only', 'human_contribution'}
             )),
         }
     }
@@ -1494,12 +1497,11 @@ def main():
     open_catalog = load_open_problems_catalog()
     open_problems = build_open_problems_data(mo_problems, open_catalog)
 
-    attach_updates(erdos_problems, open_problems, load_updates(LISTS_DIR / 'proof_updates.json'))
-
     economics = generate_economics_data()
     economics_attempts = sum(len(problem['attacks']) for problem in economics.values())
     print(f"  Economics problems: {len(economics)}, research attempts: {economics_attempts}")
-    generate_js_data(erdos_problems, mo_problems, open_problems, open_catalog)
+    generate_js_data(erdos_problems, mo_problems, open_problems, open_catalog,
+                     contributions=load_updates(LISTS_DIR / 'proof_updates.json'))
 
     print("Build complete!")
 

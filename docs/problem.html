@@ -13,7 +13,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Problem - Erdos Problems LLM Hunter (beta)</title>
-    <link rel="stylesheet" href="styles.css?v=49f2c68f19258174">
+    <link rel="stylesheet" href="styles.css?v=5b08c73b4e2ade93">
     <script>
         window.MathJax = {
             loader: { load: ['[tex]/mathtools', 'ui/safe'] },
@@ -168,10 +168,10 @@
         </p>
     </footer>
 
-    <script src="data/erdos_data.js?v=67bcbb952a31e609"></script>
+    <script src="data/erdos_data.js?v=8b2a224c77656747"></script>
     <script src="data/mo_data.js?v=8a507e29f4b9457c"></script>
-    <script src="data/open_problems_data.js?v=4b03a0a0898673fc"></script>
-    <script src="app.js?v=e0ddd118589433e1"></script>
+    <script src="data/open_problems_data.js?v=bf9b47388f30dec0"></script>
+    <script src="app.js?v=8d47df949c2fc9de"></script>
     <script src="attempt-previews.js"></script>
     <script src="tex-references.js?v=3"></script>
     <script src="tex-bare-math.js"></script>
@@ -339,8 +339,9 @@
                 const completionSource = window.ProblemHunting.getCompletionSourceLabel(problem);
                 metaDiv.innerHTML = `
                     <p><strong>Problem Number:</strong> ${problem.number}</p>
-                    <p><strong>Problem Status:</strong> <span class="${problemStatusClass}">${problemStatus}</span>${statusUpdated}</p>
-                    <p><strong>LLM Claim:</strong> ${overallStatus} (database rule)</p>
+                    <p><strong>Problem Status:</strong> <span class="${problemStatusClass}">${problemStatus}</span>${problem.status_source === 'external_claim' ? ' (claimed)' : statusUpdated}</p>
+                    ${problem.status_source === 'external_claim' ? `<p><strong>Database status:</strong> ${escapeHtml(problem.source_status)}${statusUpdated}</p>` : ''}
+                    <p><strong>LLM Claim:</strong> ${overallStatus} (${problem.llm_status_source === 'external_claim' ? 'reported' : 'database rule'})</p>
                     <p><strong>Completion:</strong> ${completionLabel}${completionSource ? ` (${completionSource})` : ''}</p>
                     <p><strong>Community Review:</strong> ${reviewDisplay}</p>
                 `;
@@ -363,10 +364,10 @@
                     <p><strong>Field:</strong> ${escapeHtml(problem.domain_label)}</p>
                     ${(problem.tags || []).includes('openai') ? '<p><strong>Tags:</strong> <a href="open_problems.html?tag=openai">OpenAI</a></p>' : ''}
                     <p><strong>Problem Status:</strong> ${escapeHtml(window.ProblemHunting.getOpenProblemStatusLabel(problem))}</p>
-                    ${openAIClaim || problem.status_source === 'external_report' ? `<p><strong>Source catalogue status:</strong> ${escapeHtml(window.ProblemHunting.getOpenProblemSourceStatusLabel(problem))}</p>` : ''}
+                    ${openAIClaim || problem.status_source === 'external_claim' ? `<p><strong>Source catalogue status:</strong> ${escapeHtml(window.ProblemHunting.getOpenProblemSourceStatusLabel(problem))}</p>` : ''}
                     ${problem.status_reviewed_at ? `<p><strong>Source status reviewed in catalog:</strong> ${escapeHtml(problem.status_reviewed_at)}</p>` : ''}
                     ${problem.status_qualification ? `<p class="status-note">${escapeHtml(problem.status_qualification)}</p>` : ''}
-                    <p><strong>LLM Claim:</strong> ${claim === 'no attempt' ? 'No attempts yet' : escapeHtml(window.ProblemHunting.getOpenProblemClaimLabel(problem))}${problem.llm_status_source === 'external_report' ? ' (external report)' : openAIClaim ? ` (OpenAI claim${openAIRelease ? `, ${escapeHtml(openAIRelease)}` : ''})` : firstSolvedDate ? ` (${escapeHtml(firstSolvedDate)})` : ''}</p>
+                    <p><strong>LLM Claim:</strong> ${claim === 'no attempt' ? 'No attempts yet' : escapeHtml(window.ProblemHunting.getOpenProblemClaimLabel(problem))}${problem.llm_status_source === 'external_claim' ? ' (reported)' : openAIClaim ? ` (OpenAI claim${openAIRelease ? `, ${escapeHtml(openAIRelease)}` : ''})` : firstSolvedDate ? ` (${escapeHtml(firstSolvedDate)})` : ''}</p>
                     ${completionLabel ? `<p><strong>LLM completion estimate:</strong> ${completionLabel}</p>` : ''}
                     <p><strong>Community Review:</strong> ${reviewDisplay}</p>
                 `;
@@ -383,11 +384,7 @@
             }
 
             metaDiv.innerHTML = `<p><a href="${contributeUrl}" target="_blank" rel="noopener">Contribute</a></p>` +
-                window.ProblemHunting.renderWeSolveIdentity(problem) + metaDiv.innerHTML +
-                window.ProblemHunting.renderProofUpdates(problem);
-            if (window.location.hash === '#proof-updates') {
-                document.getElementById('proof-updates')?.scrollIntoView();
-            }
+                window.ProblemHunting.renderWeSolveIdentity(problem) + metaDiv.innerHTML;
 
             // Ranked definitions and their source qualifications travel with the catalog.
             const linksDiv = document.getElementById('problem-links');
@@ -446,7 +443,9 @@
             if (problem.attacks && problem.attacks.length > 0) {
                 const repoBaseUrl = 'https://github.com/mehmetmars7/Erdosproblems-llm-hunter/blob/main/';
                 const escapeHtml = window.ProblemHunting.escapeHtml;
-                if (problem.attacks.some(attack => attack.entry_kind)) {
+                if (problem.attacks.some(attack => attack.outcome)) {
+                    attemptsSection.querySelector('h2').textContent = 'Contributions';
+                } else if (problem.attacks.some(attack => attack.entry_kind)) {
                     attemptsSection.querySelector('h2').textContent = 'LLM claims and collection records';
                 }
                 attemptsDiv.innerHTML = window.ProblemHunting.sortAttemptsNewestFirst(problem.attacks).map((attack, idx) => {
@@ -455,20 +454,22 @@
                     const isReused = attack.entry_kind === 'reused_writeup';
                     const isStatement = attack.entry_kind === 'statement_only';
                     const isHuman = attack.entry_kind === 'human_contribution';
-                    const isOpenAI = attack.entry_kind === 'external_claim' && attack.claimant === 'OpenAI';
+                    const isOpenAI = !attack.outcome && attack.entry_kind === 'external_claim' && attack.claimant === 'OpenAI';
                     const isWithdrawal = window.ProblemHunting.isWithdrawnOpenAIClaim(attack);
                     const openAIStatus = isWithdrawal ? 'OpenAI notice: withdrawn'
                         : window.ProblemHunting.isSolvedOpenAIClaim(attack)
                         ? `OpenAI claim: solved (${attack.openai.resolution}), not independently verified`
                         : attack.openai?.match === 'related' ? 'OpenAI claim: related result'
                         : 'OpenAI claim: partially solved';
-                    const statusLabel = isHuman ? 'Human Contribution: reported result'
+                    const statusLabel = attack.outcome ? window.ProblemHunting.reportLabels[attack.outcome]
+                        : isHuman ? 'Human Contribution: reported result'
                         : isStatement ? 'awaiting an attempt'
                         : isOpenAI ? openAIStatus
                         : isReused ? `source claim: ${attackStatus} (unverified)` : attackStatus;
                     const sourceModel = escapeHtml((provenance.source_model || '').replace(/_/g, ' '));
                     const openAIPaperTitles = window.ProblemHunting.getOpenAIPaperTitles(attack);
-                    const title = isHuman ? 'Human Contribution'
+                    const title = attack.outcome ? escapeHtml(attack.title)
+                        : isHuman ? 'Human Contribution'
                         : isStatement ? 'Problem statement: awaiting an attempt'
                         : isWithdrawal ? `OpenAI withdrawal notice (v${attack.version || 2}): ${escapeHtml(openAIPaperTitles.join('; '))}`
                         : isOpenAI ? `OpenAI paper${openAIPaperTitles.length > 1 ? 's' : ''}: ${escapeHtml(openAIPaperTitles.join('; ') || 'Claimed result')}`
@@ -512,11 +513,13 @@
                             ${scopeNote}
                             ${provenanceNote}
                             <div class="attempt-content tex-content">
-                                ${formatTeX(openAIContent ? openAIContent.raw : attack.raw, isReused)}
+                                ${attack.outcome ? window.ProblemHunting.contributionSources(attack)
+                                    : formatTeX(openAIContent ? openAIContent.raw : attack.raw, isReused)}
                             </div>
                         </div>
                     `;
                 }).join('');
+                if (window.location.hash === '#proof-updates') attemptsSection.scrollIntoView();
                 window.ProblemHunting.initAttemptPreviews(attemptsDiv, type === 'open_problems' ? null : linksDiv);
                 window.ProblemHunting.initTeXReferences(attemptsDiv, type === 'open_problems' ? allProblems : null);
             } else if (type === 'erdos' || type === 'open_problems') {
