@@ -13,7 +13,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Erdos Problems - Problem Hunting with LLMs (beta)</title>
-    <link rel="stylesheet" href="styles.css?v=49f2c68f19258174">
+    <link rel="stylesheet" href="styles.css?v=5b08c73b4e2ade93">
     <script>
         window.MathJax = {
             loader: { load: ['ui/safe'] },
@@ -62,16 +62,16 @@
                 <a href="https://teorth.github.io/erdosproblems/">Terry Tao's Erdos Problems project</a>.
             </p>
             <p class="status-note">
-                Research updates link external proofs and partial results separately from the database status.
-                Completion is 100% for problems resolved in that database.
-                For other problems, completion remains the LLM estimate.
-                LLM Claim is assigned from the database: open, falsifiable, or decidable means unresolved;
-                every other status means solved. Individual attempt claims and Community Review remain separate.
+                A complete solution or disproof claim counts as solved with 100% claimed completion.
+                Each problem retains the separate Erdős database status and community review.
+                Partial results and conditional claims do not close an open problem.
+                Under the default database rule, open, falsifiable, or decidable means unresolved.
                 Reused writeups retain their original model attribution. Statement-only records are
                 marked as awaiting an attempt and do not count as LLM attempts.
             </p>
         </section>
 
+        <p class="status-note" id="resolution-total"></p>
         <section class="filters">
             <label for="filter-attacks">
                 <input type="checkbox" id="filter-attacks">
@@ -146,8 +146,8 @@
         </p>
     </footer>
 
-    <script src="data/erdos_catalogue.js?v=7f688804674b2237"></script>
-    <script src="app.js?v=e0ddd118589433e1"></script>
+    <script src="data/erdos_catalogue.js?v=596d660a786cc10a"></script>
+    <script src="app.js?v=8d47df949c2fc9de"></script>
     <script>
         document.addEventListener('DOMContentLoaded', function() {
             const tbody = document.getElementById('erdos-tbody');
@@ -167,6 +167,13 @@
 
             
             const getOverallStatus = window.ProblemHunting.getOverallClaim;
+            if (typeof erdosProblems !== 'undefined') {
+                const all = Object.values(erdosProblems);
+                const database = all.filter(p => p.source_is_solved ?? p.is_solved).length;
+                const solved = all.filter(p => p.is_solved).length;
+                document.getElementById('resolution-total').textContent =
+                    `${solved} marked solved, including ${database} resolved in the database and ${solved - database} additional solution or disproof claims.`;
+            }
 
             function renderTable(syncUrl = true) {
                 if (typeof erdosProblems === 'undefined') {
@@ -250,7 +257,7 @@
 
                     return `
                         <tr>
-                            <td><a href="problem.html?type=erdos&id=${p.number}">#${p.number}</a>${window.ProblemHunting.proofUpdateLink(p, `problem.html?type=erdos&id=${p.number}`)}</td>
+                            <td><a href="problem.html?type=erdos&id=${p.number}">#${p.number}</a></td>
                             <td class="${reviewClass}">${reviewLabelHtml}</td>
                             <td class="${statusClass} claim-status"><a href="${window.ProblemHunting.escapeHtml(claimHref)}">${status}</a></td>
                             <td title="${completionSource}">${completionLabel}</td>

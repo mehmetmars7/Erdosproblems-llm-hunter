@@ -1,4 +1,4 @@
-"""Editorial reports of external results, kept separate from submissions and reviews."""
+"""Import credited external work as contributions in the existing attempt history."""
 
 from datetime import date
 import json
@@ -23,6 +23,10 @@ def load_updates(path):
             key = row['collection'], n, row['title']
             if key in seen:
                 raise ValueError(f'Duplicate proof update {key}')
+            target = row['we_solve'][str(n)]
+            if (not re.fullmatch(r'https://we-solve\.github\.io/contributions/[a-z0-9-]+/attempt-[1-9]\d*/r1/', target['url'])
+                    or not re.fullmatch(r'https://github\.com/we-solve/research/blob/main/problems/[a-f0-9]{2}/prb_[a-f0-9]{32}/contributions/con_[a-f0-9]{32}/files/attempt\.md', target['source_url'])):
+                raise ValueError('Invalid contribution target')
             seen.add(key)
         for link in row['links']:
             url = urlsplit(link['url'])
@@ -32,30 +36,52 @@ def load_updates(path):
             if url.hostname == 'github.com' and url.path.endswith('.lean'):
                 if not re.fullmatch(r'/[^/]+/[^/]+/blob/[a-f0-9]{40}/.+\.lean', url.path):
                     raise ValueError(f'Unpinned Lean source {link}')
-    return sorted(updates, key=lambda row: row['date'], reverse=True)
+    # Shared import dates keep complete results together, earliest published credit first.
+    return sorted(updates, key=lambda row: (row['outcome'] not in FULL, row['date']))
+
+
+def _contribution(row, number):
+    outcome = row['outcome']
+    cited = row['title'] + ' ' + row['summary']
+    if 'Claude' in cited:
+        model = 'Claude Opus 5.5' if 'Claude Opus 5.5' in cited else 'Claude'
+    elif 'OpenAI' in cited or any(link['label'] == 'openai/math' for link in row['links']):
+        model = 'OpenAI'
+    elif 'GPT-6.3 Astra' in cited:
+        model = 'GPT-6.3 Astra'
+    else:
+        model = None
+    status = 'solved' if outcome in FULL else 'partial' if outcome in {'partial', 'conditional'} else 'unresolved'
+    kind = 'statement_only' if outcome in {'announced', 'classification'} else 'external_claim'
+    return dict(entry_kind=kind, status=status, model=model or 'Unspecified',
+                date_posted='2026-12-13', completion=100 if outcome in FULL else None,
+                raw=row['summary'], title=row['title'], outcome=outcome, source_date=row['date'],
+                links=row['links'], we_solve=row['we_solve'][str(number)])
 
 
 def attach_updates(erdos, ranked, updates):
-    """Preserve source classifications and all original attempt metadata."""
+    """Keep the source decision separate from the site's current whole-problem claim."""
     collections = {'erdos': erdos, 'open_problems': ranked}
     for row in updates:
-        collection = row['collection']
+        collection = collections[row['collection']]
         for n in row['problems']:
-            problem = collections[collection].get(str(n))
+            problem = collection.get(str(n))
             if problem is None:
-                raise ValueError(f'Missing target for proof update {collection}/{n}')
-            note = {k: v for k, v in row.items() if k not in {'collection', 'problems'}}
-            problem.setdefault('proof_updates', []).append(note)
-            if collection == 'erdos':
-                # The database label, completion and historical LLM rule remain independent.
+                raise ValueError(f'Missing target for proof update {row["collection"]}/{n}')
+            attempt = _contribution(row, n)
+            if any(a.get('we_solve', {}).get('url') == attempt['we_solve']['url'] for a in problem['attacks']):
                 continue
-            if any('github.com/openai/math' in link['url'] for link in row['links']):
+            problem['attacks'].append(attempt)
+            if row['collection'] == 'open_problems' and attempt['model'] == 'OpenAI':
                 problem['tags'] = list(dict.fromkeys([*problem.get('tags', []), 'openai']))
             if row['outcome'] in FULL:
                 problem.setdefault('source_status', problem['status'])
-                problem.update(status='solved', status_source='external_report',
-                               llm_status='solved', llm_status_source='external_report',
-                               completion=100, completion_source='external_report')
+                if row['collection'] == 'erdos':
+                    problem.setdefault('source_is_solved', problem.get('is_solved', False))
+                    problem['is_solved'] = True
+                problem.update(status='solved', status_source='external_claim',
+                               llm_status='solved', llm_status_source='external_claim',
+                               completion=100, completion_source='external_claim')
             elif (row['outcome'] in {'partial', 'conditional'}
                   and problem.get('llm_status') not in {'partial', 'solved'}):
-                problem.update(llm_status='partial', llm_status_source='external_report')
+                problem.update(llm_status='partial', llm_status_source='external_claim')
